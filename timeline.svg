@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800" role="img" aria-labelledby="t d">
 <title id="t">Dyson Swarm: the swarm over the day</title>
-<desc id="d">Open agent seats, mail per five minutes, seat launches and merged pull requests, from 10:30 AM to 1:38 PM Pacific.</desc>
+<desc id="d">Open agent seats, mail per five minutes, seat launches and merged pull requests, from 10:30 AM to 1:40 PM Pacific.</desc>
 <style>
   svg { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace; }
   .bg { fill: #FFFFFF; }
@@ -42,7 +42,7 @@
 <rect class="bg" x="0" y="0" width="1000" height="800"/>
 <text class="txt2" x="40" y="44" font-size="11" letter-spacing=".7">DYSON SWARM · SPACE RACE · SAT DEC 12 2026 · SHEET 2 OF 2</text>
 <text class="txt" x="40" y="76" font-size="25" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif">The swarm over the day</text>
-<text class="txt2" x="40" y="100" font-size="12.5" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif">From build start at 10:30 AM to 1:38 PM Pacific, one-minute resolution.</text>
+<text class="txt2" x="40" y="100" font-size="12.5" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif">From build start at 10:30 AM to 1:40 PM Pacific, one-minute resolution.</text>
 <line class="rule" x1="40" y1="116" x2="960" y2="116"/>
 <text class="txt2" x="40.0" y="140" font-size="10.5" letter-spacing=".6">PEAK SEATS OPEN</text>
 <text class="txt" x="40.0" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">57</text>
@@ -53,7 +53,7 @@
 <text class="dim" x="280.0" y="178" font-size="10" letter-spacing=".5">SINCE 10:30 AM</text>
 <line class="soft" x1="500.0" y1="124" x2="500.0" y2="180"/>
 <text class="txt2" x="510.0" y="140" font-size="10.5" letter-spacing=".6">MAIL</text>
-<text class="txt" x="510.0" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">1,841</text>
+<text class="txt" x="510.0" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">1,857</text>
 <text class="dim" x="510.0" y="178" font-size="10" letter-spacing=".5">SINCE 10:30 AM</text>
 <line class="soft" x1="730.0" y1="124" x2="730.0" y2="180"/>
 <text class="txt2" x="740.0" y="140" font-size="10.5" letter-spacing=".6">PRS MERGED</text>
@@ -66,327 +66,327 @@
 <text class="dim" x="88" y="288.5" font-size="10" text-anchor="end" style="font-variant-numeric: tabular-nums">30</text>
 <line class="soft" x1="96" y1="220.0" x2="960" y2="220.0" stroke-dasharray="2 3"/>
 <text class="dim" x="88" y="223.5" font-size="10" text-anchor="end" style="font-variant-numeric: tabular-nums">60</text>
-<path class="bar2" d="M96.0,350.0 L96.0,276.3 L100.6,274.2 L105.2,274.2 L109.8,274.2 L114.3,272.0 L118.9,272.0 L123.5,272.0 L128.1,272.0 L132.7,274.2 L137.3,272.0 L141.9,272.0 L146.4,272.0 L151.0,272.0 L155.6,272.0 L160.2,278.5 L164.8,278.5 L169.4,276.3 L174.0,276.3 L178.5,274.2 L183.1,274.2 L187.7,269.8 L192.3,272.0 L196.9,265.5 L201.5,263.3 L206.1,263.3 L210.6,261.2 L215.2,261.2 L219.8,261.2 L224.4,259.0 L229.0,256.8 L233.6,254.7 L238.2,254.7 L242.8,254.7 L247.3,252.5 L251.9,250.3 L256.5,252.5 L261.1,248.2 L265.7,250.3 L270.3,246.0 L274.9,259.0 L279.4,256.8 L284.0,252.5 L288.6,246.0 L293.2,256.8 L297.8,252.5 L302.4,243.8 L307.0,239.5 L311.5,237.3 L316.1,241.7 L320.7,237.3 L325.3,235.2 L329.9,233.0 L334.5,235.2 L339.1,235.2 L343.6,235.2 L348.2,235.2 L352.8,235.2 L357.4,230.8 L362.0,230.8 L366.6,230.8 L371.2,226.5 L375.7,228.7 L380.3,228.7 L384.9,226.5 L389.5,230.8 L394.1,226.5 L398.7,237.3 L403.3,243.8 L407.8,246.0 L412.4,248.2 L417.0,248.2 L421.6,241.7 L426.2,241.7 L430.8,241.7 L435.4,239.5 L439.9,239.5 L444.5,241.7 L449.1,237.3 L453.7,246.0 L458.3,243.8 L462.9,250.3 L467.5,250.3 L472.1,252.5 L476.6,250.3 L481.2,250.3 L485.8,274.2 L490.4,278.5 L495.0,280.7 L499.6,280.7 L504.2,280.7 L508.7,280.7 L513.3,280.7 L517.9,280.7 L522.5,280.7 L527.1,280.7 L531.7,278.5 L536.3,274.2 L540.8,278.5 L545.4,274.2 L550.0,272.0 L554.6,276.3 L559.2,276.3 L563.8,278.5 L568.4,278.5 L572.9,278.5 L577.5,278.5 L582.1,280.7 L586.7,282.8 L591.3,285.0 L595.9,282.8 L600.5,282.8 L605.0,282.8 L609.6,282.8 L614.2,282.8 L618.8,285.0 L623.4,282.8 L628.0,282.8 L632.6,282.8 L637.1,282.8 L641.7,285.0 L646.3,282.8 L650.9,280.7 L655.5,278.5 L660.1,282.8 L664.7,282.8 L669.2,291.5 L673.8,293.7 L678.4,295.8 L683.0,308.8 L687.6,308.8 L692.2,308.8 L696.8,308.8 L701.4,308.8 L705.9,306.7 L710.5,308.8 L715.1,308.8 L719.7,308.8 L724.3,311.0 L728.9,311.0 L733.5,311.0 L738.0,308.8 L742.6,308.8 L747.2,308.8 L751.8,308.8 L756.4,308.8 L761.0,308.8 L765.6,311.0 L770.1,311.0 L774.7,311.0 L779.3,311.0 L783.9,311.0 L788.5,311.0 L793.1,311.0 L797.7,311.0 L802.2,311.0 L806.8,311.0 L811.4,311.0 L816.0,311.0 L820.6,308.8 L825.2,308.8 L829.8,308.8 L834.3,306.7 L838.9,306.7 L843.5,306.7 L848.1,306.7 L852.7,306.7 L857.3,306.7 L861.9,306.7 L866.4,304.5 L871.0,304.5 L875.6,304.5 L880.2,304.5 L884.8,304.5 L889.4,304.5 L894.0,306.7 L898.5,306.7 L903.1,306.7 L907.7,304.5 L912.3,304.5 L916.9,302.3 L921.5,302.3 L926.1,302.3 L930.6,302.3 L935.2,302.3 L939.8,302.3 L944.4,302.3 L949.0,302.3 L953.6,302.3 L958.2,298.0 L958.2,350.0Z"/>
-<path class="rule" stroke-width="1.5" d="M96.0,276.3 L100.6,274.2 L105.2,274.2 L109.8,274.2 L114.3,272.0 L118.9,272.0 L123.5,272.0 L128.1,272.0 L132.7,274.2 L137.3,272.0 L141.9,272.0 L146.4,272.0 L151.0,272.0 L155.6,272.0 L160.2,278.5 L164.8,278.5 L169.4,276.3 L174.0,276.3 L178.5,274.2 L183.1,274.2 L187.7,269.8 L192.3,272.0 L196.9,265.5 L201.5,263.3 L206.1,263.3 L210.6,261.2 L215.2,261.2 L219.8,261.2 L224.4,259.0 L229.0,256.8 L233.6,254.7 L238.2,254.7 L242.8,254.7 L247.3,252.5 L251.9,250.3 L256.5,252.5 L261.1,248.2 L265.7,250.3 L270.3,246.0 L274.9,259.0 L279.4,256.8 L284.0,252.5 L288.6,246.0 L293.2,256.8 L297.8,252.5 L302.4,243.8 L307.0,239.5 L311.5,237.3 L316.1,241.7 L320.7,237.3 L325.3,235.2 L329.9,233.0 L334.5,235.2 L339.1,235.2 L343.6,235.2 L348.2,235.2 L352.8,235.2 L357.4,230.8 L362.0,230.8 L366.6,230.8 L371.2,226.5 L375.7,228.7 L380.3,228.7 L384.9,226.5 L389.5,230.8 L394.1,226.5 L398.7,237.3 L403.3,243.8 L407.8,246.0 L412.4,248.2 L417.0,248.2 L421.6,241.7 L426.2,241.7 L430.8,241.7 L435.4,239.5 L439.9,239.5 L444.5,241.7 L449.1,237.3 L453.7,246.0 L458.3,243.8 L462.9,250.3 L467.5,250.3 L472.1,252.5 L476.6,250.3 L481.2,250.3 L485.8,274.2 L490.4,278.5 L495.0,280.7 L499.6,280.7 L504.2,280.7 L508.7,280.7 L513.3,280.7 L517.9,280.7 L522.5,280.7 L527.1,280.7 L531.7,278.5 L536.3,274.2 L540.8,278.5 L545.4,274.2 L550.0,272.0 L554.6,276.3 L559.2,276.3 L563.8,278.5 L568.4,278.5 L572.9,278.5 L577.5,278.5 L582.1,280.7 L586.7,282.8 L591.3,285.0 L595.9,282.8 L600.5,282.8 L605.0,282.8 L609.6,282.8 L614.2,282.8 L618.8,285.0 L623.4,282.8 L628.0,282.8 L632.6,282.8 L637.1,282.8 L641.7,285.0 L646.3,282.8 L650.9,280.7 L655.5,278.5 L660.1,282.8 L664.7,282.8 L669.2,291.5 L673.8,293.7 L678.4,295.8 L683.0,308.8 L687.6,308.8 L692.2,308.8 L696.8,308.8 L701.4,308.8 L705.9,306.7 L710.5,308.8 L715.1,308.8 L719.7,308.8 L724.3,311.0 L728.9,311.0 L733.5,311.0 L738.0,308.8 L742.6,308.8 L747.2,308.8 L751.8,308.8 L756.4,308.8 L761.0,308.8 L765.6,311.0 L770.1,311.0 L774.7,311.0 L779.3,311.0 L783.9,311.0 L788.5,311.0 L793.1,311.0 L797.7,311.0 L802.2,311.0 L806.8,311.0 L811.4,311.0 L816.0,311.0 L820.6,308.8 L825.2,308.8 L829.8,308.8 L834.3,306.7 L838.9,306.7 L843.5,306.7 L848.1,306.7 L852.7,306.7 L857.3,306.7 L861.9,306.7 L866.4,304.5 L871.0,304.5 L875.6,304.5 L880.2,304.5 L884.8,304.5 L889.4,304.5 L894.0,306.7 L898.5,306.7 L903.1,306.7 L907.7,304.5 L912.3,304.5 L916.9,302.3 L921.5,302.3 L926.1,302.3 L930.6,302.3 L935.2,302.3 L939.8,302.3 L944.4,302.3 L949.0,302.3 L953.6,302.3 L958.2,298.0"/>
-<rect class="ink" x="368.2" y="223.5" width="6" height="6"/>
-<text class="txt halo" x="379.2" y="230.5" font-size="10.5" style="font-variant-numeric: tabular-nums">PEAK 57</text>
+<path class="bar2" d="M96.0,350.0 L96.0,276.3 L100.6,274.2 L105.1,274.2 L109.7,274.2 L114.2,272.0 L118.8,272.0 L123.3,272.0 L127.9,272.0 L132.4,274.2 L137.0,272.0 L141.5,272.0 L146.1,272.0 L150.6,272.0 L155.2,272.0 L159.7,278.5 L164.3,278.5 L168.9,276.3 L173.4,276.3 L178.0,274.2 L182.5,274.2 L187.1,269.8 L191.6,272.0 L196.2,265.5 L200.7,263.3 L205.3,263.3 L209.8,261.2 L214.4,261.2 L218.9,261.2 L223.5,259.0 L228.0,256.8 L232.6,254.7 L237.2,254.7 L241.7,254.7 L246.3,252.5 L250.8,250.3 L255.4,252.5 L259.9,248.2 L264.5,250.3 L269.0,246.0 L273.6,259.0 L278.1,256.8 L282.7,252.5 L287.2,246.0 L291.8,256.8 L296.3,252.5 L300.9,243.8 L305.5,239.5 L310.0,237.3 L314.6,241.7 L319.1,237.3 L323.7,235.2 L328.2,233.0 L332.8,235.2 L337.3,235.2 L341.9,235.2 L346.4,235.2 L351.0,235.2 L355.5,230.8 L360.1,230.8 L364.6,230.8 L369.2,226.5 L373.8,228.7 L378.3,228.7 L382.9,226.5 L387.4,230.8 L392.0,226.5 L396.5,237.3 L401.1,243.8 L405.6,246.0 L410.2,248.2 L414.7,248.2 L419.3,241.7 L423.8,241.7 L428.4,241.7 L432.9,239.5 L437.5,239.5 L442.1,241.7 L446.6,237.3 L451.2,246.0 L455.7,243.8 L460.3,250.3 L464.8,250.3 L469.4,252.5 L473.9,250.3 L478.5,250.3 L483.0,274.2 L487.6,278.5 L492.1,280.7 L496.7,280.7 L501.2,280.7 L505.8,280.7 L510.4,280.7 L514.9,280.7 L519.5,280.7 L524.0,280.7 L528.6,278.5 L533.1,274.2 L537.7,278.5 L542.2,274.2 L546.8,272.0 L551.3,276.3 L555.9,276.3 L560.4,278.5 L565.0,278.5 L569.5,278.5 L574.1,278.5 L578.7,280.7 L583.2,282.8 L587.8,285.0 L592.3,282.8 L596.9,282.8 L601.4,282.8 L606.0,282.8 L610.5,282.8 L615.1,285.0 L619.6,282.8 L624.2,282.8 L628.7,282.8 L633.3,282.8 L637.8,285.0 L642.4,282.8 L647.0,280.7 L651.5,278.5 L656.1,282.8 L660.6,282.8 L665.2,291.5 L669.7,293.7 L674.3,295.8 L678.8,308.8 L683.4,308.8 L687.9,308.8 L692.5,308.8 L697.0,308.8 L701.6,306.7 L706.2,308.8 L710.7,308.8 L715.3,308.8 L719.8,311.0 L724.4,311.0 L728.9,311.0 L733.5,308.8 L738.0,308.8 L742.6,308.8 L747.1,308.8 L751.7,308.8 L756.2,308.8 L760.8,311.0 L765.3,311.0 L769.9,311.0 L774.5,311.0 L779.0,311.0 L783.6,311.0 L788.1,311.0 L792.7,311.0 L797.2,311.0 L801.8,311.0 L806.3,311.0 L810.9,311.0 L815.4,308.8 L820.0,308.8 L824.5,308.8 L829.1,306.7 L833.6,306.7 L838.2,306.7 L842.8,306.7 L847.3,306.7 L851.9,306.7 L856.4,306.7 L861.0,304.5 L865.5,304.5 L870.1,304.5 L874.6,304.5 L879.2,304.5 L883.7,304.5 L888.3,306.7 L892.8,306.7 L897.4,306.7 L901.9,304.5 L906.5,304.5 L911.1,302.3 L915.6,302.3 L920.2,302.3 L924.7,302.3 L929.3,302.3 L933.8,302.3 L938.4,302.3 L942.9,302.3 L947.5,302.3 L952.0,298.0 L956.6,298.0 L956.6,350.0Z"/>
+<path class="rule" stroke-width="1.5" d="M96.0,276.3 L100.6,274.2 L105.1,274.2 L109.7,274.2 L114.2,272.0 L118.8,272.0 L123.3,272.0 L127.9,272.0 L132.4,274.2 L137.0,272.0 L141.5,272.0 L146.1,272.0 L150.6,272.0 L155.2,272.0 L159.7,278.5 L164.3,278.5 L168.9,276.3 L173.4,276.3 L178.0,274.2 L182.5,274.2 L187.1,269.8 L191.6,272.0 L196.2,265.5 L200.7,263.3 L205.3,263.3 L209.8,261.2 L214.4,261.2 L218.9,261.2 L223.5,259.0 L228.0,256.8 L232.6,254.7 L237.2,254.7 L241.7,254.7 L246.3,252.5 L250.8,250.3 L255.4,252.5 L259.9,248.2 L264.5,250.3 L269.0,246.0 L273.6,259.0 L278.1,256.8 L282.7,252.5 L287.2,246.0 L291.8,256.8 L296.3,252.5 L300.9,243.8 L305.5,239.5 L310.0,237.3 L314.6,241.7 L319.1,237.3 L323.7,235.2 L328.2,233.0 L332.8,235.2 L337.3,235.2 L341.9,235.2 L346.4,235.2 L351.0,235.2 L355.5,230.8 L360.1,230.8 L364.6,230.8 L369.2,226.5 L373.8,228.7 L378.3,228.7 L382.9,226.5 L387.4,230.8 L392.0,226.5 L396.5,237.3 L401.1,243.8 L405.6,246.0 L410.2,248.2 L414.7,248.2 L419.3,241.7 L423.8,241.7 L428.4,241.7 L432.9,239.5 L437.5,239.5 L442.1,241.7 L446.6,237.3 L451.2,246.0 L455.7,243.8 L460.3,250.3 L464.8,250.3 L469.4,252.5 L473.9,250.3 L478.5,250.3 L483.0,274.2 L487.6,278.5 L492.1,280.7 L496.7,280.7 L501.2,280.7 L505.8,280.7 L510.4,280.7 L514.9,280.7 L519.5,280.7 L524.0,280.7 L528.6,278.5 L533.1,274.2 L537.7,278.5 L542.2,274.2 L546.8,272.0 L551.3,276.3 L555.9,276.3 L560.4,278.5 L565.0,278.5 L569.5,278.5 L574.1,278.5 L578.7,280.7 L583.2,282.8 L587.8,285.0 L592.3,282.8 L596.9,282.8 L601.4,282.8 L606.0,282.8 L610.5,282.8 L615.1,285.0 L619.6,282.8 L624.2,282.8 L628.7,282.8 L633.3,282.8 L637.8,285.0 L642.4,282.8 L647.0,280.7 L651.5,278.5 L656.1,282.8 L660.6,282.8 L665.2,291.5 L669.7,293.7 L674.3,295.8 L678.8,308.8 L683.4,308.8 L687.9,308.8 L692.5,308.8 L697.0,308.8 L701.6,306.7 L706.2,308.8 L710.7,308.8 L715.3,308.8 L719.8,311.0 L724.4,311.0 L728.9,311.0 L733.5,308.8 L738.0,308.8 L742.6,308.8 L747.1,308.8 L751.7,308.8 L756.2,308.8 L760.8,311.0 L765.3,311.0 L769.9,311.0 L774.5,311.0 L779.0,311.0 L783.6,311.0 L788.1,311.0 L792.7,311.0 L797.2,311.0 L801.8,311.0 L806.3,311.0 L810.9,311.0 L815.4,308.8 L820.0,308.8 L824.5,308.8 L829.1,306.7 L833.6,306.7 L838.2,306.7 L842.8,306.7 L847.3,306.7 L851.9,306.7 L856.4,306.7 L861.0,304.5 L865.5,304.5 L870.1,304.5 L874.6,304.5 L879.2,304.5 L883.7,304.5 L888.3,306.7 L892.8,306.7 L897.4,306.7 L901.9,304.5 L906.5,304.5 L911.1,302.3 L915.6,302.3 L920.2,302.3 L924.7,302.3 L929.3,302.3 L933.8,302.3 L938.4,302.3 L942.9,302.3 L947.5,302.3 L952.0,298.0 L956.6,298.0"/>
+<rect class="ink" x="366.2" y="223.5" width="6" height="6"/>
+<text class="txt halo" x="377.2" y="230.5" font-size="10.5" style="font-variant-numeric: tabular-nums">PEAK 57</text>
 <text class="txt" x="40" y="374" font-size="10.5" font-weight="600" letter-spacing=".7">MAIL / 5 MIN</text>
 <line class="soft" x1="96" y1="514.0" x2="960" y2="514.0"/>
 <line class="soft" x1="96" y1="449.0" x2="960" y2="449.0" stroke-dasharray="2 3"/>
 <text class="dim" x="88" y="452.5" font-size="10" text-anchor="end" style="font-variant-numeric: tabular-nums">60</text>
 <line class="soft" x1="96" y1="384.0" x2="960" y2="384.0" stroke-dasharray="2 3"/>
 <text class="dim" x="88" y="387.5" font-size="10" text-anchor="end" style="font-variant-numeric: tabular-nums">120</text>
-<rect class="bar" x="96.6" y="456.6" width="21.7" height="57.4"/>
-<rect class="bar" x="119.5" y="501.0" width="21.7" height="13.0"/>
-<rect class="bar" x="142.5" y="483.7" width="21.7" height="30.3"/>
-<rect class="bar" x="165.4" y="501.0" width="21.7" height="13.0"/>
-<rect class="bar" x="188.3" y="496.7" width="21.7" height="17.3"/>
-<rect class="bar" x="211.2" y="492.3" width="21.7" height="21.7"/>
-<rect class="bar" x="234.2" y="458.8" width="21.7" height="55.2"/>
-<rect class="bar" x="257.1" y="483.7" width="21.7" height="30.3"/>
-<rect class="bar" x="280.0" y="483.7" width="21.7" height="30.3"/>
-<rect class="bar" x="303.0" y="458.8" width="21.7" height="55.2"/>
-<rect class="bar" x="325.9" y="476.1" width="21.7" height="37.9"/>
-<rect class="bar" x="348.8" y="491.2" width="21.7" height="22.8"/>
-<rect class="bar" x="371.8" y="412.2" width="21.7" height="101.8"/>
-<rect class="bar" x="394.7" y="421.9" width="21.7" height="92.1"/>
-<rect class="bar" x="417.6" y="430.6" width="21.7" height="83.4"/>
-<rect class="bar" x="440.5" y="425.2" width="21.7" height="88.8"/>
-<rect class="bar" x="463.5" y="432.8" width="21.7" height="81.2"/>
-<rect class="bar" x="486.4" y="458.8" width="21.7" height="55.2"/>
-<rect class="bar" x="509.3" y="434.9" width="21.7" height="79.1"/>
-<rect class="bar" x="532.3" y="407.8" width="21.7" height="106.2"/>
-<rect class="bar" x="555.2" y="442.5" width="21.7" height="71.5"/>
-<rect class="bar" x="578.1" y="423.0" width="21.7" height="91.0"/>
-<rect class="bar" x="601.1" y="449.0" width="21.7" height="65.0"/>
-<rect class="bar" x="624.0" y="440.3" width="21.7" height="73.7"/>
-<rect class="bar" x="646.9" y="453.3" width="21.7" height="60.7"/>
-<rect class="bar" x="669.8" y="494.5" width="21.7" height="19.5"/>
-<rect class="bar" x="692.8" y="493.4" width="21.7" height="20.6"/>
-<rect class="bar" x="715.7" y="492.3" width="21.7" height="21.7"/>
-<rect class="bar" x="738.6" y="479.3" width="21.7" height="34.7"/>
-<rect class="bar" x="761.6" y="460.9" width="21.7" height="53.1"/>
-<rect class="bar" x="784.5" y="471.8" width="21.7" height="42.2"/>
-<rect class="bar" x="807.4" y="486.9" width="21.7" height="27.1"/>
-<rect class="bar" x="830.4" y="479.3" width="21.7" height="34.7"/>
-<rect class="bar" x="853.3" y="484.8" width="21.7" height="29.2"/>
-<rect class="bar" x="876.2" y="477.2" width="21.7" height="36.8"/>
-<rect class="bar" x="899.1" y="468.5" width="21.7" height="45.5"/>
-<rect class="bar" x="922.1" y="388.3" width="21.7" height="125.7"/>
-<rect class="bar" x="945.0" y="444.7" width="21.7" height="69.3"/>
+<rect class="bar" x="96.6" y="456.6" width="21.6" height="57.4"/>
+<rect class="bar" x="119.4" y="501.0" width="21.6" height="13.0"/>
+<rect class="bar" x="142.1" y="483.7" width="21.6" height="30.3"/>
+<rect class="bar" x="164.9" y="501.0" width="21.6" height="13.0"/>
+<rect class="bar" x="187.7" y="496.7" width="21.6" height="17.3"/>
+<rect class="bar" x="210.4" y="492.3" width="21.6" height="21.7"/>
+<rect class="bar" x="233.2" y="458.8" width="21.6" height="55.2"/>
+<rect class="bar" x="256.0" y="483.7" width="21.6" height="30.3"/>
+<rect class="bar" x="278.7" y="483.7" width="21.6" height="30.3"/>
+<rect class="bar" x="301.5" y="458.8" width="21.6" height="55.2"/>
+<rect class="bar" x="324.3" y="476.1" width="21.6" height="37.9"/>
+<rect class="bar" x="347.0" y="491.2" width="21.6" height="22.8"/>
+<rect class="bar" x="369.8" y="412.2" width="21.6" height="101.8"/>
+<rect class="bar" x="392.6" y="421.9" width="21.6" height="92.1"/>
+<rect class="bar" x="415.3" y="430.6" width="21.6" height="83.4"/>
+<rect class="bar" x="438.1" y="425.2" width="21.6" height="88.8"/>
+<rect class="bar" x="460.9" y="432.8" width="21.6" height="81.2"/>
+<rect class="bar" x="483.6" y="458.8" width="21.6" height="55.2"/>
+<rect class="bar" x="506.4" y="434.9" width="21.6" height="79.1"/>
+<rect class="bar" x="529.2" y="407.8" width="21.6" height="106.2"/>
+<rect class="bar" x="551.9" y="442.5" width="21.6" height="71.5"/>
+<rect class="bar" x="574.7" y="423.0" width="21.6" height="91.0"/>
+<rect class="bar" x="597.5" y="449.0" width="21.6" height="65.0"/>
+<rect class="bar" x="620.2" y="440.3" width="21.6" height="73.7"/>
+<rect class="bar" x="643.0" y="453.3" width="21.6" height="60.7"/>
+<rect class="bar" x="665.8" y="494.5" width="21.6" height="19.5"/>
+<rect class="bar" x="688.5" y="493.4" width="21.6" height="20.6"/>
+<rect class="bar" x="711.3" y="492.3" width="21.6" height="21.7"/>
+<rect class="bar" x="734.1" y="479.3" width="21.6" height="34.7"/>
+<rect class="bar" x="756.8" y="460.9" width="21.6" height="53.1"/>
+<rect class="bar" x="779.6" y="471.8" width="21.6" height="42.2"/>
+<rect class="bar" x="802.4" y="486.9" width="21.6" height="27.1"/>
+<rect class="bar" x="825.1" y="479.3" width="21.6" height="34.7"/>
+<rect class="bar" x="847.9" y="484.8" width="21.6" height="29.2"/>
+<rect class="bar" x="870.7" y="477.2" width="21.6" height="36.8"/>
+<rect class="bar" x="893.4" y="468.5" width="21.6" height="45.5"/>
+<rect class="bar" x="916.2" y="388.3" width="21.6" height="125.7"/>
+<rect class="bar" x="939.0" y="427.3" width="21.6" height="86.7"/>
 <text class="txt" x="40" y="538" font-size="10.5" font-weight="600" letter-spacing=".7">SEATS LAUNCHED</text>
 <line class="soft" x1="96" y1="594.0" x2="960" y2="594.0"/>
 <rect class="node" x="96.0" y="587.0" width="5" height="5"/>
-<rect class="node" x="105.2" y="587.0" width="5" height="5"/>
-<rect class="node" x="132.7" y="587.0" width="5" height="5"/>
-<rect class="node" x="132.7" y="580.0" width="5" height="5"/>
-<rect class="node" x="141.9" y="587.0" width="5" height="5"/>
-<rect class="node" x="151.0" y="587.0" width="5" height="5"/>
-<rect class="node" x="160.2" y="587.0" width="5" height="5"/>
-<rect class="node" x="160.2" y="580.0" width="5" height="5"/>
-<rect class="node" x="169.4" y="587.0" width="5" height="5"/>
-<rect class="node" x="169.4" y="580.0" width="5" height="5"/>
-<rect class="node" x="178.5" y="587.0" width="5" height="5"/>
-<rect class="node" x="178.5" y="580.0" width="5" height="5"/>
-<rect class="node" x="178.5" y="573.0" width="5" height="5"/>
-<rect class="node" x="187.7" y="587.0" width="5" height="5"/>
-<rect class="node" x="187.7" y="580.0" width="5" height="5"/>
-<rect class="node" x="187.7" y="573.0" width="5" height="5"/>
-<rect class="node" x="187.7" y="566.0" width="5" height="5"/>
-<rect class="node" x="196.9" y="587.0" width="5" height="5"/>
-<rect class="node" x="196.9" y="580.0" width="5" height="5"/>
-<rect class="node" x="206.1" y="587.0" width="5" height="5"/>
-<rect class="node" x="206.1" y="580.0" width="5" height="5"/>
-<rect class="node" x="215.2" y="587.0" width="5" height="5"/>
-<rect class="node" x="215.2" y="580.0" width="5" height="5"/>
-<rect class="node" x="224.4" y="587.0" width="5" height="5"/>
-<rect class="node" x="224.4" y="580.0" width="5" height="5"/>
-<rect class="node" x="224.4" y="573.0" width="5" height="5"/>
-<rect class="node" x="242.8" y="587.0" width="5" height="5"/>
-<rect class="node" x="242.8" y="580.0" width="5" height="5"/>
-<rect class="node" x="251.9" y="587.0" width="5" height="5"/>
-<rect class="node" x="251.9" y="580.0" width="5" height="5"/>
-<rect class="node" x="261.1" y="587.0" width="5" height="5"/>
-<rect class="node" x="261.1" y="580.0" width="5" height="5"/>
-<rect class="node" x="270.3" y="587.0" width="5" height="5"/>
-<rect class="node" x="279.4" y="587.0" width="5" height="5"/>
-<rect class="node" x="279.4" y="580.0" width="5" height="5"/>
-<rect class="node" x="279.4" y="573.0" width="5" height="5"/>
-<rect class="node" x="279.4" y="566.0" width="5" height="5"/>
-<rect class="node" x="279.4" y="559.0" width="5" height="5"/>
-<rect class="node" x="288.6" y="587.0" width="5" height="5"/>
-<rect class="node" x="288.6" y="580.0" width="5" height="5"/>
-<rect class="node" x="297.8" y="587.0" width="5" height="5"/>
-<rect class="node" x="297.8" y="580.0" width="5" height="5"/>
-<rect class="node" x="297.8" y="573.0" width="5" height="5"/>
-<rect class="node" x="297.8" y="566.0" width="5" height="5"/>
-<rect class="node" x="297.8" y="559.0" width="5" height="5"/>
-<rect class="node" x="297.8" y="552.0" width="5" height="5"/>
-<rect class="node" x="297.8" y="545.0" width="5" height="5"/>
-<rect class="node" x="307.0" y="587.0" width="5" height="5"/>
-<rect class="node" x="316.1" y="587.0" width="5" height="5"/>
-<rect class="node" x="316.1" y="580.0" width="5" height="5"/>
-<rect class="node" x="316.1" y="573.0" width="5" height="5"/>
-<rect class="node" x="325.3" y="587.0" width="5" height="5"/>
-<rect class="node" x="334.5" y="587.0" width="5" height="5"/>
-<rect class="node" x="334.5" y="580.0" width="5" height="5"/>
-<rect class="node" x="334.5" y="573.0" width="5" height="5"/>
-<rect class="node" x="343.6" y="587.0" width="5" height="5"/>
-<rect class="node" x="352.8" y="587.0" width="5" height="5"/>
-<rect class="node" x="352.8" y="580.0" width="5" height="5"/>
-<rect class="node" x="362.0" y="587.0" width="5" height="5"/>
-<rect class="node" x="362.0" y="580.0" width="5" height="5"/>
-<rect class="node" x="380.3" y="587.0" width="5" height="5"/>
-<rect class="node" x="389.5" y="587.0" width="5" height="5"/>
-<rect class="node" x="389.5" y="580.0" width="5" height="5"/>
-<rect class="node" x="398.7" y="587.0" width="5" height="5"/>
-<rect class="node" x="407.8" y="587.0" width="5" height="5"/>
-<rect class="node" x="407.8" y="580.0" width="5" height="5"/>
-<rect class="node" x="417.0" y="587.0" width="5" height="5"/>
-<rect class="node" x="417.0" y="580.0" width="5" height="5"/>
-<rect class="node" x="417.0" y="573.0" width="5" height="5"/>
-<rect class="node" x="426.2" y="587.0" width="5" height="5"/>
-<rect class="node" x="444.5" y="587.0" width="5" height="5"/>
-<rect class="node" x="444.5" y="580.0" width="5" height="5"/>
-<rect class="node" x="453.7" y="587.0" width="5" height="5"/>
-<rect class="node" x="462.9" y="587.0" width="5" height="5"/>
-<rect class="node" x="472.1" y="587.0" width="5" height="5"/>
-<rect class="node" x="481.2" y="587.0" width="5" height="5"/>
-<rect class="node" x="481.2" y="580.0" width="5" height="5"/>
-<rect class="node" x="527.1" y="587.0" width="5" height="5"/>
-<rect class="node" x="527.1" y="580.0" width="5" height="5"/>
-<rect class="node" x="527.1" y="573.0" width="5" height="5"/>
-<rect class="node" x="536.3" y="587.0" width="5" height="5"/>
-<rect class="node" x="536.3" y="580.0" width="5" height="5"/>
-<rect class="node" x="536.3" y="573.0" width="5" height="5"/>
-<rect class="node" x="545.4" y="587.0" width="5" height="5"/>
-<rect class="node" x="545.4" y="580.0" width="5" height="5"/>
-<rect class="node" x="554.6" y="587.0" width="5" height="5"/>
-<rect class="node" x="591.3" y="587.0" width="5" height="5"/>
-<rect class="node" x="609.6" y="587.0" width="5" height="5"/>
-<rect class="node" x="618.8" y="587.0" width="5" height="5"/>
-<rect class="node" x="628.0" y="587.0" width="5" height="5"/>
-<rect class="node" x="637.1" y="587.0" width="5" height="5"/>
-<rect class="node" x="646.3" y="587.0" width="5" height="5"/>
-<rect class="node" x="646.3" y="580.0" width="5" height="5"/>
-<rect class="node" x="701.4" y="587.0" width="5" height="5"/>
-<rect class="node" x="701.4" y="580.0" width="5" height="5"/>
-<rect class="node" x="728.9" y="587.0" width="5" height="5"/>
-<rect class="node" x="765.6" y="587.0" width="5" height="5"/>
-<rect class="node" x="811.4" y="587.0" width="5" height="5"/>
-<rect class="node" x="829.8" y="587.0" width="5" height="5"/>
-<rect class="node" x="857.3" y="587.0" width="5" height="5"/>
-<rect class="node" x="903.1" y="587.0" width="5" height="5"/>
-<rect class="node" x="912.3" y="587.0" width="5" height="5"/>
-<rect class="node" x="939.8" y="587.0" width="5" height="5"/>
-<rect class="node" x="949.0" y="587.0" width="5" height="5"/>
-<rect class="node" x="958.2" y="587.0" width="5" height="5"/>
+<rect class="node" x="105.1" y="587.0" width="5" height="5"/>
+<rect class="node" x="132.4" y="587.0" width="5" height="5"/>
+<rect class="node" x="132.4" y="580.0" width="5" height="5"/>
+<rect class="node" x="141.5" y="587.0" width="5" height="5"/>
+<rect class="node" x="150.6" y="587.0" width="5" height="5"/>
+<rect class="node" x="159.7" y="587.0" width="5" height="5"/>
+<rect class="node" x="159.7" y="580.0" width="5" height="5"/>
+<rect class="node" x="168.9" y="587.0" width="5" height="5"/>
+<rect class="node" x="168.9" y="580.0" width="5" height="5"/>
+<rect class="node" x="178.0" y="587.0" width="5" height="5"/>
+<rect class="node" x="178.0" y="580.0" width="5" height="5"/>
+<rect class="node" x="178.0" y="573.0" width="5" height="5"/>
+<rect class="node" x="187.1" y="587.0" width="5" height="5"/>
+<rect class="node" x="187.1" y="580.0" width="5" height="5"/>
+<rect class="node" x="187.1" y="573.0" width="5" height="5"/>
+<rect class="node" x="187.1" y="566.0" width="5" height="5"/>
+<rect class="node" x="196.2" y="587.0" width="5" height="5"/>
+<rect class="node" x="196.2" y="580.0" width="5" height="5"/>
+<rect class="node" x="205.3" y="587.0" width="5" height="5"/>
+<rect class="node" x="205.3" y="580.0" width="5" height="5"/>
+<rect class="node" x="214.4" y="587.0" width="5" height="5"/>
+<rect class="node" x="214.4" y="580.0" width="5" height="5"/>
+<rect class="node" x="223.5" y="587.0" width="5" height="5"/>
+<rect class="node" x="223.5" y="580.0" width="5" height="5"/>
+<rect class="node" x="223.5" y="573.0" width="5" height="5"/>
+<rect class="node" x="241.7" y="587.0" width="5" height="5"/>
+<rect class="node" x="241.7" y="580.0" width="5" height="5"/>
+<rect class="node" x="250.8" y="587.0" width="5" height="5"/>
+<rect class="node" x="250.8" y="580.0" width="5" height="5"/>
+<rect class="node" x="259.9" y="587.0" width="5" height="5"/>
+<rect class="node" x="259.9" y="580.0" width="5" height="5"/>
+<rect class="node" x="269.0" y="587.0" width="5" height="5"/>
+<rect class="node" x="278.1" y="587.0" width="5" height="5"/>
+<rect class="node" x="278.1" y="580.0" width="5" height="5"/>
+<rect class="node" x="278.1" y="573.0" width="5" height="5"/>
+<rect class="node" x="278.1" y="566.0" width="5" height="5"/>
+<rect class="node" x="278.1" y="559.0" width="5" height="5"/>
+<rect class="node" x="287.2" y="587.0" width="5" height="5"/>
+<rect class="node" x="287.2" y="580.0" width="5" height="5"/>
+<rect class="node" x="296.3" y="587.0" width="5" height="5"/>
+<rect class="node" x="296.3" y="580.0" width="5" height="5"/>
+<rect class="node" x="296.3" y="573.0" width="5" height="5"/>
+<rect class="node" x="296.3" y="566.0" width="5" height="5"/>
+<rect class="node" x="296.3" y="559.0" width="5" height="5"/>
+<rect class="node" x="296.3" y="552.0" width="5" height="5"/>
+<rect class="node" x="296.3" y="545.0" width="5" height="5"/>
+<rect class="node" x="305.5" y="587.0" width="5" height="5"/>
+<rect class="node" x="314.6" y="587.0" width="5" height="5"/>
+<rect class="node" x="314.6" y="580.0" width="5" height="5"/>
+<rect class="node" x="314.6" y="573.0" width="5" height="5"/>
+<rect class="node" x="323.7" y="587.0" width="5" height="5"/>
+<rect class="node" x="332.8" y="587.0" width="5" height="5"/>
+<rect class="node" x="332.8" y="580.0" width="5" height="5"/>
+<rect class="node" x="332.8" y="573.0" width="5" height="5"/>
+<rect class="node" x="341.9" y="587.0" width="5" height="5"/>
+<rect class="node" x="351.0" y="587.0" width="5" height="5"/>
+<rect class="node" x="351.0" y="580.0" width="5" height="5"/>
+<rect class="node" x="360.1" y="587.0" width="5" height="5"/>
+<rect class="node" x="360.1" y="580.0" width="5" height="5"/>
+<rect class="node" x="378.3" y="587.0" width="5" height="5"/>
+<rect class="node" x="387.4" y="587.0" width="5" height="5"/>
+<rect class="node" x="387.4" y="580.0" width="5" height="5"/>
+<rect class="node" x="396.5" y="587.0" width="5" height="5"/>
+<rect class="node" x="405.6" y="587.0" width="5" height="5"/>
+<rect class="node" x="405.6" y="580.0" width="5" height="5"/>
+<rect class="node" x="414.7" y="587.0" width="5" height="5"/>
+<rect class="node" x="414.7" y="580.0" width="5" height="5"/>
+<rect class="node" x="414.7" y="573.0" width="5" height="5"/>
+<rect class="node" x="423.8" y="587.0" width="5" height="5"/>
+<rect class="node" x="442.1" y="587.0" width="5" height="5"/>
+<rect class="node" x="442.1" y="580.0" width="5" height="5"/>
+<rect class="node" x="451.2" y="587.0" width="5" height="5"/>
+<rect class="node" x="460.3" y="587.0" width="5" height="5"/>
+<rect class="node" x="469.4" y="587.0" width="5" height="5"/>
+<rect class="node" x="478.5" y="587.0" width="5" height="5"/>
+<rect class="node" x="478.5" y="580.0" width="5" height="5"/>
+<rect class="node" x="524.0" y="587.0" width="5" height="5"/>
+<rect class="node" x="524.0" y="580.0" width="5" height="5"/>
+<rect class="node" x="524.0" y="573.0" width="5" height="5"/>
+<rect class="node" x="533.1" y="587.0" width="5" height="5"/>
+<rect class="node" x="533.1" y="580.0" width="5" height="5"/>
+<rect class="node" x="533.1" y="573.0" width="5" height="5"/>
+<rect class="node" x="542.2" y="587.0" width="5" height="5"/>
+<rect class="node" x="542.2" y="580.0" width="5" height="5"/>
+<rect class="node" x="551.3" y="587.0" width="5" height="5"/>
+<rect class="node" x="587.8" y="587.0" width="5" height="5"/>
+<rect class="node" x="606.0" y="587.0" width="5" height="5"/>
+<rect class="node" x="615.1" y="587.0" width="5" height="5"/>
+<rect class="node" x="624.2" y="587.0" width="5" height="5"/>
+<rect class="node" x="633.3" y="587.0" width="5" height="5"/>
+<rect class="node" x="642.4" y="587.0" width="5" height="5"/>
+<rect class="node" x="642.4" y="580.0" width="5" height="5"/>
+<rect class="node" x="697.0" y="587.0" width="5" height="5"/>
+<rect class="node" x="697.0" y="580.0" width="5" height="5"/>
+<rect class="node" x="724.4" y="587.0" width="5" height="5"/>
+<rect class="node" x="760.8" y="587.0" width="5" height="5"/>
+<rect class="node" x="806.3" y="587.0" width="5" height="5"/>
+<rect class="node" x="824.5" y="587.0" width="5" height="5"/>
+<rect class="node" x="851.9" y="587.0" width="5" height="5"/>
+<rect class="node" x="897.4" y="587.0" width="5" height="5"/>
+<rect class="node" x="906.5" y="587.0" width="5" height="5"/>
+<rect class="node" x="933.8" y="587.0" width="5" height="5"/>
+<rect class="node" x="942.9" y="587.0" width="5" height="5"/>
+<rect class="node" x="952.0" y="587.0" width="5" height="5"/>
 <text class="txt" x="40" y="618" font-size="10.5" font-weight="600" letter-spacing=".7">PRS MERGED</text>
 <line class="soft" x1="96" y1="724.0" x2="960" y2="724.0"/>
 <line class="soft" x1="96" y1="676.0" x2="960" y2="676.0" stroke-dasharray="2 3"/>
 <text class="dim" x="88" y="679.5" font-size="10" text-anchor="end" style="font-variant-numeric: tabular-nums">70</text>
 <line class="soft" x1="96" y1="628.0" x2="960" y2="628.0" stroke-dasharray="2 3"/>
 <text class="dim" x="88" y="631.5" font-size="10" text-anchor="end" style="font-variant-numeric: tabular-nums">140</text>
-<path class="rule" stroke-width="1.5" d="M96.0,724.0 L102.3,724.0 L102.3,723.3 L106.4,723.3 L106.4,722.6 L107.2,722.6 L107.2,721.9 L128.9,721.9 L128.9,721.3 L129.8,721.3 L129.8,720.6 L135.7,720.6 L135.7,719.9 L143.9,719.9 L143.9,719.2 L152.0,719.2 L152.0,718.5 L154.6,718.5 L154.6,717.8 L155.8,717.8 L155.8,717.1 L156.5,717.1 L156.5,716.5 L159.7,716.5 L159.7,715.8 L160.0,715.8 L160.0,715.1 L163.1,715.1 L163.1,714.4 L163.6,714.4 L163.6,713.7 L167.9,713.7 L167.9,713.0 L174.9,713.0 L174.9,712.3 L177.6,712.3 L177.6,711.7 L179.8,711.7 L179.8,711.0 L188.2,711.0 L188.2,710.3 L190.8,710.3 L190.8,709.6 L197.2,709.6 L197.2,708.9 L201.2,708.9 L201.2,708.2 L201.5,708.2 L201.5,707.5 L204.9,707.5 L204.9,706.9 L209.0,706.9 L209.0,706.2 L214.0,706.2 L214.0,705.5 L220.7,705.5 L220.7,704.8 L223.8,704.8 L223.8,704.1 L236.0,704.1 L236.0,703.4 L246.2,703.4 L246.2,702.7 L249.0,702.7 L249.0,702.1 L251.9,702.1 L251.9,701.4 L254.3,701.4 L254.3,700.7 L256.1,700.7 L256.1,700.0 L261.5,700.0 L261.5,699.3 L261.7,699.3 L261.7,698.6 L263.3,698.6 L263.3,697.9 L264.2,697.9 L264.2,697.3 L268.4,697.3 L268.4,696.6 L272.9,696.6 L272.9,695.9 L281.1,695.9 L281.1,695.2 L285.4,695.2 L285.4,694.5 L288.1,694.5 L288.1,693.8 L292.3,693.8 L292.3,693.1 L305.2,693.1 L305.2,692.5 L309.9,692.5 L309.9,691.8 L317.3,691.8 L317.3,691.1 L317.6,691.1 L317.6,690.4 L318.9,690.4 L318.9,689.7 L325.3,689.7 L325.3,689.0 L334.6,689.0 L334.6,688.3 L343.3,688.3 L343.3,687.7 L344.3,687.7 L344.3,687.0 L375.7,687.0 L375.7,686.3 L376.5,686.3 L376.5,685.6 L377.8,685.6 L377.8,684.9 L379.3,684.9 L379.3,684.2 L380.1,684.2 L380.1,683.5 L384.8,683.5 L384.8,682.9 L385.8,682.9 L385.8,682.2 L387.3,682.2 L387.3,681.5 L390.7,681.5 L390.7,680.8 L391.0,680.8 L391.0,680.1 L392.3,680.1 L392.3,679.4 L392.5,679.4 L392.5,678.7 L392.9,678.7 L392.9,678.1 L393.5,678.1 L393.5,677.4 L395.8,677.4 L395.8,676.7 L396.5,676.7 L396.5,676.0 L397.3,676.0 L397.3,675.3 L399.2,675.3 L399.2,674.6 L399.4,674.6 L399.4,673.9 L400.1,673.9 L400.1,673.3 L401.5,673.3 L401.5,672.6 L402.4,672.6 L402.4,671.9 L406.1,671.9 L406.1,671.2 L408.8,671.2 L408.8,670.5 L409.7,670.5 L409.7,669.8 L413.0,669.8 L413.0,669.1 L433.7,669.1 L433.7,668.5 L447.7,668.5 L447.7,667.8 L448.1,667.8 L448.1,667.1 L449.1,667.1 L449.1,666.4 L451.9,666.4 L451.9,665.7 L452.7,665.7 L452.7,665.0 L453.3,665.0 L453.3,664.3 L454.9,664.3 L454.9,663.7 L456.9,663.7 L456.9,663.0 L457.8,663.0 L457.8,662.3 L460.3,662.3 L460.3,661.6 L460.4,661.6 L460.4,660.9 L460.7,660.9 L460.7,660.2 L467.5,660.2 L467.5,659.5 L468.1,659.5 L468.1,658.9 L474.2,658.9 L474.2,658.2 L555.8,658.2 L555.8,657.5 L560.9,657.5 L560.9,656.8 L572.0,656.8 L572.0,656.1 L574.6,656.1 L574.6,655.4 L578.4,655.4 L578.4,654.7 L578.8,654.7 L578.8,654.1 L586.2,654.1 L586.2,653.4 L589.5,653.4 L589.5,652.7 L594.3,652.7 L594.3,652.0 L609.6,652.0 L609.6,651.3 L619.3,651.3 L619.3,650.6 L628.6,650.6 L628.6,649.9 L636.3,649.9 L636.3,649.3 L636.8,649.3 L636.8,648.6 L642.3,648.6 L642.3,647.9 L644.1,647.9 L644.1,647.2 L649.6,647.2 L649.6,646.5 L655.1,646.5 L655.1,645.8 L657.9,645.8 L657.9,645.1 L681.3,645.1 L681.3,644.5 L690.3,644.5 L690.3,643.8 L699.3,643.8 L699.3,643.1 L702.0,643.1 L702.0,642.4 L711.7,642.4 L711.7,641.7 L714.5,641.7 L714.5,641.0 L728.6,641.0 L728.6,640.3 L734.4,640.3 L734.4,639.7 L737.7,639.7 L737.7,639.0 L759.6,639.0 L759.6,638.3 L761.0,638.3 L761.0,637.6 L765.2,637.6 L765.2,636.9 L772.1,636.9 L772.1,636.2 L788.5,636.2 L788.5,635.5 L828.1,635.5 L828.1,634.9 L843.1,634.9 L843.1,634.2 L843.9,634.2 L843.9,633.5 L900.4,633.5 L900.4,632.8 L951.6,632.8 L951.6,632.1 L951.8,632.1 L951.8,631.4 L960.0,631.4"/>
+<path class="rule" stroke-width="1.5" d="M96.0,724.0 L102.3,724.0 L102.3,723.3 L106.3,723.3 L106.3,722.6 L107.1,722.6 L107.1,721.9 L128.7,721.9 L128.7,721.3 L129.5,721.3 L129.5,720.6 L135.4,720.6 L135.4,719.9 L143.6,719.9 L143.6,719.2 L151.6,719.2 L151.6,718.5 L154.2,718.5 L154.2,717.8 L155.4,717.8 L155.4,717.1 L156.0,717.1 L156.0,716.5 L159.2,716.5 L159.2,715.8 L159.5,715.8 L159.5,715.1 L162.6,715.1 L162.6,714.4 L163.2,714.4 L163.2,713.7 L167.4,713.7 L167.4,713.0 L174.3,713.0 L174.3,712.3 L177.0,712.3 L177.0,711.7 L179.3,711.7 L179.3,711.0 L187.5,711.0 L187.5,710.3 L190.1,710.3 L190.1,709.6 L196.5,709.6 L196.5,708.9 L200.5,708.9 L200.5,708.2 L200.7,708.2 L200.7,707.5 L204.1,707.5 L204.1,706.9 L208.2,706.9 L208.2,706.2 L213.2,706.2 L213.2,705.5 L219.8,705.5 L219.8,704.8 L222.9,704.8 L222.9,704.1 L235.0,704.1 L235.0,703.4 L245.1,703.4 L245.1,702.7 L247.9,702.7 L247.9,702.1 L250.8,702.1 L250.8,701.4 L253.2,701.4 L253.2,700.7 L254.9,700.7 L254.9,700.0 L260.3,700.0 L260.3,699.3 L260.5,699.3 L260.5,698.6 L262.1,698.6 L262.1,697.9 L263.0,697.9 L263.0,697.3 L267.1,697.3 L267.1,696.6 L271.7,696.6 L271.7,695.9 L279.8,695.9 L279.8,695.2 L284.1,695.2 L284.1,694.5 L286.7,694.5 L286.7,693.8 L290.9,693.8 L290.9,693.1 L303.7,693.1 L303.7,692.5 L308.4,692.5 L308.4,691.8 L315.7,691.8 L315.7,691.1 L316.0,691.1 L316.0,690.4 L317.3,690.4 L317.3,689.7 L323.7,689.7 L323.7,689.0 L332.9,689.0 L332.9,688.3 L341.6,688.3 L341.6,687.7 L342.5,687.7 L342.5,687.0 L373.7,687.0 L373.7,686.3 L374.5,686.3 L374.5,685.6 L375.8,685.6 L375.8,684.9 L377.2,684.9 L377.2,684.2 L378.1,684.2 L378.1,683.5 L382.7,683.5 L382.7,682.9 L383.7,682.9 L383.7,682.2 L385.2,682.2 L385.2,681.5 L388.6,681.5 L388.6,680.8 L388.9,680.8 L388.9,680.1 L390.1,680.1 L390.1,679.4 L390.4,679.4 L390.4,678.7 L390.8,678.7 L390.8,678.1 L391.4,678.1 L391.4,677.4 L393.6,677.4 L393.6,676.7 L394.4,676.7 L394.4,676.0 L395.2,676.0 L395.2,675.3 L397.1,675.3 L397.1,674.6 L397.3,674.6 L397.3,673.9 L397.9,673.9 L397.9,673.3 L399.3,673.3 L399.3,672.6 L400.2,672.6 L400.2,671.9 L403.9,671.9 L403.9,671.2 L406.5,671.2 L406.5,670.5 L407.4,670.5 L407.4,669.8 L410.8,669.8 L410.8,669.1 L431.3,669.1 L431.3,668.5 L445.2,668.5 L445.2,667.8 L445.6,667.8 L445.6,667.1 L446.6,667.1 L446.6,666.4 L449.3,666.4 L449.3,665.7 L450.2,665.7 L450.2,665.0 L450.8,665.0 L450.8,664.3 L452.3,664.3 L452.3,663.7 L454.3,663.7 L454.3,663.0 L455.3,663.0 L455.3,662.3 L457.7,662.3 L457.7,661.6 L457.8,661.6 L457.8,660.9 L458.1,660.9 L458.1,660.2 L464.8,660.2 L464.8,659.5 L465.4,659.5 L465.4,658.9 L471.5,658.9 L471.5,658.2 L552.6,658.2 L552.6,657.5 L557.6,657.5 L557.6,656.8 L568.6,656.8 L568.6,656.1 L571.2,656.1 L571.2,655.4 L575.0,655.4 L575.0,654.7 L575.3,654.7 L575.3,654.1 L582.7,654.1 L582.7,653.4 L585.9,653.4 L585.9,652.7 L590.7,652.7 L590.7,652.0 L605.9,652.0 L605.9,651.3 L615.5,651.3 L615.5,650.6 L624.8,650.6 L624.8,649.9 L632.5,649.9 L632.5,649.3 L632.9,649.3 L632.9,648.6 L638.4,648.6 L638.4,647.9 L640.2,647.9 L640.2,647.2 L645.7,647.2 L645.7,646.5 L651.1,646.5 L651.1,645.8 L653.9,645.8 L653.9,645.1 L677.2,645.1 L677.2,644.5 L686.1,644.5 L686.1,643.8 L695.0,643.8 L695.0,643.1 L697.7,643.1 L697.7,642.4 L707.4,642.4 L707.4,641.7 L710.1,641.7 L710.1,641.0 L724.1,641.0 L724.1,640.3 L729.8,640.3 L729.8,639.7 L733.1,639.7 L733.1,639.0 L754.9,639.0 L754.9,638.3 L756.2,638.3 L756.2,637.6 L760.5,637.6 L760.5,636.9 L767.3,636.9 L767.3,636.2 L783.6,636.2 L783.6,635.5 L822.9,635.5 L822.9,634.9 L837.7,634.9 L837.7,634.2 L838.6,634.2 L838.6,633.5 L894.7,633.5 L894.7,632.8 L945.5,632.8 L945.5,632.1 L945.7,632.1 L945.7,631.4 L960.0,631.4"/>
 <line class="rule" x1="102.3" y1="724.0" x2="102.3" y2="730.0"/>
-<line class="rule" x1="106.4" y1="724.0" x2="106.4" y2="730.0"/>
-<line class="rule" x1="107.2" y1="724.0" x2="107.2" y2="730.0"/>
-<line class="rule" x1="128.9" y1="724.0" x2="128.9" y2="730.0"/>
-<line class="rule" x1="129.8" y1="724.0" x2="129.8" y2="730.0"/>
-<line class="rule" x1="135.7" y1="724.0" x2="135.7" y2="730.0"/>
-<line class="rule" x1="143.9" y1="724.0" x2="143.9" y2="730.0"/>
-<line class="rule" x1="152.0" y1="724.0" x2="152.0" y2="730.0"/>
-<line class="rule" x1="154.6" y1="724.0" x2="154.6" y2="730.0"/>
-<line class="rule" x1="155.8" y1="724.0" x2="155.8" y2="730.0"/>
-<line class="rule" x1="156.5" y1="724.0" x2="156.5" y2="730.0"/>
-<line class="rule" x1="159.7" y1="724.0" x2="159.7" y2="730.0"/>
-<line class="rule" x1="160.0" y1="724.0" x2="160.0" y2="730.0"/>
-<line class="rule" x1="163.1" y1="724.0" x2="163.1" y2="730.0"/>
-<line class="rule" x1="163.6" y1="724.0" x2="163.6" y2="730.0"/>
-<line class="rule" x1="167.9" y1="724.0" x2="167.9" y2="730.0"/>
-<line class="rule" x1="174.9" y1="724.0" x2="174.9" y2="730.0"/>
-<line class="rule" x1="177.6" y1="724.0" x2="177.6" y2="730.0"/>
-<line class="rule" x1="179.8" y1="724.0" x2="179.8" y2="730.0"/>
-<line class="rule" x1="188.2" y1="724.0" x2="188.2" y2="730.0"/>
-<line class="rule" x1="190.8" y1="724.0" x2="190.8" y2="730.0"/>
-<line class="rule" x1="197.2" y1="724.0" x2="197.2" y2="730.0"/>
-<line class="rule" x1="201.2" y1="724.0" x2="201.2" y2="730.0"/>
-<line class="rule" x1="201.5" y1="724.0" x2="201.5" y2="730.0"/>
-<line class="rule" x1="204.9" y1="724.0" x2="204.9" y2="730.0"/>
-<line class="rule" x1="209.0" y1="724.0" x2="209.0" y2="730.0"/>
-<line class="rule" x1="214.0" y1="724.0" x2="214.0" y2="730.0"/>
-<line class="rule" x1="220.7" y1="724.0" x2="220.7" y2="730.0"/>
-<line class="rule" x1="223.8" y1="724.0" x2="223.8" y2="730.0"/>
-<line class="rule" x1="236.0" y1="724.0" x2="236.0" y2="730.0"/>
-<line class="rule" x1="246.2" y1="724.0" x2="246.2" y2="730.0"/>
-<line class="rule" x1="249.0" y1="724.0" x2="249.0" y2="730.0"/>
-<line class="rule" x1="251.9" y1="724.0" x2="251.9" y2="730.0"/>
-<line class="rule" x1="254.3" y1="724.0" x2="254.3" y2="730.0"/>
-<line class="rule" x1="256.1" y1="724.0" x2="256.1" y2="730.0"/>
-<line class="rule" x1="261.5" y1="724.0" x2="261.5" y2="730.0"/>
-<line class="rule" x1="261.7" y1="724.0" x2="261.7" y2="730.0"/>
-<line class="rule" x1="263.3" y1="724.0" x2="263.3" y2="730.0"/>
-<line class="rule" x1="264.2" y1="724.0" x2="264.2" y2="730.0"/>
-<line class="rule" x1="268.4" y1="724.0" x2="268.4" y2="730.0"/>
-<line class="rule" x1="272.9" y1="724.0" x2="272.9" y2="730.0"/>
-<line class="rule" x1="281.1" y1="724.0" x2="281.1" y2="730.0"/>
-<line class="rule" x1="285.4" y1="724.0" x2="285.4" y2="730.0"/>
-<line class="rule" x1="288.1" y1="724.0" x2="288.1" y2="730.0"/>
-<line class="rule" x1="292.3" y1="724.0" x2="292.3" y2="730.0"/>
-<line class="rule" x1="305.2" y1="724.0" x2="305.2" y2="730.0"/>
-<line class="rule" x1="309.9" y1="724.0" x2="309.9" y2="730.0"/>
+<line class="rule" x1="106.3" y1="724.0" x2="106.3" y2="730.0"/>
+<line class="rule" x1="107.1" y1="724.0" x2="107.1" y2="730.0"/>
+<line class="rule" x1="128.7" y1="724.0" x2="128.7" y2="730.0"/>
+<line class="rule" x1="129.5" y1="724.0" x2="129.5" y2="730.0"/>
+<line class="rule" x1="135.4" y1="724.0" x2="135.4" y2="730.0"/>
+<line class="rule" x1="143.6" y1="724.0" x2="143.6" y2="730.0"/>
+<line class="rule" x1="151.6" y1="724.0" x2="151.6" y2="730.0"/>
+<line class="rule" x1="154.2" y1="724.0" x2="154.2" y2="730.0"/>
+<line class="rule" x1="155.4" y1="724.0" x2="155.4" y2="730.0"/>
+<line class="rule" x1="156.0" y1="724.0" x2="156.0" y2="730.0"/>
+<line class="rule" x1="159.2" y1="724.0" x2="159.2" y2="730.0"/>
+<line class="rule" x1="159.5" y1="724.0" x2="159.5" y2="730.0"/>
+<line class="rule" x1="162.6" y1="724.0" x2="162.6" y2="730.0"/>
+<line class="rule" x1="163.2" y1="724.0" x2="163.2" y2="730.0"/>
+<line class="rule" x1="167.4" y1="724.0" x2="167.4" y2="730.0"/>
+<line class="rule" x1="174.3" y1="724.0" x2="174.3" y2="730.0"/>
+<line class="rule" x1="177.0" y1="724.0" x2="177.0" y2="730.0"/>
+<line class="rule" x1="179.3" y1="724.0" x2="179.3" y2="730.0"/>
+<line class="rule" x1="187.5" y1="724.0" x2="187.5" y2="730.0"/>
+<line class="rule" x1="190.1" y1="724.0" x2="190.1" y2="730.0"/>
+<line class="rule" x1="196.5" y1="724.0" x2="196.5" y2="730.0"/>
+<line class="rule" x1="200.5" y1="724.0" x2="200.5" y2="730.0"/>
+<line class="rule" x1="200.7" y1="724.0" x2="200.7" y2="730.0"/>
+<line class="rule" x1="204.1" y1="724.0" x2="204.1" y2="730.0"/>
+<line class="rule" x1="208.2" y1="724.0" x2="208.2" y2="730.0"/>
+<line class="rule" x1="213.2" y1="724.0" x2="213.2" y2="730.0"/>
+<line class="rule" x1="219.8" y1="724.0" x2="219.8" y2="730.0"/>
+<line class="rule" x1="222.9" y1="724.0" x2="222.9" y2="730.0"/>
+<line class="rule" x1="235.0" y1="724.0" x2="235.0" y2="730.0"/>
+<line class="rule" x1="245.1" y1="724.0" x2="245.1" y2="730.0"/>
+<line class="rule" x1="247.9" y1="724.0" x2="247.9" y2="730.0"/>
+<line class="rule" x1="250.8" y1="724.0" x2="250.8" y2="730.0"/>
+<line class="rule" x1="253.2" y1="724.0" x2="253.2" y2="730.0"/>
+<line class="rule" x1="254.9" y1="724.0" x2="254.9" y2="730.0"/>
+<line class="rule" x1="260.3" y1="724.0" x2="260.3" y2="730.0"/>
+<line class="rule" x1="260.5" y1="724.0" x2="260.5" y2="730.0"/>
+<line class="rule" x1="262.1" y1="724.0" x2="262.1" y2="730.0"/>
+<line class="rule" x1="263.0" y1="724.0" x2="263.0" y2="730.0"/>
+<line class="rule" x1="267.1" y1="724.0" x2="267.1" y2="730.0"/>
+<line class="rule" x1="271.7" y1="724.0" x2="271.7" y2="730.0"/>
+<line class="rule" x1="279.8" y1="724.0" x2="279.8" y2="730.0"/>
+<line class="rule" x1="284.1" y1="724.0" x2="284.1" y2="730.0"/>
+<line class="rule" x1="286.7" y1="724.0" x2="286.7" y2="730.0"/>
+<line class="rule" x1="290.9" y1="724.0" x2="290.9" y2="730.0"/>
+<line class="rule" x1="303.7" y1="724.0" x2="303.7" y2="730.0"/>
+<line class="rule" x1="308.4" y1="724.0" x2="308.4" y2="730.0"/>
+<line class="rule" x1="315.7" y1="724.0" x2="315.7" y2="730.0"/>
+<line class="rule" x1="316.0" y1="724.0" x2="316.0" y2="730.0"/>
 <line class="rule" x1="317.3" y1="724.0" x2="317.3" y2="730.0"/>
-<line class="rule" x1="317.6" y1="724.0" x2="317.6" y2="730.0"/>
-<line class="rule" x1="318.9" y1="724.0" x2="318.9" y2="730.0"/>
-<line class="rule" x1="325.3" y1="724.0" x2="325.3" y2="730.0"/>
-<line class="rule" x1="334.6" y1="724.0" x2="334.6" y2="730.0"/>
-<line class="rule" x1="343.3" y1="724.0" x2="343.3" y2="730.0"/>
-<line class="rule" x1="344.3" y1="724.0" x2="344.3" y2="730.0"/>
-<line class="rule" x1="375.7" y1="724.0" x2="375.7" y2="730.0"/>
-<line class="rule" x1="376.5" y1="724.0" x2="376.5" y2="730.0"/>
-<line class="rule" x1="377.8" y1="724.0" x2="377.8" y2="730.0"/>
-<line class="rule" x1="379.3" y1="724.0" x2="379.3" y2="730.0"/>
-<line class="rule" x1="380.1" y1="724.0" x2="380.1" y2="730.0"/>
-<line class="rule" x1="384.8" y1="724.0" x2="384.8" y2="730.0"/>
-<line class="rule" x1="385.8" y1="724.0" x2="385.8" y2="730.0"/>
-<line class="rule" x1="387.3" y1="724.0" x2="387.3" y2="730.0"/>
-<line class="rule" x1="390.7" y1="724.0" x2="390.7" y2="730.0"/>
-<line class="rule" x1="391.0" y1="724.0" x2="391.0" y2="730.0"/>
-<line class="rule" x1="392.3" y1="724.0" x2="392.3" y2="730.0"/>
-<line class="rule" x1="392.5" y1="724.0" x2="392.5" y2="730.0"/>
-<line class="rule" x1="392.9" y1="724.0" x2="392.9" y2="730.0"/>
-<line class="rule" x1="393.5" y1="724.0" x2="393.5" y2="730.0"/>
-<line class="rule" x1="395.8" y1="724.0" x2="395.8" y2="730.0"/>
-<line class="rule" x1="396.5" y1="724.0" x2="396.5" y2="730.0"/>
+<line class="rule" x1="323.7" y1="724.0" x2="323.7" y2="730.0"/>
+<line class="rule" x1="332.9" y1="724.0" x2="332.9" y2="730.0"/>
+<line class="rule" x1="341.6" y1="724.0" x2="341.6" y2="730.0"/>
+<line class="rule" x1="342.5" y1="724.0" x2="342.5" y2="730.0"/>
+<line class="rule" x1="373.7" y1="724.0" x2="373.7" y2="730.0"/>
+<line class="rule" x1="374.5" y1="724.0" x2="374.5" y2="730.0"/>
+<line class="rule" x1="375.8" y1="724.0" x2="375.8" y2="730.0"/>
+<line class="rule" x1="377.2" y1="724.0" x2="377.2" y2="730.0"/>
+<line class="rule" x1="378.1" y1="724.0" x2="378.1" y2="730.0"/>
+<line class="rule" x1="382.7" y1="724.0" x2="382.7" y2="730.0"/>
+<line class="rule" x1="383.7" y1="724.0" x2="383.7" y2="730.0"/>
+<line class="rule" x1="385.2" y1="724.0" x2="385.2" y2="730.0"/>
+<line class="rule" x1="388.6" y1="724.0" x2="388.6" y2="730.0"/>
+<line class="rule" x1="388.9" y1="724.0" x2="388.9" y2="730.0"/>
+<line class="rule" x1="390.1" y1="724.0" x2="390.1" y2="730.0"/>
+<line class="rule" x1="390.4" y1="724.0" x2="390.4" y2="730.0"/>
+<line class="rule" x1="390.8" y1="724.0" x2="390.8" y2="730.0"/>
+<line class="rule" x1="391.4" y1="724.0" x2="391.4" y2="730.0"/>
+<line class="rule" x1="393.6" y1="724.0" x2="393.6" y2="730.0"/>
+<line class="rule" x1="394.4" y1="724.0" x2="394.4" y2="730.0"/>
+<line class="rule" x1="395.2" y1="724.0" x2="395.2" y2="730.0"/>
+<line class="rule" x1="397.1" y1="724.0" x2="397.1" y2="730.0"/>
 <line class="rule" x1="397.3" y1="724.0" x2="397.3" y2="730.0"/>
-<line class="rule" x1="399.2" y1="724.0" x2="399.2" y2="730.0"/>
-<line class="rule" x1="399.4" y1="724.0" x2="399.4" y2="730.0"/>
-<line class="rule" x1="400.1" y1="724.0" x2="400.1" y2="730.0"/>
-<line class="rule" x1="401.5" y1="724.0" x2="401.5" y2="730.0"/>
-<line class="rule" x1="402.4" y1="724.0" x2="402.4" y2="730.0"/>
-<line class="rule" x1="406.1" y1="724.0" x2="406.1" y2="730.0"/>
-<line class="rule" x1="408.8" y1="724.0" x2="408.8" y2="730.0"/>
-<line class="rule" x1="409.7" y1="724.0" x2="409.7" y2="730.0"/>
-<line class="rule" x1="413.0" y1="724.0" x2="413.0" y2="730.0"/>
-<line class="rule" x1="433.7" y1="724.0" x2="433.7" y2="730.0"/>
-<line class="rule" x1="447.7" y1="724.0" x2="447.7" y2="730.0"/>
-<line class="rule" x1="448.1" y1="724.0" x2="448.1" y2="730.0"/>
-<line class="rule" x1="449.1" y1="724.0" x2="449.1" y2="730.0"/>
-<line class="rule" x1="451.9" y1="724.0" x2="451.9" y2="730.0"/>
-<line class="rule" x1="452.7" y1="724.0" x2="452.7" y2="730.0"/>
-<line class="rule" x1="453.3" y1="724.0" x2="453.3" y2="730.0"/>
-<line class="rule" x1="454.9" y1="724.0" x2="454.9" y2="730.0"/>
-<line class="rule" x1="456.9" y1="724.0" x2="456.9" y2="730.0"/>
+<line class="rule" x1="397.9" y1="724.0" x2="397.9" y2="730.0"/>
+<line class="rule" x1="399.3" y1="724.0" x2="399.3" y2="730.0"/>
+<line class="rule" x1="400.2" y1="724.0" x2="400.2" y2="730.0"/>
+<line class="rule" x1="403.9" y1="724.0" x2="403.9" y2="730.0"/>
+<line class="rule" x1="406.5" y1="724.0" x2="406.5" y2="730.0"/>
+<line class="rule" x1="407.4" y1="724.0" x2="407.4" y2="730.0"/>
+<line class="rule" x1="410.8" y1="724.0" x2="410.8" y2="730.0"/>
+<line class="rule" x1="431.3" y1="724.0" x2="431.3" y2="730.0"/>
+<line class="rule" x1="445.2" y1="724.0" x2="445.2" y2="730.0"/>
+<line class="rule" x1="445.6" y1="724.0" x2="445.6" y2="730.0"/>
+<line class="rule" x1="446.6" y1="724.0" x2="446.6" y2="730.0"/>
+<line class="rule" x1="449.3" y1="724.0" x2="449.3" y2="730.0"/>
+<line class="rule" x1="450.2" y1="724.0" x2="450.2" y2="730.0"/>
+<line class="rule" x1="450.8" y1="724.0" x2="450.8" y2="730.0"/>
+<line class="rule" x1="452.3" y1="724.0" x2="452.3" y2="730.0"/>
+<line class="rule" x1="454.3" y1="724.0" x2="454.3" y2="730.0"/>
+<line class="rule" x1="455.3" y1="724.0" x2="455.3" y2="730.0"/>
+<line class="rule" x1="457.7" y1="724.0" x2="457.7" y2="730.0"/>
 <line class="rule" x1="457.8" y1="724.0" x2="457.8" y2="730.0"/>
-<line class="rule" x1="460.3" y1="724.0" x2="460.3" y2="730.0"/>
-<line class="rule" x1="460.4" y1="724.0" x2="460.4" y2="730.0"/>
-<line class="rule" x1="460.7" y1="724.0" x2="460.7" y2="730.0"/>
-<line class="rule" x1="467.5" y1="724.0" x2="467.5" y2="730.0"/>
-<line class="rule" x1="468.1" y1="724.0" x2="468.1" y2="730.0"/>
-<line class="rule" x1="474.2" y1="724.0" x2="474.2" y2="730.0"/>
-<line class="rule" x1="555.8" y1="724.0" x2="555.8" y2="730.0"/>
-<line class="rule" x1="560.9" y1="724.0" x2="560.9" y2="730.0"/>
-<line class="rule" x1="572.0" y1="724.0" x2="572.0" y2="730.0"/>
-<line class="rule" x1="574.6" y1="724.0" x2="574.6" y2="730.0"/>
-<line class="rule" x1="578.4" y1="724.0" x2="578.4" y2="730.0"/>
-<line class="rule" x1="578.8" y1="724.0" x2="578.8" y2="730.0"/>
-<line class="rule" x1="586.2" y1="724.0" x2="586.2" y2="730.0"/>
-<line class="rule" x1="589.5" y1="724.0" x2="589.5" y2="730.0"/>
-<line class="rule" x1="594.3" y1="724.0" x2="594.3" y2="730.0"/>
-<line class="rule" x1="609.6" y1="724.0" x2="609.6" y2="730.0"/>
-<line class="rule" x1="619.3" y1="724.0" x2="619.3" y2="730.0"/>
-<line class="rule" x1="628.6" y1="724.0" x2="628.6" y2="730.0"/>
-<line class="rule" x1="636.3" y1="724.0" x2="636.3" y2="730.0"/>
-<line class="rule" x1="636.8" y1="724.0" x2="636.8" y2="730.0"/>
-<line class="rule" x1="642.3" y1="724.0" x2="642.3" y2="730.0"/>
-<line class="rule" x1="644.1" y1="724.0" x2="644.1" y2="730.0"/>
-<line class="rule" x1="649.6" y1="724.0" x2="649.6" y2="730.0"/>
-<line class="rule" x1="655.1" y1="724.0" x2="655.1" y2="730.0"/>
-<line class="rule" x1="657.9" y1="724.0" x2="657.9" y2="730.0"/>
-<line class="rule" x1="681.3" y1="724.0" x2="681.3" y2="730.0"/>
-<line class="rule" x1="690.3" y1="724.0" x2="690.3" y2="730.0"/>
-<line class="rule" x1="699.3" y1="724.0" x2="699.3" y2="730.0"/>
-<line class="rule" x1="702.0" y1="724.0" x2="702.0" y2="730.0"/>
-<line class="rule" x1="711.7" y1="724.0" x2="711.7" y2="730.0"/>
-<line class="rule" x1="714.5" y1="724.0" x2="714.5" y2="730.0"/>
-<line class="rule" x1="728.6" y1="724.0" x2="728.6" y2="730.0"/>
-<line class="rule" x1="734.4" y1="724.0" x2="734.4" y2="730.0"/>
-<line class="rule" x1="737.7" y1="724.0" x2="737.7" y2="730.0"/>
-<line class="rule" x1="759.6" y1="724.0" x2="759.6" y2="730.0"/>
-<line class="rule" x1="761.0" y1="724.0" x2="761.0" y2="730.0"/>
-<line class="rule" x1="765.2" y1="724.0" x2="765.2" y2="730.0"/>
-<line class="rule" x1="772.1" y1="724.0" x2="772.1" y2="730.0"/>
-<line class="rule" x1="788.5" y1="724.0" x2="788.5" y2="730.0"/>
-<line class="rule" x1="828.1" y1="724.0" x2="828.1" y2="730.0"/>
-<line class="rule" x1="843.1" y1="724.0" x2="843.1" y2="730.0"/>
-<line class="rule" x1="843.9" y1="724.0" x2="843.9" y2="730.0"/>
-<line class="rule" x1="900.4" y1="724.0" x2="900.4" y2="730.0"/>
-<line class="rule" x1="951.6" y1="724.0" x2="951.6" y2="730.0"/>
-<line class="rule" x1="951.8" y1="724.0" x2="951.8" y2="730.0"/>
+<line class="rule" x1="458.1" y1="724.0" x2="458.1" y2="730.0"/>
+<line class="rule" x1="464.8" y1="724.0" x2="464.8" y2="730.0"/>
+<line class="rule" x1="465.4" y1="724.0" x2="465.4" y2="730.0"/>
+<line class="rule" x1="471.5" y1="724.0" x2="471.5" y2="730.0"/>
+<line class="rule" x1="552.6" y1="724.0" x2="552.6" y2="730.0"/>
+<line class="rule" x1="557.6" y1="724.0" x2="557.6" y2="730.0"/>
+<line class="rule" x1="568.6" y1="724.0" x2="568.6" y2="730.0"/>
+<line class="rule" x1="571.2" y1="724.0" x2="571.2" y2="730.0"/>
+<line class="rule" x1="575.0" y1="724.0" x2="575.0" y2="730.0"/>
+<line class="rule" x1="575.3" y1="724.0" x2="575.3" y2="730.0"/>
+<line class="rule" x1="582.7" y1="724.0" x2="582.7" y2="730.0"/>
+<line class="rule" x1="585.9" y1="724.0" x2="585.9" y2="730.0"/>
+<line class="rule" x1="590.7" y1="724.0" x2="590.7" y2="730.0"/>
+<line class="rule" x1="605.9" y1="724.0" x2="605.9" y2="730.0"/>
+<line class="rule" x1="615.5" y1="724.0" x2="615.5" y2="730.0"/>
+<line class="rule" x1="624.8" y1="724.0" x2="624.8" y2="730.0"/>
+<line class="rule" x1="632.5" y1="724.0" x2="632.5" y2="730.0"/>
+<line class="rule" x1="632.9" y1="724.0" x2="632.9" y2="730.0"/>
+<line class="rule" x1="638.4" y1="724.0" x2="638.4" y2="730.0"/>
+<line class="rule" x1="640.2" y1="724.0" x2="640.2" y2="730.0"/>
+<line class="rule" x1="645.7" y1="724.0" x2="645.7" y2="730.0"/>
+<line class="rule" x1="651.1" y1="724.0" x2="651.1" y2="730.0"/>
+<line class="rule" x1="653.9" y1="724.0" x2="653.9" y2="730.0"/>
+<line class="rule" x1="677.2" y1="724.0" x2="677.2" y2="730.0"/>
+<line class="rule" x1="686.1" y1="724.0" x2="686.1" y2="730.0"/>
+<line class="rule" x1="695.0" y1="724.0" x2="695.0" y2="730.0"/>
+<line class="rule" x1="697.7" y1="724.0" x2="697.7" y2="730.0"/>
+<line class="rule" x1="707.4" y1="724.0" x2="707.4" y2="730.0"/>
+<line class="rule" x1="710.1" y1="724.0" x2="710.1" y2="730.0"/>
+<line class="rule" x1="724.1" y1="724.0" x2="724.1" y2="730.0"/>
+<line class="rule" x1="729.8" y1="724.0" x2="729.8" y2="730.0"/>
+<line class="rule" x1="733.1" y1="724.0" x2="733.1" y2="730.0"/>
+<line class="rule" x1="754.9" y1="724.0" x2="754.9" y2="730.0"/>
+<line class="rule" x1="756.2" y1="724.0" x2="756.2" y2="730.0"/>
+<line class="rule" x1="760.5" y1="724.0" x2="760.5" y2="730.0"/>
+<line class="rule" x1="767.3" y1="724.0" x2="767.3" y2="730.0"/>
+<line class="rule" x1="783.6" y1="724.0" x2="783.6" y2="730.0"/>
+<line class="rule" x1="822.9" y1="724.0" x2="822.9" y2="730.0"/>
+<line class="rule" x1="837.7" y1="724.0" x2="837.7" y2="730.0"/>
+<line class="rule" x1="838.6" y1="724.0" x2="838.6" y2="730.0"/>
+<line class="rule" x1="894.7" y1="724.0" x2="894.7" y2="730.0"/>
+<line class="rule" x1="945.5" y1="724.0" x2="945.5" y2="730.0"/>
+<line class="rule" x1="945.7" y1="724.0" x2="945.7" y2="730.0"/>
 <text class="txt halo" x="954.0" y="623.4" font-size="10.5" text-anchor="end" style="font-variant-numeric: tabular-nums">135 MERGED</text>
 <line class="rule" x1="96" y1="724" x2="960" y2="724"/>
 <line class="rule" x1="96.0" y1="724" x2="96.0" y2="730"/>
 <line class="soft" x1="96.0" y1="216" x2="96.0" y2="724" stroke-dasharray="1 4"/>
 <text class="txt2" x="96.0" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">10:30 AM</text>
-<line class="rule" x1="233.6" y1="724" x2="233.6" y2="730"/>
-<line class="soft" x1="233.6" y1="216" x2="233.6" y2="724" stroke-dasharray="1 4"/>
-<text class="txt2" x="233.6" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">11:00 AM</text>
-<line class="rule" x1="371.2" y1="724" x2="371.2" y2="730"/>
-<line class="soft" x1="371.2" y1="216" x2="371.2" y2="724" stroke-dasharray="1 4"/>
-<text class="txt2" x="371.2" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">11:30 AM</text>
-<line class="rule" x1="508.7" y1="724" x2="508.7" y2="730"/>
-<line class="soft" x1="508.7" y1="216" x2="508.7" y2="724" stroke-dasharray="1 4"/>
-<text class="txt2" x="508.7" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">12:00 PM</text>
-<line class="rule" x1="646.3" y1="724" x2="646.3" y2="730"/>
-<line class="soft" x1="646.3" y1="216" x2="646.3" y2="724" stroke-dasharray="1 4"/>
-<text class="txt2" x="646.3" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">12:30 PM</text>
-<line class="rule" x1="783.9" y1="724" x2="783.9" y2="730"/>
-<line class="soft" x1="783.9" y1="216" x2="783.9" y2="724" stroke-dasharray="1 4"/>
-<text class="txt2" x="783.9" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">1:00 PM</text>
-<line class="rule" x1="921.5" y1="724" x2="921.5" y2="730"/>
-<line class="soft" x1="921.5" y1="216" x2="921.5" y2="724" stroke-dasharray="1 4"/>
-<text class="txt2" x="921.5" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">1:30 PM</text>
+<line class="rule" x1="232.6" y1="724" x2="232.6" y2="730"/>
+<line class="soft" x1="232.6" y1="216" x2="232.6" y2="724" stroke-dasharray="1 4"/>
+<text class="txt2" x="232.6" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">11:00 AM</text>
+<line class="rule" x1="369.2" y1="724" x2="369.2" y2="730"/>
+<line class="soft" x1="369.2" y1="216" x2="369.2" y2="724" stroke-dasharray="1 4"/>
+<text class="txt2" x="369.2" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">11:30 AM</text>
+<line class="rule" x1="505.8" y1="724" x2="505.8" y2="730"/>
+<line class="soft" x1="505.8" y1="216" x2="505.8" y2="724" stroke-dasharray="1 4"/>
+<text class="txt2" x="505.8" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">12:00 PM</text>
+<line class="rule" x1="642.4" y1="724" x2="642.4" y2="730"/>
+<line class="soft" x1="642.4" y1="216" x2="642.4" y2="724" stroke-dasharray="1 4"/>
+<text class="txt2" x="642.4" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">12:30 PM</text>
+<line class="rule" x1="779.0" y1="724" x2="779.0" y2="730"/>
+<line class="soft" x1="779.0" y1="216" x2="779.0" y2="724" stroke-dasharray="1 4"/>
+<text class="txt2" x="779.0" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">1:00 PM</text>
+<line class="rule" x1="915.6" y1="724" x2="915.6" y2="730"/>
+<line class="soft" x1="915.6" y1="216" x2="915.6" y2="724" stroke-dasharray="1 4"/>
+<text class="txt2" x="915.6" y="744" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">1:30 PM</text>
 <line class="accs" x1="960.0" y1="216" x2="960.0" y2="724"/>
-<text class="acc" x="960.0" y="760" font-size="10.5" font-weight="600" text-anchor="end" letter-spacing=".5">SNAPSHOT 1:38 PM</text>
+<text class="acc" x="960.0" y="760" font-size="10.5" font-weight="600" text-anchor="end" letter-spacing=".5">SNAPSHOT 1:40 PM</text>
 <text class="dim" x="40" y="790" font-size="10" letter-spacing=".4">SOURCE: c11 EVENT LOG (PANEL OPEN/CLOSE, MAILBOX) AND THE TEAM REPO'S MERGED PULL REQUESTS · TIMES PACIFIC</text>
 </svg>

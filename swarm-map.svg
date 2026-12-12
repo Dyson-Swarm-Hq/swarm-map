@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1240" width="1000" height="1240" role="img" aria-labelledby="t d">
 <title id="t">Dyson Swarm: the agent swarm that built it</title>
-<desc id="d">145 agent seats in 5 c11 workspaces, 1987 mail messages between them, launch lineage, on Saturday December 12 2026.</desc>
+<desc id="d">145 agent seats in 5 c11 workspaces, 2003 mail messages between them, launch lineage, on Saturday December 12 2026.</desc>
 <style>
   svg { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace; }
   .bg { fill: #FFFFFF; }
@@ -51,7 +51,7 @@
 <text class="txt" x="203.3" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">4</text>
 <line class="soft" x1="346.7" y1="124" x2="346.7" y2="170"/>
 <text class="txt2" x="356.7" y="140" font-size="10.5" letter-spacing=".6">MAIL</text>
-<text class="txt" x="356.7" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">1,987</text>
+<text class="txt" x="356.7" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">2,003</text>
 <line class="soft" x1="500.0" y1="124" x2="500.0" y2="170"/>
 <text class="txt2" x="510.0" y="140" font-size="10.5" letter-spacing=".6">LAUNCHES</text>
 <text class="txt" x="510.0" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">125</text>
@@ -201,9 +201,8 @@
 <path class="mail e" data-a="64" data-b="141" data-c="1" d="M611.2,542.0 Q570.6,667.8 792.5,792.8" stroke-width="1.16" stroke-opacity="0.19"/>
 <path class="mail e" data-a="13" data-b="141" data-c="1" d="M500.0,668.0 Q551.2,689.8 792.5,792.8" stroke-width="1.16" stroke-opacity="0.19"/>
 <path class="mail e" data-a="140" data-b="19" data-c="1" d="M732.4,450.9 Q570.0,631.5 667.8,676.4" stroke-width="1.16" stroke-opacity="0.19"/>
-<path class="mail e" data-a="84" data-b="140" data-c="1" d="M345.2,733.3 Q513.6,641.4 732.4,450.9" stroke-width="1.16" stroke-opacity="0.19"/>
 <path class="mail e" data-a="19" data-b="139" data-c="1" d="M667.8,676.4 Q568.4,629.8 722.9,441.2" stroke-width="1.16" stroke-opacity="0.19"/>
-<path class="mail e" data-a="52" data-b="139" data-c="1" d="M692.3,414.8 Q572.7,584.0 722.9,441.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="144" data-c="1" d="M500.0,668.0 Q444.5,663.5 183.0,642.4" stroke-width="1.16" stroke-opacity="0.19"/>
 <path class="mail e" data-a="1" data-b="7" data-c="2" d="M528.3,351.3 Q523.7,560.2 607.2,368.6" stroke-width="1.39" stroke-opacity="0.21"/>
 <path class="mail e" data-a="0" data-b="7" data-c="2" d="M514.8,350.3 Q521.4,560.0 607.2,368.6" stroke-width="1.39" stroke-opacity="0.21"/>
 <path class="mail e" data-a="2" data-b="7" data-c="2" d="M541.7,352.7 Q526.1,560.4 607.2,368.6" stroke-width="1.39" stroke-opacity="0.21"/>
@@ -262,8 +261,8 @@
 <path class="mail e" data-a="125" data-b="72" data-c="2" d="M818.0,672.0 Q550.5,639.8 470.8,502.6" stroke-width="1.39" stroke-opacity="0.21"/>
 <path class="mail e" data-a="13" data-b="118" data-c="2" d="M500.0,668.0 Q470.6,620.7 332.1,397.9" stroke-width="1.39" stroke-opacity="0.21"/>
 <path class="mail e" data-a="87" data-b="132" data-c="2" d="M598.1,804.4 Q505.2,637.5 431.7,357.4" stroke-width="1.39" stroke-opacity="0.21"/>
-<path class="mail e" data-a="19" data-b="134" data-c="2" d="M667.8,676.4 Q582.2,686.9 802.0,767.6" stroke-width="1.39" stroke-opacity="0.21"/>
 <path class="mail e" data-a="140" data-b="66" data-c="2" d="M732.4,450.9 Q494.7,661.4 237.3,847.2" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="52" data-b="139" data-c="2" d="M692.3,414.8 Q572.7,584.0 722.9,441.2" stroke-width="1.39" stroke-opacity="0.21"/>
 <path class="mail e" data-a="5" data-b="6" data-c="3" d="M581.4,360.6 Q530.8,561.1 594.4,364.3" stroke-width="1.57" stroke-opacity="0.23"/>
 <path class="mail e" data-a="14" data-b="16" data-c="3" d="M765.7,493.3 Q520.7,623.4 352.5,587.7" stroke-width="1.57" stroke-opacity="0.23"/>
 <path class="mail e" data-a="22" data-b="13" data-c="3" d="M644.4,951.3 Q525.3,717.6 500.0,668.0" stroke-width="1.57" stroke-opacity="0.23"/>
@@ -290,9 +289,10 @@
 <path class="mail e" data-a="115" data-b="72" data-c="3" d="M809.4,741.6 Q549.0,651.9 470.8,502.6" stroke-width="1.57" stroke-opacity="0.23"/>
 <path class="mail e" data-a="15" data-b="114" data-c="3" d="M458.3,352.7 Q531.7,652.5 722.9,894.8" stroke-width="1.57" stroke-opacity="0.23"/>
 <path class="mail e" data-a="87" data-b="118" data-c="3" d="M598.1,804.4 Q487.8,644.6 332.1,397.9" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="19" data-b="134" data-c="3" d="M667.8,676.4 Q582.2,686.9 802.0,767.6" stroke-width="1.57" stroke-opacity="0.23"/>
 <path class="mail e" data-a="136" data-b="66" data-c="3" d="M713.1,432.0 Q491.3,658.1 237.3,847.2" stroke-width="1.57" stroke-opacity="0.23"/>
 <path class="mail e" data-a="140" data-b="72" data-c="3" d="M732.4,450.9 Q535.6,601.1 470.8,502.6" stroke-width="1.57" stroke-opacity="0.23"/>
-<path class="mail e" data-a="140" data-b="139" data-c="3" d="M732.4,450.9 Q579.7,590.3 722.9,441.2" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="84" data-b="140" data-c="3" d="M345.2,733.3 Q513.6,641.4 732.4,450.9" stroke-width="1.57" stroke-opacity="0.23"/>
 <path class="mail e" data-a="13" data-b="33" data-c="4" d="M500.0,668.0 Q502.6,723.6 514.8,985.7" stroke-width="1.72" stroke-opacity="0.25"/>
 <path class="mail e" data-a="13" data-b="28" data-c="4" d="M500.0,668.0 Q514.3,721.8 581.4,975.4" stroke-width="1.72" stroke-opacity="0.25"/>
 <path class="mail e" data-a="13" data-b="54" data-c="4" d="M500.0,668.0 Q471.0,715.5 334.4,939.5" stroke-width="1.72" stroke-opacity="0.25"/>
@@ -309,6 +309,7 @@
 <path class="mail e" data-a="132" data-b="72" data-c="4" d="M431.7,357.4 Q482.9,584.7 470.8,502.6" stroke-width="1.72" stroke-opacity="0.25"/>
 <path class="mail e" data-a="111" data-b="136" data-c="4" d="M299.2,421.4 Q502.2,583.5 713.1,432.0" stroke-width="1.72" stroke-opacity="0.25"/>
 <path class="mail e" data-a="66" data-b="139" data-c="4" d="M237.3,847.2 Q493.0,659.7 722.9,441.2" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="140" data-b="139" data-c="4" d="M732.4,450.9 Q579.7,590.3 722.9,441.2" stroke-width="1.72" stroke-opacity="0.25"/>
 <path class="mail e" data-a="13" data-b="26" data-c="5" d="M500.0,668.0 Q516.5,721.1 594.4,971.7" stroke-width="1.85" stroke-opacity="0.26"/>
 <path class="mail e" data-a="44" data-b="13" data-c="5" d="M408.2,972.5 Q483.9,721.3 500.0,668.0" stroke-width="1.85" stroke-opacity="0.26"/>
 <path class="mail e" data-a="13" data-b="57" data-c="5" d="M500.0,668.0 Q465.2,711.4 301.3,916.3" stroke-width="1.85" stroke-opacity="0.26"/>
@@ -339,25 +340,25 @@
 <path class="mail e" data-a="8" data-b="13" data-c="9" d="M702.9,912.9 Q535.5,710.8 500.0,668.0" stroke-width="2.28" stroke-opacity="0.30"/>
 <path class="mail e" data-a="13" data-b="27" data-c="9" d="M500.0,668.0 Q548.9,641.5 779.6,516.5" stroke-width="2.28" stroke-opacity="0.30"/>
 <path class="mail e" data-a="118" data-b="72" data-c="9" d="M332.1,397.9 Q465.5,591.8 470.8,502.6" stroke-width="2.28" stroke-opacity="0.30"/>
-<path class="mail e" data-a="13" data-b="140" data-c="9" d="M500.0,668.0 Q540.7,630.0 732.4,450.9" stroke-width="2.28" stroke-opacity="0.30"/>
 <path class="mail e" data-a="52" data-b="16" data-c="10" d="M692.3,414.8 Q507.8,609.6 352.5,587.7" stroke-width="2.37" stroke-opacity="0.31"/>
 <path class="mail e" data-a="13" data-b="136" data-c="10" d="M500.0,668.0 Q537.3,626.7 713.1,432.0" stroke-width="2.37" stroke-opacity="0.31"/>
+<path class="mail e" data-a="13" data-b="140" data-c="10" d="M500.0,668.0 Q540.7,630.0 732.4,450.9" stroke-width="2.37" stroke-opacity="0.31"/>
 <path class="mail e" data-a="0" data-b="1" data-c="11" d="M514.8,350.3 Q507.6,557.0 528.3,351.3" stroke-width="2.46" stroke-opacity="0.32"/>
 <path class="mail e" data-a="13" data-b="115" data-c="11" d="M500.0,668.0 Q554.1,680.9 809.4,741.6" stroke-width="2.46" stroke-opacity="0.32"/>
 <path class="mail e" data-a="13" data-b="111" data-c="11" d="M500.0,668.0 Q464.9,624.9 299.2,421.4" stroke-width="2.46" stroke-opacity="0.32"/>
-<path class="mail e" data-a="84" data-b="139" data-c="11" d="M345.2,733.3 Q511.9,639.7 722.9,441.2" stroke-width="2.46" stroke-opacity="0.32"/>
 <path class="mail e" data-a="72" data-b="136" data-c="12" d="M470.8,502.6 Q532.2,597.7 713.1,432.0" stroke-width="2.54" stroke-opacity="0.32"/>
-<path class="mail e" data-a="13" data-b="139" data-c="12" d="M500.0,668.0 Q539.0,628.3 722.9,441.2" stroke-width="2.54" stroke-opacity="0.32"/>
 <path class="mail e" data-a="84" data-b="136" data-c="13" d="M345.2,733.3 Q510.2,638.1 713.1,432.0" stroke-width="2.62" stroke-opacity="0.33"/>
+<path class="mail e" data-a="13" data-b="139" data-c="13" d="M500.0,668.0 Q539.0,628.3 722.9,441.2" stroke-width="2.62" stroke-opacity="0.33"/>
 <line class="mail e" data-a="84" data-b="64" data-c="14" x1="345.2" y1="733.3" x2="611.2" y2="542.0" stroke-width="2.69" stroke-opacity="0.34"/>
+<path class="mail e" data-a="84" data-b="139" data-c="14" d="M345.2,733.3 Q511.9,639.7 722.9,441.2" stroke-width="2.69" stroke-opacity="0.34"/>
 <path class="mail e" data-a="13" data-b="15" data-c="15" d="M500.0,668.0 Q492.7,612.8 458.3,352.7" stroke-width="2.77" stroke-opacity="0.34"/>
 <path class="mail e" data-a="111" data-b="19" data-c="16" d="M299.2,421.4 Q494.2,626.3 667.8,676.4" stroke-width="2.84" stroke-opacity="0.35"/>
 <line class="mail e" data-a="49" data-b="64" data-c="17" x1="454.5" y1="829.7" x2="611.2" y2="542.0" stroke-width="2.91" stroke-opacity="0.36"/>
-<line class="mail e" data-a="84" data-b="19" data-c="18" x1="345.2" y1="733.3" x2="667.8" y2="676.4" stroke-width="2.97" stroke-opacity="0.36"/>
 <path class="mail e" data-a="87" data-b="111" data-c="18" d="M598.1,804.4 Q482.0,648.7 299.2,421.4" stroke-width="2.97" stroke-opacity="0.36"/>
+<line class="mail e" data-a="84" data-b="19" data-c="19" x1="345.2" y1="733.3" x2="667.8" y2="676.4" stroke-width="3.04" stroke-opacity="0.37"/>
 <path class="mail e" data-a="115" data-b="19" data-c="19" d="M809.4,741.6 Q583.5,682.3 667.8,676.4" stroke-width="3.04" stroke-opacity="0.37"/>
 <path class="mail e" data-a="13" data-b="9" data-c="21" d="M500.0,668.0 Q537.3,709.3 713.1,904.0" stroke-width="3.16" stroke-opacity="0.38"/>
-<path class="mail e" data-a="13" data-b="52" data-c="21" d="M500.0,668.0 Q533.7,623.7 692.3,414.8" stroke-width="3.16" stroke-opacity="0.38"/>
+<path class="mail e" data-a="13" data-b="52" data-c="22" d="M500.0,668.0 Q533.7,623.7 692.3,414.8" stroke-width="3.22" stroke-opacity="0.39"/>
 <line class="mail e" data-a="49" data-b="72" data-c="22" x1="454.5" y1="829.7" x2="470.8" y2="502.6" stroke-width="3.22" stroke-opacity="0.39"/>
 <path class="mail e" data-a="14" data-b="13" data-c="23" d="M765.7,493.3 Q546.5,637.4 500.0,668.0" stroke-width="3.28" stroke-opacity="0.39"/>
 <path class="mail e" data-a="13" data-b="66" data-c="23" d="M500.0,668.0 Q454.0,699.4 237.3,847.2" stroke-width="3.28" stroke-opacity="0.39"/>
@@ -371,10 +372,10 @@
 <line class="mail e" data-a="13" data-b="64" data-c="50" x1="500.0" y1="668.0" x2="611.2" y2="542.0" stroke-width="4.56" stroke-opacity="0.51"/>
 <path class="mail e" data-a="72" data-b="66" data-c="51" d="M470.8,502.6 Q448.9,670.4 237.3,847.2" stroke-width="4.59" stroke-opacity="0.52"/>
 <line class="mail e" data-a="64" data-b="72" data-c="61" x1="611.2" y1="542.0" x2="470.8" y2="502.6" stroke-width="4.97" stroke-opacity="0.55"/>
-<line class="mail e" data-a="87" data-b="13" data-c="61" x1="598.1" y1="804.4" x2="500.0" y2="668.0" stroke-width="4.97" stroke-opacity="0.55"/>
+<line class="mail e" data-a="87" data-b="13" data-c="62" x1="598.1" y1="804.4" x2="500.0" y2="668.0" stroke-width="5.00" stroke-opacity="0.56"/>
 <line class="mail e" data-a="13" data-b="16" data-c="72" x1="500.0" y1="668.0" x2="352.5" y2="587.7" stroke-width="5.35" stroke-opacity="0.59"/>
 <line class="mail e" data-a="84" data-b="13" data-c="79" x1="345.2" y1="733.3" x2="500.0" y2="668.0" stroke-width="5.57" stroke-opacity="0.61"/>
-<line class="mail e" data-a="13" data-b="72" data-c="98" x1="500.0" y1="668.0" x2="470.8" y2="502.6" stroke-width="6.14" stroke-opacity="0.66"/>
+<line class="mail e" data-a="13" data-b="72" data-c="100" x1="500.0" y1="668.0" x2="470.8" y2="502.6" stroke-width="6.19" stroke-opacity="0.67"/>
 <line class="mail e" data-a="13" data-b="19" data-c="110" x1="500.0" y1="668.0" x2="667.8" y2="676.4" stroke-width="6.47" stroke-opacity="0.69"/>
 <line class="mail e" data-a="84" data-b="72" data-c="175" x1="345.2" y1="733.3" x2="470.8" y2="502.6" stroke-width="8.00" stroke-opacity="0.84"/>
 <path class="rule" stroke-width="1.6" d="M522.4,366.8 A302,302 0 0 1 531.4,367.6"/>
@@ -450,15 +451,15 @@
 <text class="txt2" data-n="20" x="675.5" y="390.9" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-57.6 675.5 390.9)">GitHub Access</text>
 <rect class="node" data-n="38" x="678.9" y="404.3" width="5.0" height="5.0" transform="rotate(-55.2 681.4 406.8)"><title>Azure Access · 1 · Bridge · 10:22 AM–10:44 AM · 3 mail</title></rect>
 <text class="txt2" data-n="38" x="687.1" y="398.6" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-55.2 687.1 398.6)">Azure Access</text>
-<rect class="liveo" data-n="52" x="688.5" y="410.9" width="7.7" height="7.7" transform="rotate(-52.8 692.3 414.8)"><title>Swarm Plan · 1 · Bridge · 10:50 AM–1:38 PM · 44 mail</title></rect>
+<rect class="liveo" data-n="52" x="688.4" y="410.9" width="7.8" height="7.8" transform="rotate(-52.8 692.3 414.8)"><title>Swarm Plan · 1 · Bridge · 10:50 AM–1:38 PM · 46 mail</title></rect>
 <text class="txt" data-n="52" x="698.4" y="406.8" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-52.8 698.4 406.8)">Swarm Plan</text>
 <rect class="liveo" data-n="131" x="699.9" y="420.2" width="5.9" height="5.9" transform="rotate(-50.4 702.9 423.1)"><title>Epoch 8 Explainer · 1 · Bridge · 12:30 PM–1:14 PM · 12 mail</title></rect>
 <text class="txt2" data-n="131" x="709.3" y="415.4" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-50.4 709.3 415.4)">Epoch 8 Explainer</text>
 <rect class="node" data-n="136" x="709.2" y="428.1" width="7.8" height="7.8" transform="rotate(-47.9 713.1 432.0)"><title>Flight 4 Director · 1 · Bridge · 12:57 PM–1:24 PM · 47 mail</title></rect>
 <text class="txt2" data-n="136" x="719.8" y="424.6" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-47.9 719.8 424.6)">Flight 4 Director</text>
-<rect class="liveo" data-n="139" x="719.1" y="437.4" width="7.8" height="7.8" transform="rotate(-45.5 722.9 441.2)"><title>Flight 5 Director · 1 · Bridge · 1:18 PM–1:38 PM · 45 mail</title></rect>
+<rect class="liveo" data-n="139" x="718.9" y="437.2" width="8.0" height="8.0" transform="rotate(-45.5 722.9 441.2)"><title>Flight 5 Director · 1 · Bridge · 1:18 PM–1:40 PM · 51 mail</title></rect>
 <text class="txt2" data-n="139" x="730.0" y="434.1" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-45.5 730.0 434.1)">Flight 5 Director</text>
-<rect class="liveo" data-n="140" x="729.1" y="447.7" width="6.4" height="6.4" transform="rotate(-43.1 732.4 450.9)"><title>Flight 6 Director · 1 · Bridge · 1:27 PM–1:38 PM · 19 mail</title></rect>
+<rect class="liveo" data-n="140" x="729.0" y="447.6" width="6.7" height="6.7" transform="rotate(-43.1 732.4 450.9)"><title>Flight 6 Director · 1 · Bridge · 1:27 PM–1:40 PM · 23 mail</title></rect>
 <text class="txt2" data-n="140" x="739.7" y="444.1" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-43.1 739.7 444.1)">Flight 6 Director</text>
 <rect class="node" data-n="120" x="739.0" y="458.6" width="4.8" height="4.8" transform="rotate(-40.6 741.4 461.0)"><title>Probe · 1 · Bridge · 12:06 PM–12:11 PM · 2 mail</title></rect>
 <text class="txt2" data-n="120" x="749.0" y="454.5" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-40.6 749.0 454.5)">Probe</text>
@@ -504,7 +505,7 @@
 <text class="txt2" data-n="115" x="819.1" y="743.9" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(13.4 819.1 743.9)">Strategy study</text>
 <rect class="node" data-n="126" x="803.7" y="752.4" width="4.6" height="4.6" transform="rotate(15.8 806.0 754.6)"><title>Strategy study · 4 · Strategy · 12:18 PM–12:43 PM · 1 mail</title></rect>
 <text class="txt2" data-n="126" x="815.6" y="757.4" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(15.8 815.6 757.4)">Strategy study</text>
-<rect class="liveo" data-n="134" x="799.0" y="764.5" width="6.1" height="6.1" transform="rotate(18.2 802.0 767.6)"><title>Submission · 4 · Strategy · 12:42 PM–1:38 PM · 14 mail</title></rect>
+<rect class="liveo" data-n="134" x="798.9" y="764.5" width="6.2" height="6.2" transform="rotate(18.2 802.0 767.6)"><title>Submission · 4 · Strategy · 12:42 PM–1:39 PM · 15 mail</title></rect>
 <text class="txt" data-n="134" x="811.5" y="770.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(18.2 811.5 770.7)">Submission</text>
 <rect class="node" data-n="127" x="795.5" y="778.3" width="4.0" height="4.0" transform="rotate(20.7 797.5 780.3)"><title>Strategy study · 4 · Strategy · 12:22 PM–12:36 PM · 0 mail</title></rect>
 <text class="txt2" data-n="127" x="806.9" y="783.8" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(20.7 806.9 783.8)">Strategy study</text>
@@ -518,7 +519,7 @@
 <text class="txt" data-n="50" x="766.2" y="859.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(35.8 766.2 859.7)">GH Watch &gt; PR Desk</text>
 <rect class="liveo" data-n="138" x="747.3" y="862.0" width="5.2" height="5.2" transform="rotate(38.2 749.9 864.6)"><title>Probe · 2 · Crew · 1:10 PM–1:14 PM · 5 mail</title></rect>
 <text class="txt2" data-n="138" x="757.8" y="870.8" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(38.2 757.8 870.8)">Probe</text>
-<rect class="liveo" data-n="143" x="739.4" y="873.0" width="4.0" height="4.0" transform="rotate(40.6 741.4 875.0)"><title>Keeper · cs-4 · 2 · Crew · 1:38 PM–1:38 PM · 0 mail</title></rect>
+<rect class="liveo" data-n="143" x="739.4" y="873.0" width="4.0" height="4.0" transform="rotate(40.6 741.4 875.0)"><title>Keeper · cs-4 · 2 · Crew · 1:38 PM–1:39 PM · 0 mail</title></rect>
 <text class="txt2" data-n="143" x="749.0" y="881.5" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(40.6 749.0 881.5)">Keeper · cs-4</text>
 <rect class="node" data-n="90" x="729.7" y="882.4" width="5.4" height="5.4" transform="rotate(43.1 732.4 885.1)"><title>Flake Fix · 2 · Crew · 11:19 AM–11:48 AM · 6 mail</title></rect>
 <text class="txt2" data-n="90" x="739.7" y="891.9" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(43.1 739.7 891.9)">Flake Fix</text>
@@ -632,7 +633,7 @@
 <text class="txt2" data-n="81" x="172.0" y="669.4" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(359.8 172.0 669.4)">C43 sandbox</text>
 <rect class="node" data-n="85" x="179.8" y="653.5" width="4.8" height="4.8" transform="rotate(182.2 182.2 655.9)"><title>C25 trader · 3 · Flight · 11:16 AM–11:39 AM · 2 mail</title></rect>
 <text class="txt2" data-n="85" x="172.2" y="655.5" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(362.2 172.2 655.5)">C25 trader</text>
-<rect class="liveo" data-n="144" x="181.0" y="640.4" width="4.0" height="4.0" transform="rotate(184.6 183.0 642.4)"><title>Server Keepers · 3 · Flight · 1:38 PM–1:38 PM · 0 mail</title></rect>
+<rect class="liveo" data-n="144" x="180.8" y="640.1" width="4.6" height="4.6" transform="rotate(184.6 183.0 642.4)"><title>Server Keepers · 3 · Flight · 1:38 PM–1:39 PM · 1 mail</title></rect>
 <text class="txt2" data-n="144" x="173.1" y="641.6" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(364.6 173.1 641.6)">Server Keepers</text>
 <rect class="node" data-n="88" x="181.7" y="626.2" width="5.5" height="5.5" transform="rotate(187.1 184.4 628.9)"><title>C49 archive · 3 · Flight · 11:18 AM–12:34 PM · 7 mail</title></rect>
 <text class="txt2" data-n="88" x="174.5" y="627.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(367.1 174.5 627.7)">C49 archive</text>
@@ -670,7 +671,7 @@
 <text class="txt2" data-n="106" x="272.0" y="432.2" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(406.0 272.0 432.2)">C30i stretch</text>
 <rect class="node" data-n="107" x="286.3" y="427.6" width="5.1" height="5.1" transform="rotate(228.4 288.9 430.2)"><title>C48 accounts · 3 · Flight · 11:40 AM–12:16 PM · 4 mail</title></rect>
 <text class="txt2" data-n="107" x="282.3" y="422.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(408.4 282.3 422.7)">C48 accounts</text>
-<rect class="liveo" data-n="111" x="294.7" y="416.9" width="9.0" height="9.0" transform="rotate(230.8 299.2 421.4)"><title>Beaming site · 3 · Flight · 11:46 AM–1:38 PM · 87 mail</title></rect>
+<rect class="liveo" data-n="111" x="294.7" y="416.9" width="9.0" height="9.0" transform="rotate(230.8 299.2 421.4)"><title>Beaming site · 3 · Flight · 11:46 AM–1:39 PM · 87 mail</title></rect>
 <text class="txt2" data-n="111" x="292.9" y="413.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(410.8 292.9 413.7)">Beaming site</text>
 <rect class="node" data-n="113" x="307.3" y="410.6" width="5.0" height="5.0" transform="rotate(233.3 309.8 413.1)"><title>C48b Vault Scribe · 3 · Flight · 11:52 AM–12:32 PM · 3 mail</title></rect>
 <text class="txt2" data-n="113" x="303.8" y="405.1" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(413.3 303.8 405.1)">C48b Vault Scribe</text>
@@ -702,19 +703,19 @@
 <text class="txt2" data-n="110" x="470.8" y="341.3" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(444.9 470.8 341.3)">Panel Sweep</text>
 <rect class="live" data-n="13" x="492.5" y="660.5" width="15" height="15"/>
 <text class="txt halo" data-n="13" x="500.0" y="690.5" font-size="12" font-weight="600" text-anchor="middle">Captain</text>
-<text class="txt2 halo" x="500.0" y="704.5" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">895 MAIL</text>
+<text class="txt2 halo" x="500.0" y="704.5" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">902 MAIL</text>
 <rect class="live" data-n="72" x="464.8" y="496.6" width="12" height="12"/>
 <text class="txt halo" data-n="72" x="470.8" y="523.6" font-size="12" font-weight="600" text-anchor="middle">Orbital Ops</text>
-<text class="txt2 halo" x="470.8" y="537.6" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">619 MAIL</text>
+<text class="txt2 halo" x="470.8" y="537.6" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">621 MAIL</text>
 <rect class="live" data-n="84" x="339.2" y="727.3" width="12" height="12"/>
 <text class="txt halo" data-n="84" x="345.2" y="754.3" font-size="12" font-weight="600" text-anchor="middle">Flight Ops</text>
-<text class="txt2 halo" x="345.2" y="768.3" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">445 MAIL</text>
+<text class="txt2 halo" x="345.2" y="768.3" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">451 MAIL</text>
 <rect class="live" data-n="19" x="661.8" y="670.4" width="12" height="12"/>
 <text class="txt halo" data-n="19" x="667.8" y="697.4" font-size="12" font-weight="600" text-anchor="middle">Strategist</text>
-<text class="txt2 halo" x="667.8" y="711.4" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">258 MAIL</text>
+<text class="txt2 halo" x="667.8" y="711.4" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">260 MAIL</text>
 <rect class="live" data-n="87" x="592.1" y="798.4" width="12" height="12"/>
 <text class="txt halo" data-n="87" x="598.1" y="825.4" font-size="12" font-weight="600" text-anchor="middle">Dispatch Desk</text>
-<text class="txt2 halo" x="598.1" y="839.4" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">212 MAIL</text>
+<text class="txt2 halo" x="598.1" y="839.4" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">213 MAIL</text>
 <rect class="live" data-n="49" x="448.5" y="823.7" width="12" height="12"/>
 <text class="txt halo" data-n="49" x="454.5" y="850.7" font-size="12" font-weight="600" text-anchor="middle">PR Desk</text>
 <text class="txt2 halo" x="454.5" y="864.7" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">197 MAIL</text>
@@ -736,5 +737,5 @@
 <text class="txt2" x="124" y="1198" font-size="10.5" letter-spacing=".5">MAIL BETWEEN TWO SEATS, WIDTH = COUNT (MAX 175)</text>
 <line class="lin" x1="560" y1="1194" x2="594" y2="1194" stroke-width="1.2"/>
 <text class="txt2" x="604" y="1198" font-size="10.5" letter-spacing=".5">LAUNCHED BY (ARC = SEATS IT LAUNCHED)</text>
-<text class="dim" x="40" y="1222" font-size="10" letter-spacing=".4">SOURCE: c11 EVENT LOG (PANEL, METADATA, MAILBOX EVENTS) · SNAPSHOT 1:38 PM PACIFIC · RING ORDER: WORKSPACE, LAUNCHER, LAUNCH TIME</text>
+<text class="dim" x="40" y="1222" font-size="10" letter-spacing=".4">SOURCE: c11 EVENT LOG (PANEL, METADATA, MAILBOX EVENTS) · SNAPSHOT 1:39 PM PACIFIC · RING ORDER: WORKSPACE, LAUNCHER, LAUNCH TIME</text>
 </svg>

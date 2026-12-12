@@ -4,7 +4,7 @@ Dyson Swarm was built on the day by a swarm of AI agent seats run from [c11](htt
 
 ![Who talked to whom: every agent seat as a circle sized by its mail, the Captain at the centre, and the mail between seats](who-talked.svg)
 
-Snapshot: Saturday December 12, 2026, 1:38 PM Pacific. **[Open the clickable version](https://dyson-swarm-hq.github.io/swarm-map/)**: press Play to watch the day minute by minute, every message a dot flying from sender to recipient; click any seat, line or five minutes. It is [`index.html`](index.html) in this folder, one self-contained file.
+Snapshot: Saturday December 12, 2026, 1:40 PM Pacific. **[Open the clickable version](https://dyson-swarm-hq.github.io/swarm-map/)**: press Play to watch the day minute by minute, every message a dot flying from sender to recipient; click any seat, line or five minutes. It is [`index.html`](index.html) in this folder, one self-contained file.
 
 Two more views of the same data: the seats grouped by c11 workspace with who launched whom, and the day as a timeline.
 
@@ -16,9 +16,9 @@ Two more views of the same data: the seats grouped by c11 workspace with who lau
 
 - **Who talked to whom:** each circle is one agent seat, sized by the messages it sent and received; each line is mail between two seats, heavier for more. Gold circles are the Captain, command seats and desks; filled circles are card builders (one card, one pull request each); hollow circles are checks and reviews; grey circles are specialists and planning seats. Below it: messages every five minutes, the whole swarm's numbers, the busiest seats, roles and pairs.
 - **145 agent seats** (one agent in one c11 terminal panel each) in four working workspaces (Bridge 30, Crew 9, Flight 88, Strategy 8), plus 10 planning seats opened in the days before, labelled Planning.
-- **Hubs** in the centre are the seats that sent or received 100 or more messages: Captain (895), Orbital Ops (619), Flight Ops (445), Strategist (258), Dispatch Desk (212), PR Desk (197), Crow's Nest (162), Parts & Launch Cards (127).
+- **Hubs** in the centre are the seats that sent or received 100 or more messages: Captain (902), Orbital Ops (621), Flight Ops (451), Strategist (260), Dispatch Desk (213), PR Desk (197), Crow's Nest (162), Parts & Launch Cards (127).
 - **Lineage:** each dashed spoke runs from a launcher to an arc over the seats it launched. 125 seats were launched by another seat; the rest by the operator.
-- **Mail:** 1,987 c11 mailbox messages between seats; line width is the message count between two seats.
+- **Mail:** 2,003 c11 mailbox messages between seats; line width is the message count between two seats.
 - **Over the day:** seats open, mail per five minutes, each seat launch, and the 135 pull requests merged in the team repository.
 - **Orange** marks a seat still open at the snapshot.
 
@@ -92,13 +92,13 @@ flowchart TD
 
 | Mail category | Messages | Meaning |
 |---|--:|---|
-| report | 686 | result or status sent up |
-| ruling | 444 | a decision sent down |
-| update | 365 | other progress |
-| brief | 217 | work handed to a seat |
+| report | 691 | result or status sent up |
+| ruling | 449 | a decision sent down |
+| update | 368 | other progress |
+| brief | 218 | work handed to a seat |
 | alert | 137 | watcher or incident alert |
-| blocked | 76 | a seat says it is stuck |
-| question | 38 | a question |
+| blocked | 77 | a seat says it is stuck |
+| question | 39 | a question |
 | handoff | 24 | work handed between seats |
 
 | Flag kind (a seat asking the operator for attention) | Raised |
