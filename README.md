@@ -4,7 +4,7 @@ Dyson Swarm was built on the day by a swarm of AI agent seats run from [c11](htt
 
 ![Who talked to whom: every agent seat as a circle sized by its mail, the Captain at the centre, and the mail between seats](who-talked.svg)
 
-Snapshot: Saturday December 12, 2026, 1:40 PM Pacific. **[Open the clickable version](https://dyson-swarm-hq.github.io/swarm-map/)**: press Play to watch the day minute by minute, every message a dot flying from sender to recipient; click any seat, line or five minutes. It is [`index.html`](index.html) in this folder, one self-contained file.
+Snapshot: Saturday December 12, 2026, 2:40 PM Pacific. **[Open the clickable version](https://dyson-swarm-hq.github.io/swarm-map/)**: press Play to watch the day minute by minute, every message a dot flying from sender to recipient; click any seat, line or five minutes. It is [`index.html`](index.html) in this folder, one self-contained file.
 
 Two more views of the same data: the seats grouped by c11 workspace with who launched whom, and the day as a timeline.
 
@@ -15,11 +15,11 @@ Two more views of the same data: the seats grouped by c11 workspace with who lau
 ## What the views show
 
 - **Who talked to whom:** each circle is one agent seat, sized by the messages it sent and received; each line is mail between two seats, heavier for more. Gold circles are the Captain, command seats and desks; filled circles are card builders (one card, one pull request each); hollow circles are checks and reviews; grey circles are specialists and planning seats. Below it: messages every five minutes, the whole swarm's numbers, the busiest seats, roles and pairs.
-- **145 agent seats** (one agent in one c11 terminal panel each) in four working workspaces (Bridge 30, Crew 9, Flight 88, Strategy 8), plus 10 planning seats opened in the days before, labelled Planning.
-- **Hubs** in the centre are the seats that sent or received 100 or more messages: Captain (902), Orbital Ops (621), Flight Ops (451), Strategist (260), Dispatch Desk (213), PR Desk (197), Crow's Nest (162), Parts & Launch Cards (127).
-- **Lineage:** each dashed spoke runs from a launcher to an arc over the seats it launched. 125 seats were launched by another seat; the rest by the operator.
-- **Mail:** 2,003 c11 mailbox messages between seats; line width is the message count between two seats.
-- **Over the day:** seats open, mail per five minutes, each seat launch, and the 135 pull requests merged in the team repository.
+- **156 agent seats** (one agent in one c11 terminal panel each) in four working workspaces (Bridge 34, Crew 11, Flight 92, Strategy 9), plus 10 planning seats opened in the days before, labelled Planning.
+- **Hubs** in the centre are the seats that sent or received 100 or more messages: Captain (1,144), Orbital Ops (854), Flight Ops (662), Crow's Nest (554), Strategist (283), Dispatch Desk (265), PR Desk (213), Beaming site (117).
+- **Lineage:** each dashed spoke runs from a launcher to an arc over the seats it launched. 133 seats were launched by another seat; the rest by the operator.
+- **Mail:** 2,917 c11 mailbox messages between seats; line width is the message count between two seats.
+- **Over the day:** seats open, mail per five minutes, each seat launch, and the 149 pull requests merged in the team repository.
 - **Orange** marks a seat still open at the snapshot.
 
 ## Command structure
@@ -29,84 +29,86 @@ Who launched whom among the command and hub seats; worker seats are grouped unde
 ```mermaid
 flowchart TD
   op(["Operator"])
-  n12["Dyson Event Prep (planning)"]
+  n13["Dyson Event Prep (planning)"]
   n1["Captain"]
   n2["Swarm Plan"]
-  n3["Parts & Launch Cards"]
-  n4["Strategist"]
-  n5["PR Desk"]
-  n6["Swarm Plan"]
-  n7["Crow's Nest"]
-  n8["Orbital Ops"]
-  n9["Flight Ops"]
-  n10["Dispatch Desk"]
+  n3["Strategist"]
+  n4["PR Desk"]
+  n5["Swarm Plan"]
+  n6["Crow's Nest"]
+  n7["Orbital Ops"]
+  n8["Flight Ops"]
+  n9["Dispatch Desk"]
+  n10["Beaming site"]
   n11["Submission"]
-  n12 --> n1
-  n12 --> n2
-  n12 --> n3
+  n12["Submission Polish"]
+  n13 --> n1
+  n13 --> n2
+  n1 --> n3
   n1 --> n4
   n1 --> n5
-  n1 --> n6
-  op --> n7
-  n7 --> n8
-  n1 --> n9
-  n7 --> n10
-  n4 --> n11
-  g1(["62 seats: 48 card, 9 specialist, 2 check, 2 watcher, 1 desk"])
+  op --> n6
+  n6 --> n7
+  n1 --> n8
+  n6 --> n9
+  n9 --> n10
+  n3 --> n11
+  n11 --> n12
+  g1(["65 seats: 48 card, 12 specialist, 2 check, 2 watcher, 1 desk"])
   n1 -.-> g1
   g2(["2 seats: 2 specialist"])
-  n4 -.-> g2
+  n3 -.-> g2
   g3(["1 seat: 1 check"])
-  n5 -.-> g3
+  n4 -.-> g3
   g4(["5 seats: 5 specialist"])
-  n7 -.-> g4
-  g5(["31 seats: 21 card, 7 specialist, 3 check"])
-  n10 -.-> g5
+  n6 -.-> g4
+  g5(["34 seats: 22 card, 9 specialist, 3 check"])
+  n9 -.-> g5
   g6(["1 seat: 1 specialist"])
   n11 -.-> g6
-  op --> n12
+  op --> n13
 ```
 
 ## Counts
 
 | Seat role | Seats |
 |---|--:|
-| Card builder (one card, one PR) | 70 |
-| Specialist (one errand or study) | 38 |
-| Check (review, lint, diff, sweep) | 11 |
-| Command | 9 |
+| Card builder (one card, one PR) | 71 |
+| Specialist (one errand or study) | 46 |
+| Check (review, lint, diff, sweep) | 12 |
+| Command | 10 |
 | Planning | 7 |
 | Desk (routing, ops, boards) | 7 |
 | Watcher | 3 |
 
 | Model | Seats |
 |---|--:|
-| Opus 5.5 | 135 |
+| Opus 5.5 | 132 |
+| Claude Code | 16 |
 | Fable 5.2 | 3 |
 | Unrecorded (shell scripts and short-lived seats) | 3 |
-| Sonnet 5.5 | 2 |
 | GPT (Codex) | 1 |
-| Claude Code | 1 |
+| Codex | 1 |
 
 19 of the card seats ran in containers on a remote Linux host rather than on the operator's laptop.
 
 | Mail category | Messages | Meaning |
 |---|--:|---|
-| report | 691 | result or status sent up |
-| ruling | 449 | a decision sent down |
-| update | 368 | other progress |
-| brief | 218 | work handed to a seat |
-| alert | 137 | watcher or incident alert |
-| blocked | 77 | a seat says it is stuck |
-| question | 39 | a question |
+| update | 868 | other progress |
+| report | 839 | result or status sent up |
+| ruling | 558 | a decision sent down |
+| brief | 321 | work handed to a seat |
+| alert | 173 | watcher or incident alert |
+| blocked | 92 | a seat says it is stuck |
+| question | 42 | a question |
 | handoff | 24 | work handed between seats |
 
 | Flag kind (a seat asking the operator for attention) | Raised |
 |---|--:|
-| Command consideration | 61 |
-| Blue: the operator should look | 50 |
-| Red: the swarm is blocked | 43 |
-| Plain flag | 10 |
+| Blue: the operator should look | 109 |
+| Command consideration | 81 |
+| Red: the swarm is blocked | 54 |
+| Plain flag | 11 |
 | Purple: done, come look | 1 |
 | Token burn | 1 |
 
@@ -199,6 +201,7 @@ flowchart TD
 | C30e | #214 | 12:32 PM | C30e launch-log | Opus 5.5 | Dispatch Desk |
 | C71 | #222 | 12:42 PM | C71 reality-diff | Opus 5.5 | Dispatch Desk |
 | C73 | #201 | 12:50 PM | Parts & Launch Cards | Fable 5.2 | Dyson Event Prep |
+| C77 | #253 | 2:16 PM | — | — | — |
 
 </details>
 
