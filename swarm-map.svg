@@ -1,0 +1,740 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1240" width="1000" height="1240" role="img" aria-labelledby="t d">
+<title id="t">Dyson Swarm: the agent swarm that built it</title>
+<desc id="d">145 agent seats in 5 c11 workspaces, 1987 mail messages between them, launch lineage, on Saturday December 12 2026.</desc>
+<style>
+  svg { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace; }
+  .bg { fill: #FFFFFF; }
+  .ink { fill: #111214; }
+  .txt { fill: #111214; }
+  .txt2 { fill: #111214; fill-opacity: .62; }
+  .dim { fill: #111214; fill-opacity: .42; }
+  .rule { stroke: #111214; stroke-width: 1; fill: none; }
+  .soft { stroke: #D3D4D8; stroke-width: 1; fill: none; }
+  .mail { stroke: #111214; fill: none; stroke-linecap: round; }
+  .lin { stroke: #111214; fill: none; stroke-dasharray: 3 3; stroke-opacity: .75; }
+  .node { fill: #FFFFFF; stroke: #111214; stroke-width: 1.2; }
+  .hub { fill: #111214; stroke: #111214; }
+  .live { fill: #FF4F1F; stroke: #FF4F1F; }
+  .liveo { fill: #FFFFFF; stroke: #FF4F1F; stroke-width: 2; }
+  .halo { paint-order: stroke; stroke: #FFFFFF; stroke-width: 3.5px; stroke-linejoin: round; }
+  .bar { fill: #111214; }
+  .bar2 { fill: #111214; fill-opacity: .35; }
+  .acc { fill: #FF4F1F; }
+  .accs { stroke: #FF4F1F; stroke-width: 1.5; fill: none; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #111214; }
+    .ink { fill: #FFFFFF; }
+    .txt { fill: #FFFFFF; fill-opacity: .92; }
+    .txt2 { fill: #FFFFFF; fill-opacity: .58; }
+    .dim { fill: #FFFFFF; fill-opacity: .42; }
+    .rule { stroke: #5A5D64; }
+    .soft { stroke: #2C2E33; }
+    .mail { stroke: #FFFFFF; }
+    .lin { stroke: #FFFFFF; }
+    .node { fill: #111214; stroke: #FFFFFF; }
+    .hub { fill: #FFFFFF; stroke: #FFFFFF; }
+    .liveo { fill: #111214; }
+    .halo { stroke: #111214; }
+    .bar { fill: #FFFFFF; }
+    .bar2 { fill: #FFFFFF; fill-opacity: .35; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="1000" height="1240"/>
+<text class="txt2" x="40" y="44" font-size="11" letter-spacing=".7">DYSON SWARM · SPACE RACE · SAT DEC 12 2026 · SHEET 1 OF 2</text>
+<text class="txt" x="40" y="76" font-size="25" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif">The swarm that built it</text>
+<text class="txt2" x="40" y="100" font-size="12.5" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif">Every agent seat that worked the run, who launched whom, and the mail between them.</text>
+<line class="rule" x1="40" y1="116" x2="960" y2="116"/>
+<text class="txt2" x="40.0" y="140" font-size="10.5" letter-spacing=".6">SEATS</text>
+<text class="txt" x="40.0" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">145</text>
+<line class="soft" x1="193.3" y1="124" x2="193.3" y2="170"/>
+<text class="txt2" x="203.3" y="140" font-size="10.5" letter-spacing=".6">WORKSPACES</text>
+<text class="txt" x="203.3" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">4</text>
+<line class="soft" x1="346.7" y1="124" x2="346.7" y2="170"/>
+<text class="txt2" x="356.7" y="140" font-size="10.5" letter-spacing=".6">MAIL</text>
+<text class="txt" x="356.7" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">1,987</text>
+<line class="soft" x1="500.0" y1="124" x2="500.0" y2="170"/>
+<text class="txt2" x="510.0" y="140" font-size="10.5" letter-spacing=".6">LAUNCHES</text>
+<text class="txt" x="510.0" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">125</text>
+<line class="soft" x1="653.3" y1="124" x2="653.3" y2="170"/>
+<text class="txt2" x="663.3" y="140" font-size="10.5" letter-spacing=".6">PRS MERGED</text>
+<text class="txt" x="663.3" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">135</text>
+<line class="soft" x1="806.7" y1="124" x2="806.7" y2="170"/>
+<text class="txt2" x="816.7" y="140" font-size="10.5" letter-spacing=".6">FLAGS RAISED</text>
+<text class="txt" x="816.7" y="164" font-size="20" font-weight="600" style="font-variant-numeric: tabular-nums">166</text>
+<line class="rule" x1="40" y1="178" x2="960" y2="178"/>
+<path class="soft" d="M512.3,222.2 A446,446 0 0 1 693.1,266.0"/>
+<line class="rule" x1="512.2" y1="227.2" x2="512.4" y2="217.2"/>
+<line class="rule" x1="691.0" y1="270.5" x2="695.3" y2="261.5"/>
+<path id="arcPlanning" fill="none" d="M512.6,210.2 A458,458 0 0 1 698.3,255.2"/>
+<text class="txt" font-size="11" font-weight="600" letter-spacing="1"><textPath href="#arcPlanning" startOffset="50%" text-anchor="middle">PLANNING · 10 SEATS</textPath></text>
+<path class="soft" d="M731.4,286.7 A446,446 0 0 1 943.0,720.0"/>
+<line class="rule" x1="728.8" y1="291.0" x2="734.0" y2="282.5"/>
+<line class="rule" x1="938.0" y1="719.4" x2="947.9" y2="720.5"/>
+<path id="arc1Bridge" fill="none" d="M737.6,276.5 A458,458 0 0 1 954.9,721.3"/>
+<text class="txt" font-size="11" font-weight="600" letter-spacing="1"><textPath href="#arc1Bridge" startOffset="50%" text-anchor="middle">1 · BRIDGE · 30 SEATS</textPath></text>
+<path class="soft" d="M935.8,762.9 A446,446 0 0 1 889.8,884.7"/>
+<line class="rule" x1="930.9" y1="761.8" x2="940.7" y2="764.0"/>
+<line class="rule" x1="885.5" y1="882.3" x2="894.2" y2="887.1"/>
+<path id="arc4Strategy" fill="none" d="M906.4,893.9 A465,465 0 0 0 954.4,766.9"/>
+<text class="txt" font-size="11" font-weight="600" letter-spacing="1"><textPath href="#arc4Strategy" startOffset="50%" text-anchor="middle">4 · STRATEGY · 8</textPath></text>
+<path class="soft" d="M866.8,921.7 A446,446 0 0 1 778.0,1016.8"/>
+<line class="rule" x1="862.7" y1="918.8" x2="871.0" y2="924.5"/>
+<line class="rule" x1="774.9" y1="1012.9" x2="781.1" y2="1020.7"/>
+<path id="arc2Crew" fill="none" d="M789.8,1031.6 A465,465 0 0 0 882.5,932.5"/>
+<text class="txt" font-size="11" font-weight="600" letter-spacing="1"><textPath href="#arc2Crew" startOffset="50%" text-anchor="middle">2 · CREW · 9</textPath></text>
+<path class="soft" d="M742.6,1042.2 A446,446 0 1 1 468.8,223.1"/>
+<line class="rule" x1="739.9" y1="1038.0" x2="745.4" y2="1046.4"/>
+<line class="rule" x1="469.1" y1="228.1" x2="468.4" y2="218.1"/>
+<path id="arc3Flight" fill="none" d="M87.0,454.4 A465,465 0 0 0 298.5,1087.1"/>
+<text class="txt" font-size="11" font-weight="600" letter-spacing="1"><textPath href="#arc3Flight" startOffset="50%" text-anchor="middle">3 · FLIGHT · 88 SEATS</textPath></text>
+<path class="mail e" data-a="0" data-b="9" data-c="1" d="M514.8,350.3 Q539.9,653.7 713.1,904.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="3" data-b="4" data-c="1" d="M555.1,354.8 Q521.6,558.8 568.3,357.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="11" data-c="1" d="M500.0,668.0 Q521.0,616.5 619.8,373.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="11" data-b="7" data-c="1" d="M619.8,373.4 Q539.7,564.1 607.2,368.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="12" data-b="7" data-c="1" d="M632.2,378.8 Q541.9,565.0 607.2,368.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="7" data-c="1" d="M500.0,668.0 Q518.8,615.6 607.2,368.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="10" data-b="13" data-c="1" d="M758.1,482.2 Q545.2,635.5 500.0,668.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="17" data-c="1" d="M500.0,668.0 Q529.4,715.3 667.9,938.1" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="14" data-b="39" data-c="1" d="M765.7,493.3 Q596.7,661.4 786.9,805.1" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="39" data-b="16" data-c="1" d="M786.9,805.1 Q524.4,677.9 352.5,587.7" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="24" data-b="52" data-c="1" d="M619.8,962.6 Q554.6,675.2 692.3,414.8" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="14" data-b="24" data-c="1" d="M765.7,493.3 Q567.5,689.0 619.8,962.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="39" data-b="19" data-c="1" d="M786.9,805.1 Q579.6,693.5 667.8,676.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="52" data-b="39" data-c="1" d="M692.3,414.8 Q583.9,647.7 786.9,805.1" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="40" data-c="1" d="M500.0,668.0 Q493.2,723.2 460.9,983.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="47" data-c="1" d="M454.5,829.7 Q469.3,747.1 370.2,958.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="46" data-c="1" d="M454.5,829.7 Q471.5,748.0 382.7,963.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="31" data-c="1" d="M454.5,829.7 Q499.3,751.5 541.7,983.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="55" data-c="1" d="M454.5,829.7 Q461.1,742.5 323.0,932.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="54" data-c="1" d="M454.5,829.7 Q463.1,743.8 334.4,939.5" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="46" data-c="1" d="M500.0,668.0 Q479.5,719.7 382.7,963.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<line class="mail e" data-a="49" data-b="19" data-c="1" x1="454.5" y1="829.7" x2="667.8" y2="676.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="56" data-b="49" data-c="1" d="M312.0,924.5 Q459.1,741.2 454.5,829.7" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="58" data-c="1" d="M454.5,829.7 Q455.4,738.2 290.9,907.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="63" data-c="1" d="M500.0,668.0 Q455.4,701.3 245.1,858.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="60" data-c="1" d="M454.5,829.7 Q452.0,735.0 271.4,889.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="62" data-c="1" d="M454.5,829.7 Q448.9,731.4 253.4,868.8" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="45" data-c="1" d="M454.5,829.7 Q473.7,748.9 395.3,968.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="71" data-c="1" d="M598.1,804.4 Q465.6,712.8 205.4,787.8" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="63" data-c="1" d="M598.1,804.4 Q472.6,725.2 245.1,858.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="65" data-b="83" data-c="1" d="M796.6,553.2 Q605.3,632.3 805.2,578.8" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="65" data-b="82" data-c="1" d="M796.6,553.2 Q604.6,630.0 801.2,565.9" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="69" data-c="1" d="M454.5,829.7 Q442.5,721.6 216.7,812.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="61" data-c="1" d="M598.1,804.4 Q475.5,728.8 262.2,879.1" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="80" data-c="1" d="M598.1,804.4 Q461.6,694.5 182.3,682.8" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="67" data-c="1" d="M454.5,829.7 Q444.8,725.7 229.9,835.9" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="70" data-c="1" d="M598.1,804.4 Q466.5,715.0 210.8,800.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="76" data-c="1" d="M598.1,804.4 Q462.8,703.8 189.4,736.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="94" data-c="1" d="M500.0,668.0 Q447.5,649.7 199.7,563.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="92" data-c="1" d="M500.0,668.0 Q446.1,654.2 191.9,589.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="93" data-c="1" d="M500.0,668.0 Q446.7,651.9 195.5,576.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="91" data-c="1" d="M500.0,668.0 Q445.5,656.5 188.9,602.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="85" data-c="1" d="M500.0,668.0 Q444.4,665.9 182.2,655.9" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="81" data-b="13" data-c="1" d="M182.0,669.4 Q444.4,668.2 500.0,668.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="79" data-c="1" d="M500.0,668.0 Q444.6,673.0 183.3,696.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="73" data-b="13" data-c="1" d="M200.6,775.2 Q447.6,686.8 500.0,668.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="77" data-c="1" d="M500.0,668.0 Q445.2,677.6 186.8,723.1" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="76" data-c="1" d="M500.0,668.0 Q445.6,680.0 189.4,736.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="75" data-c="1" d="M500.0,668.0 Q446.2,682.3 192.6,749.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="74" data-c="1" d="M500.0,668.0 Q446.9,684.5 196.3,762.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="69" data-b="13" data-c="1" d="M216.7,812.4 Q450.4,693.3 500.0,668.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="34" data-c="1" d="M598.1,804.4 Q517.4,747.5 501.4,986.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="93" data-c="1" d="M598.1,804.4 Q463.9,675.8 195.5,576.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="75" data-c="1" d="M598.1,804.4 Q463.4,706.1 192.6,749.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="74" data-c="1" d="M598.1,804.4 Q464.0,708.4 196.3,762.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="77" data-c="1" d="M598.1,804.4 Q462.4,701.5 186.8,723.1" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="66" data-c="1" d="M454.5,829.7 Q446.1,727.7 237.3,847.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="94" data-b="72" data-c="1" d="M199.7,563.3 Q442.3,620.7 470.8,502.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="88" data-c="1" d="M598.1,804.4 Q461.9,685.0 184.4,628.9" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="91" data-c="1" d="M598.1,804.4 Q462.7,680.4 188.9,602.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="69" data-c="1" d="M598.1,804.4 Q467.6,717.1 216.7,812.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="28" data-c="1" d="M598.1,804.4 Q531.4,745.7 581.4,975.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="79" data-c="1" d="M598.1,804.4 Q461.7,696.8 183.3,696.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="81" data-c="1" d="M598.1,804.4 Q461.5,692.1 182.0,669.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="92" data-c="1" d="M598.1,804.4 Q463.2,678.1 191.9,589.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="85" data-c="1" d="M598.1,804.4 Q461.6,689.7 182.2,655.9" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="73" data-c="1" d="M598.1,804.4 Q464.8,710.6 200.6,775.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="100" data-c="1" d="M500.0,668.0 Q453.8,637.0 235.8,491.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="101" data-b="13" data-c="1" d="M243.5,480.0 Q455.1,635.1 500.0,668.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="84" data-b="67" data-c="1" d="M345.2,733.3 Q425.6,708.8 229.9,835.9" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="67" data-c="1" d="M598.1,804.4 Q469.9,721.2 229.9,835.9" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="108" data-b="72" data-c="1" d="M814.1,618.3 Q549.9,630.3 470.8,502.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="108" data-b="13" data-c="1" d="M814.1,618.3 Q555.0,659.3 500.0,668.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="101" data-c="1" d="M598.1,804.4 Q472.3,659.0 243.5,480.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="89" data-c="1" d="M598.1,804.4 Q462.3,682.7 186.3,615.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="103" data-c="1" d="M598.1,804.4 Q475.2,655.3 260.4,458.9" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="103" data-b="72" data-c="1" d="M260.4,458.9 Q453.0,602.5 470.8,502.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="95" data-c="1" d="M454.5,829.7 Q440.3,675.8 204.4,550.7" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="97" data-c="1" d="M598.1,804.4 Q467.4,667.0 215.4,526.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="109" data-b="72" data-c="1" d="M815.9,631.6 Q550.2,632.7 470.8,502.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="84" data-b="104" data-c="1" d="M345.2,733.3 Q527.5,668.4 811.7,605.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="106" data-c="1" d="M598.1,804.4 Q478.5,651.9 279.0,439.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="102" data-c="1" d="M598.1,804.4 Q473.7,657.1 251.7,469.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="116" data-c="1" d="M500.0,668.0 Q555.6,666.3 817.9,658.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="119" data-b="72" data-c="1" d="M343.7,391.0 Q467.5,590.6 470.8,502.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="64" data-b="120" data-c="1" d="M611.2,542.0 Q561.7,609.7 741.4,461.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="120" data-c="1" d="M500.0,668.0 Q542.2,631.8 741.4,461.0" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="99" data-b="72" data-c="1" d="M228.5,502.4 Q447.4,610.1 470.8,502.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<line class="mail e" data-a="64" data-b="19" data-c="1" x1="611.2" y1="542.0" x2="667.8" y2="676.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<line class="mail e" data-a="87" data-b="16" data-c="1" x1="598.1" y1="804.4" x2="352.5" y2="587.7" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="118" data-b="115" data-c="1" d="M332.1,397.9 Q524.8,633.6 809.4,741.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="122" data-c="1" d="M454.5,829.7 Q468.9,645.7 367.8,378.8" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="49" data-b="117" data-c="1" d="M454.5,829.7 Q460.7,650.3 320.8,405.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="121" data-c="1" d="M598.1,804.4 Q491.9,642.3 355.6,384.7" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="117" data-c="1" d="M598.1,804.4 Q485.8,645.9 320.8,405.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="19" data-b="126" data-c="1" d="M667.8,676.4 Q582.9,684.6 806.0,754.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="122" data-c="1" d="M500.0,668.0 Q476.9,617.4 367.8,378.8" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="129" data-c="1" d="M500.0,668.0 Q483.5,614.9 405.6,364.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="113" data-c="1" d="M598.1,804.4 Q483.9,647.3 309.8,413.1" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="52" data-b="72" data-c="1" d="M692.3,414.8 Q528.6,594.7 470.8,502.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="122" data-c="1" d="M598.1,804.4 Q494.0,641.3 367.8,378.8" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="132" data-c="1" d="M500.0,668.0 Q488.0,613.6 431.7,357.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="131" data-b="66" data-c="1" d="M702.9,423.1 Q489.5,656.5 237.3,847.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="130" data-b="131" data-c="1" d="M418.6,360.6 Q521.3,571.4 702.9,423.1" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="64" data-b="128" data-c="1" d="M611.2,542.0 Q563.2,611.6 749.9,471.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="129" data-c="1" d="M598.1,804.4 Q500.6,638.7 405.6,364.3" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="84" data-b="132" data-c="1" d="M345.2,733.3 Q461.0,625.1 431.7,357.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="87" data-b="130" data-c="1" d="M598.1,804.4 Q502.9,638.1 418.6,360.6" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="135" data-c="1" d="M500.0,668.0 Q549.1,694.1 780.8,817.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="9" data-b="52" data-c="1" d="M713.1,904.0 Q571.0,665.0 692.3,414.8" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="84" data-b="111" data-c="1" d="M345.2,733.3 Q437.8,636.3 299.2,421.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="64" data-b="141" data-c="1" d="M611.2,542.0 Q570.6,667.8 792.5,792.8" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="13" data-b="141" data-c="1" d="M500.0,668.0 Q551.2,689.8 792.5,792.8" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="140" data-b="19" data-c="1" d="M732.4,450.9 Q570.0,631.5 667.8,676.4" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="84" data-b="140" data-c="1" d="M345.2,733.3 Q513.6,641.4 732.4,450.9" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="19" data-b="139" data-c="1" d="M667.8,676.4 Q568.4,629.8 722.9,441.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="52" data-b="139" data-c="1" d="M692.3,414.8 Q572.7,584.0 722.9,441.2" stroke-width="1.16" stroke-opacity="0.19"/>
+<path class="mail e" data-a="1" data-b="7" data-c="2" d="M528.3,351.3 Q523.7,560.2 607.2,368.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="0" data-b="7" data-c="2" d="M514.8,350.3 Q521.4,560.0 607.2,368.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="2" data-b="7" data-c="2" d="M541.7,352.7 Q526.1,560.4 607.2,368.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="3" data-b="7" data-c="2" d="M555.1,354.8 Q528.4,560.8 607.2,368.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="14" data-b="9" data-c="2" d="M765.7,493.3 Q583.8,678.7 713.1,904.0" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="22" data-b="17" data-c="2" d="M644.4,951.3 Q554.6,764.8 667.9,938.1" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="25" data-c="2" d="M500.0,668.0 Q518.8,720.4 607.2,967.4" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="29" data-c="2" d="M500.0,668.0 Q512.0,722.4 568.3,978.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="30" data-c="2" d="M500.0,668.0 Q509.6,722.8 555.1,981.2" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="35" data-c="2" d="M500.0,668.0 Q497.9,723.6 487.9,985.8" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="39" data-c="2" d="M500.0,668.0 Q550.2,692.0 786.9,805.1" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="42" data-c="2" d="M500.0,668.0 Q488.5,722.5 434.3,979.1" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="43" data-b="13" data-c="2" d="M421.2,976.1 Q486.2,721.9 500.0,668.0" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="47" data-c="2" d="M500.0,668.0 Q477.3,718.8 370.2,958.3" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="49" data-b="33" data-c="2" d="M454.5,829.7 Q494.6,751.9 514.8,985.7" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="60" data-b="13" data-c="2" d="M271.4,889.0 Q460.0,706.7 500.0,668.0" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="55" data-c="2" d="M500.0,668.0 Q469.0,714.2 323.0,932.2" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="58" data-c="2" d="M500.0,668.0 Q463.4,709.9 290.9,907.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="45" data-c="2" d="M500.0,668.0 Q481.7,720.5 395.3,968.3" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="62" data-c="2" d="M500.0,668.0 Q456.9,703.1 253.4,868.8" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="49" data-b="34" data-c="2" d="M454.5,829.7 Q492.3,752.0 501.4,986.0" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="53" data-b="72" data-c="2" d="M346.1,946.3 Q468.0,687.7 470.8,502.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="49" data-b="61" data-c="2" d="M454.5,829.7 Q450.4,733.2 262.2,879.1" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="71" data-b="72" data-c="2" d="M205.4,787.8 Q443.3,660.0 470.8,502.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="65" data-b="19" data-c="2" d="M796.6,553.2 Q581.3,649.4 667.8,676.4" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="70" data-b="72" data-c="2" d="M210.8,800.2 Q444.3,662.2 470.8,502.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<line class="mail e" data-a="49" data-b="84" data-c="2" x1="454.5" y1="829.7" x2="345.2" y2="733.3" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="65" data-c="2" d="M500.0,668.0 Q551.9,647.9 796.6,553.2" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="78" data-b="72" data-c="2" d="M184.7,709.7 Q439.7,646.3 470.8,502.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="87" data-b="94" data-c="2" d="M598.1,804.4 Q464.6,673.6 199.7,563.3" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="96" data-c="2" d="M500.0,668.0 Q449.2,645.3 209.7,538.2" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="98" data-b="13" data-c="2" d="M221.7,514.1 Q451.3,641.1 500.0,668.0" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="97" data-c="2" d="M500.0,668.0 Q450.2,643.2 215.4,526.0" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="68" data-c="2" d="M500.0,668.0 Q451.5,695.3 223.0,824.3" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="88" data-b="72" data-c="2" d="M184.4,628.9 Q439.7,632.2 470.8,502.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="87" data-b="68" data-c="2" d="M598.1,804.4 Q468.7,719.2 223.0,824.3" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="104" data-b="72" data-c="2" d="M811.7,605.0 Q549.4,628.0 470.8,502.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="98" data-b="87" data-c="2" d="M221.7,514.1 Q468.5,664.9 598.1,804.4" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="87" data-b="100" data-c="2" d="M598.1,804.4 Q470.9,660.9 235.8,491.0" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="108" data-b="16" data-c="2" d="M814.1,618.3 Q529.1,645.2 352.5,587.7" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="106" data-c="2" d="M500.0,668.0 Q461.3,628.0 279.0,439.4" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="107" data-c="2" d="M500.0,668.0 Q463.1,626.4 288.9,430.2" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="105" data-c="2" d="M500.0,668.0 Q459.7,629.7 269.5,448.9" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="89" data-b="72" data-c="2" d="M186.3,615.6 Q440.0,629.9 470.8,502.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="87" data-b="78" data-c="2" d="M598.1,804.4 Q462.0,699.2 184.7,709.7" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="87" data-b="96" data-c="2" d="M598.1,804.4 Q466.4,669.2 209.7,538.2" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="49" data-b="109" data-c="2" d="M454.5,829.7 Q547.3,689.9 815.9,631.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="87" data-b="99" data-c="2" d="M598.1,804.4 Q469.7,662.9 228.5,502.4" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="102" data-b="72" data-c="2" d="M251.7,469.3 Q451.4,604.3 470.8,502.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="87" data-b="95" data-c="2" d="M598.1,804.4 Q465.4,671.3 204.4,550.7" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="64" data-b="114" data-c="2" d="M611.2,542.0 Q558.5,685.6 722.9,894.8" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="87" data-b="114" data-c="2" d="M598.1,804.4 Q556.2,731.6 722.9,894.8" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="87" data-b="107" data-c="2" d="M598.1,804.4 Q480.2,650.3 288.9,430.2" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="113" data-c="2" d="M500.0,668.0 Q466.7,623.4 309.8,413.1" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="111" data-b="118" data-c="2" d="M299.2,421.4 Q435.5,577.6 332.1,397.9" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="125" data-b="72" data-c="2" d="M818.0,672.0 Q550.5,639.8 470.8,502.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="13" data-b="118" data-c="2" d="M500.0,668.0 Q470.6,620.7 332.1,397.9" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="87" data-b="132" data-c="2" d="M598.1,804.4 Q505.2,637.5 431.7,357.4" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="19" data-b="134" data-c="2" d="M667.8,676.4 Q582.2,686.9 802.0,767.6" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="140" data-b="66" data-c="2" d="M732.4,450.9 Q494.7,661.4 237.3,847.2" stroke-width="1.39" stroke-opacity="0.21"/>
+<path class="mail e" data-a="5" data-b="6" data-c="3" d="M581.4,360.6 Q530.8,561.1 594.4,364.3" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="14" data-b="16" data-c="3" d="M765.7,493.3 Q520.7,623.4 352.5,587.7" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="22" data-b="13" data-c="3" d="M644.4,951.3 Q525.3,717.6 500.0,668.0" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="21" data-c="3" d="M500.0,668.0 Q527.3,716.5 656.3,945.0" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="20" data-c="3" d="M500.0,668.0 Q529.8,621.0 670.2,399.4" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="52" data-b="19" data-c="3" d="M692.3,414.8 Q563.0,625.1 667.8,676.4" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="38" data-c="3" d="M500.0,668.0 Q531.7,622.3 681.4,406.8" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="32" data-c="3" d="M500.0,668.0 Q505.0,723.4 528.3,984.7" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="34" data-c="3" d="M500.0,668.0 Q500.2,723.6 501.4,986.0" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="31" data-c="3" d="M500.0,668.0 Q507.3,723.2 541.7,983.3" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="36" data-c="3" d="M500.0,668.0 Q495.5,723.5 474.4,985.0" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="56" data-b="13" data-c="3" d="M312.0,924.5 Q467.1,712.9 500.0,668.0" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="59" data-c="3" d="M500.0,668.0 Q461.7,708.3 280.9,898.5" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="48" data-c="3" d="M500.0,668.0 Q475.2,717.8 358.0,952.6" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="53" data-b="13" data-c="3" d="M346.1,946.3 Q473.1,716.7 500.0,668.0" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="49" data-b="68" data-c="3" d="M454.5,829.7 Q443.6,723.6 223.0,824.3" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="99" data-c="3" d="M500.0,668.0 Q452.5,639.0 228.5,502.4" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="95" data-c="3" d="M500.0,668.0 Q448.3,647.5 204.4,550.7" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="78" data-c="3" d="M500.0,668.0 Q444.8,675.3 184.7,709.7" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="87" data-b="26" data-c="3" d="M598.1,804.4 Q533.7,745.0 594.4,971.7" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="102" data-c="3" d="M500.0,668.0 Q456.6,633.2 251.7,469.3" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="87" data-b="105" data-c="3" d="M598.1,804.4 Q476.8,653.5 269.5,448.9" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="114" data-c="3" d="M500.0,668.0 Q539.0,707.7 722.9,894.8" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="115" data-b="72" data-c="3" d="M809.4,741.6 Q549.0,651.9 470.8,502.6" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="15" data-b="114" data-c="3" d="M458.3,352.7 Q531.7,652.5 722.9,894.8" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="87" data-b="118" data-c="3" d="M598.1,804.4 Q487.8,644.6 332.1,397.9" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="136" data-b="66" data-c="3" d="M713.1,432.0 Q491.3,658.1 237.3,847.2" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="140" data-b="72" data-c="3" d="M732.4,450.9 Q535.6,601.1 470.8,502.6" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="140" data-b="139" data-c="3" d="M732.4,450.9 Q579.7,590.3 722.9,441.2" stroke-width="1.57" stroke-opacity="0.23"/>
+<path class="mail e" data-a="13" data-b="33" data-c="4" d="M500.0,668.0 Q502.6,723.6 514.8,985.7" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="13" data-b="28" data-c="4" d="M500.0,668.0 Q514.3,721.8 581.4,975.4" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="13" data-b="54" data-c="4" d="M500.0,668.0 Q471.0,715.5 334.4,939.5" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="67" data-b="13" data-c="4" d="M229.9,835.9 Q452.7,697.4 500.0,668.0" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="61" data-b="13" data-c="4" d="M262.2,879.1 Q458.4,704.9 500.0,668.0" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="28" data-b="72" data-c="4" d="M581.4,975.4 Q509.1,692.8 470.8,502.6" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="91" data-b="72" data-c="4" d="M188.9,602.3 Q440.4,627.6 470.8,502.6" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="89" data-b="13" data-c="4" d="M186.3,615.6 Q445.1,658.8 500.0,668.0" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="13" data-b="88" data-c="4" d="M500.0,668.0 Q444.8,661.2 184.4,628.9" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="49" data-b="114" data-c="4" d="M454.5,829.7 Q531.1,736.0 722.9,894.8" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="84" data-b="115" data-c="4" d="M345.2,733.3 Q527.0,692.3 809.4,741.6" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="49" data-b="41" data-c="4" d="M454.5,829.7 Q482.9,751.2 447.6,981.7" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="13" data-b="131" data-c="4" d="M500.0,668.0 Q535.5,625.2 702.9,423.1" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="132" data-b="72" data-c="4" d="M431.7,357.4 Q482.9,584.7 470.8,502.6" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="111" data-b="136" data-c="4" d="M299.2,421.4 Q502.2,583.5 713.1,432.0" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="66" data-b="139" data-c="4" d="M237.3,847.2 Q493.0,659.7 722.9,441.2" stroke-width="1.72" stroke-opacity="0.25"/>
+<path class="mail e" data-a="13" data-b="26" data-c="5" d="M500.0,668.0 Q516.5,721.1 594.4,971.7" stroke-width="1.85" stroke-opacity="0.26"/>
+<path class="mail e" data-a="44" data-b="13" data-c="5" d="M408.2,972.5 Q483.9,721.3 500.0,668.0" stroke-width="1.85" stroke-opacity="0.26"/>
+<path class="mail e" data-a="13" data-b="57" data-c="5" d="M500.0,668.0 Q465.2,711.4 301.3,916.3" stroke-width="1.85" stroke-opacity="0.26"/>
+<path class="mail e" data-a="69" data-b="72" data-c="5" d="M216.7,812.4 Q445.3,664.3 470.8,502.6" stroke-width="1.85" stroke-opacity="0.26"/>
+<path class="mail e" data-a="87" data-b="33" data-c="5" d="M598.1,804.4 Q519.8,747.5 514.8,985.7" stroke-width="1.85" stroke-opacity="0.26"/>
+<path class="mail e" data-a="64" data-b="15" data-c="5" d="M611.2,542.0 Q512.2,590.8 458.3,352.7" stroke-width="1.85" stroke-opacity="0.26"/>
+<path class="mail e" data-a="87" data-b="52" data-c="5" d="M598.1,804.4 Q550.8,647.6 692.3,414.8" stroke-width="1.85" stroke-opacity="0.26"/>
+<path class="mail e" data-a="130" data-b="72" data-c="5" d="M418.6,360.6 Q480.6,585.3 470.8,502.6" stroke-width="1.85" stroke-opacity="0.26"/>
+<path class="mail e" data-a="13" data-b="134" data-c="5" d="M500.0,668.0 Q552.9,685.4 802.0,767.6" stroke-width="1.85" stroke-opacity="0.26"/>
+<path class="mail e" data-a="13" data-b="138" data-c="5" d="M500.0,668.0 Q543.7,702.4 749.9,864.6" stroke-width="1.85" stroke-opacity="0.26"/>
+<path class="mail e" data-a="136" data-b="139" data-c="5" d="M713.1,432.0 Q576.3,587.0 722.9,441.2" stroke-width="1.85" stroke-opacity="0.26"/>
+<path class="mail e" data-a="9" data-b="16" data-c="6" d="M713.1,904.0 Q511.5,695.2 352.5,587.7" stroke-width="1.97" stroke-opacity="0.27"/>
+<path class="mail e" data-a="14" data-b="19" data-c="6" d="M765.7,493.3 Q575.9,638.9 667.8,676.4" stroke-width="1.97" stroke-opacity="0.27"/>
+<path class="mail e" data-a="13" data-b="24" data-c="6" d="M500.0,668.0 Q521.0,719.5 619.8,962.6" stroke-width="1.97" stroke-opacity="0.27"/>
+<path class="mail e" data-a="41" data-b="13" data-c="6" d="M447.6,981.7 Q490.8,722.9 500.0,668.0" stroke-width="1.97" stroke-opacity="0.27"/>
+<path class="mail e" data-a="90" data-b="49" data-c="6" d="M732.4,885.1 Q532.7,734.3 454.5,829.7" stroke-width="1.97" stroke-opacity="0.27"/>
+<path class="mail e" data-a="33" data-b="72" data-c="6" d="M514.8,985.7 Q497.5,694.6 470.8,502.6" stroke-width="1.97" stroke-opacity="0.27"/>
+<line class="mail e" data-a="16" data-b="72" data-c="6" x1="352.5" y1="587.7" x2="470.8" y2="502.6" stroke-width="1.97" stroke-opacity="0.27"/>
+<path class="mail e" data-a="131" data-b="72" data-c="6" d="M702.9,423.1 Q530.4,596.2 470.8,502.6" stroke-width="1.97" stroke-opacity="0.27"/>
+<path class="mail e" data-a="0" data-b="8" data-c="7" d="M514.8,350.3 Q538.1,655.3 702.9,912.9" stroke-width="2.08" stroke-opacity="0.28"/>
+<path class="mail e" data-a="13" data-b="23" data-c="7" d="M500.0,668.0 Q523.1,718.6 632.2,957.2" stroke-width="2.08" stroke-opacity="0.28"/>
+<path class="mail e" data-a="99" data-b="19" data-c="7" d="M228.5,502.4 Q481.9,640.5 667.8,676.4" stroke-width="2.08" stroke-opacity="0.28"/>
+<path class="mail e" data-a="135" data-b="134" data-c="7" d="M780.8,817.2 Q602.0,711.5 802.0,767.6" stroke-width="2.08" stroke-opacity="0.28"/>
+<path class="mail e" data-a="67" data-b="72" data-c="8" d="M229.9,835.9 Q447.6,668.4 470.8,502.6" stroke-width="2.18" stroke-opacity="0.29"/>
+<line class="mail e" data-a="87" data-b="64" data-c="8" x1="598.1" y1="804.4" x2="611.2" y2="542.0" stroke-width="2.18" stroke-opacity="0.29"/>
+<path class="mail e" data-a="72" data-b="139" data-c="8" d="M470.8,502.6 Q533.9,599.4 722.9,441.2" stroke-width="2.18" stroke-opacity="0.29"/>
+<path class="mail e" data-a="8" data-b="9" data-c="9" d="M702.9,912.9 Q572.8,752.2 713.1,904.0" stroke-width="2.28" stroke-opacity="0.30"/>
+<path class="mail e" data-a="8" data-b="13" data-c="9" d="M702.9,912.9 Q535.5,710.8 500.0,668.0" stroke-width="2.28" stroke-opacity="0.30"/>
+<path class="mail e" data-a="13" data-b="27" data-c="9" d="M500.0,668.0 Q548.9,641.5 779.6,516.5" stroke-width="2.28" stroke-opacity="0.30"/>
+<path class="mail e" data-a="118" data-b="72" data-c="9" d="M332.1,397.9 Q465.5,591.8 470.8,502.6" stroke-width="2.28" stroke-opacity="0.30"/>
+<path class="mail e" data-a="13" data-b="140" data-c="9" d="M500.0,668.0 Q540.7,630.0 732.4,450.9" stroke-width="2.28" stroke-opacity="0.30"/>
+<path class="mail e" data-a="52" data-b="16" data-c="10" d="M692.3,414.8 Q507.8,609.6 352.5,587.7" stroke-width="2.37" stroke-opacity="0.31"/>
+<path class="mail e" data-a="13" data-b="136" data-c="10" d="M500.0,668.0 Q537.3,626.7 713.1,432.0" stroke-width="2.37" stroke-opacity="0.31"/>
+<path class="mail e" data-a="0" data-b="1" data-c="11" d="M514.8,350.3 Q507.6,557.0 528.3,351.3" stroke-width="2.46" stroke-opacity="0.32"/>
+<path class="mail e" data-a="13" data-b="115" data-c="11" d="M500.0,668.0 Q554.1,680.9 809.4,741.6" stroke-width="2.46" stroke-opacity="0.32"/>
+<path class="mail e" data-a="13" data-b="111" data-c="11" d="M500.0,668.0 Q464.9,624.9 299.2,421.4" stroke-width="2.46" stroke-opacity="0.32"/>
+<path class="mail e" data-a="84" data-b="139" data-c="11" d="M345.2,733.3 Q511.9,639.7 722.9,441.2" stroke-width="2.46" stroke-opacity="0.32"/>
+<path class="mail e" data-a="72" data-b="136" data-c="12" d="M470.8,502.6 Q532.2,597.7 713.1,432.0" stroke-width="2.54" stroke-opacity="0.32"/>
+<path class="mail e" data-a="13" data-b="139" data-c="12" d="M500.0,668.0 Q539.0,628.3 722.9,441.2" stroke-width="2.54" stroke-opacity="0.32"/>
+<path class="mail e" data-a="84" data-b="136" data-c="13" d="M345.2,733.3 Q510.2,638.1 713.1,432.0" stroke-width="2.62" stroke-opacity="0.33"/>
+<line class="mail e" data-a="84" data-b="64" data-c="14" x1="345.2" y1="733.3" x2="611.2" y2="542.0" stroke-width="2.69" stroke-opacity="0.34"/>
+<path class="mail e" data-a="13" data-b="15" data-c="15" d="M500.0,668.0 Q492.7,612.8 458.3,352.7" stroke-width="2.77" stroke-opacity="0.34"/>
+<path class="mail e" data-a="111" data-b="19" data-c="16" d="M299.2,421.4 Q494.2,626.3 667.8,676.4" stroke-width="2.84" stroke-opacity="0.35"/>
+<line class="mail e" data-a="49" data-b="64" data-c="17" x1="454.5" y1="829.7" x2="611.2" y2="542.0" stroke-width="2.91" stroke-opacity="0.36"/>
+<line class="mail e" data-a="84" data-b="19" data-c="18" x1="345.2" y1="733.3" x2="667.8" y2="676.4" stroke-width="2.97" stroke-opacity="0.36"/>
+<path class="mail e" data-a="87" data-b="111" data-c="18" d="M598.1,804.4 Q482.0,648.7 299.2,421.4" stroke-width="2.97" stroke-opacity="0.36"/>
+<path class="mail e" data-a="115" data-b="19" data-c="19" d="M809.4,741.6 Q583.5,682.3 667.8,676.4" stroke-width="3.04" stroke-opacity="0.37"/>
+<path class="mail e" data-a="13" data-b="9" data-c="21" d="M500.0,668.0 Q537.3,709.3 713.1,904.0" stroke-width="3.16" stroke-opacity="0.38"/>
+<path class="mail e" data-a="13" data-b="52" data-c="21" d="M500.0,668.0 Q533.7,623.7 692.3,414.8" stroke-width="3.16" stroke-opacity="0.38"/>
+<line class="mail e" data-a="49" data-b="72" data-c="22" x1="454.5" y1="829.7" x2="470.8" y2="502.6" stroke-width="3.22" stroke-opacity="0.39"/>
+<path class="mail e" data-a="14" data-b="13" data-c="23" d="M765.7,493.3 Q546.5,637.4 500.0,668.0" stroke-width="3.28" stroke-opacity="0.39"/>
+<path class="mail e" data-a="13" data-b="66" data-c="23" d="M500.0,668.0 Q454.0,699.4 237.3,847.2" stroke-width="3.28" stroke-opacity="0.39"/>
+<line class="mail e" data-a="87" data-b="49" data-c="24" x1="598.1" y1="804.4" x2="454.5" y2="829.7" stroke-width="3.34" stroke-opacity="0.40"/>
+<line class="mail e" data-a="16" data-b="19" data-c="26" x1="352.5" y1="587.7" x2="667.8" y2="676.4" stroke-width="3.45" stroke-opacity="0.41"/>
+<line class="mail e" data-a="87" data-b="72" data-c="26" x1="598.1" y1="804.4" x2="470.8" y2="502.6" stroke-width="3.45" stroke-opacity="0.41"/>
+<path class="mail e" data-a="111" data-b="72" data-c="35" d="M299.2,421.4 Q459.8,595.9 470.8,502.6" stroke-width="3.91" stroke-opacity="0.45"/>
+<path class="mail e" data-a="50" data-b="49" data-c="42" d="M758.1,853.8 Q537.2,728.8 454.5,829.7" stroke-width="4.23" stroke-opacity="0.48"/>
+<line class="mail e" data-a="19" data-b="72" data-c="43" x1="667.8" y1="676.4" x2="470.8" y2="502.6" stroke-width="4.27" stroke-opacity="0.49"/>
+<line class="mail e" data-a="49" data-b="13" data-c="48" x1="454.5" y1="829.7" x2="500.0" y2="668.0" stroke-width="4.48" stroke-opacity="0.51"/>
+<line class="mail e" data-a="13" data-b="64" data-c="50" x1="500.0" y1="668.0" x2="611.2" y2="542.0" stroke-width="4.56" stroke-opacity="0.51"/>
+<path class="mail e" data-a="72" data-b="66" data-c="51" d="M470.8,502.6 Q448.9,670.4 237.3,847.2" stroke-width="4.59" stroke-opacity="0.52"/>
+<line class="mail e" data-a="64" data-b="72" data-c="61" x1="611.2" y1="542.0" x2="470.8" y2="502.6" stroke-width="4.97" stroke-opacity="0.55"/>
+<line class="mail e" data-a="87" data-b="13" data-c="61" x1="598.1" y1="804.4" x2="500.0" y2="668.0" stroke-width="4.97" stroke-opacity="0.55"/>
+<line class="mail e" data-a="13" data-b="16" data-c="72" x1="500.0" y1="668.0" x2="352.5" y2="587.7" stroke-width="5.35" stroke-opacity="0.59"/>
+<line class="mail e" data-a="84" data-b="13" data-c="79" x1="345.2" y1="733.3" x2="500.0" y2="668.0" stroke-width="5.57" stroke-opacity="0.61"/>
+<line class="mail e" data-a="13" data-b="72" data-c="98" x1="500.0" y1="668.0" x2="470.8" y2="502.6" stroke-width="6.14" stroke-opacity="0.66"/>
+<line class="mail e" data-a="13" data-b="19" data-c="110" x1="500.0" y1="668.0" x2="667.8" y2="676.4" stroke-width="6.47" stroke-opacity="0.69"/>
+<line class="mail e" data-a="84" data-b="72" data-c="175" x1="345.2" y1="733.3" x2="470.8" y2="502.6" stroke-width="8.00" stroke-opacity="0.84"/>
+<path class="rule" stroke-width="1.6" d="M522.4,366.8 A302,302 0 0 1 531.4,367.6"/>
+<line class="lin" x1="526.9" y1="367.2" x2="702.9" y2="912.9" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M535.2,368.1 A302,302 0 0 1 544.1,369.2"/>
+<line class="lin" x1="539.6" y1="368.6" x2="514.8" y2="350.3" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M560.5,372.1 A302,302 0 0 1 569.3,374.0"/>
+<line class="lin" x1="564.9" y1="373.1" x2="555.1" y2="354.8" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M573.0,375.0 A302,302 0 0 1 593.9,381.0"/>
+<line class="lin" x1="583.5" y1="377.8" x2="568.3" y2="357.4" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M609.6,386.6 A302,302 0 0 1 617.9,390.0"/>
+<line class="lin" x1="613.8" y1="388.3" x2="528.3" y2="351.3" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M621.5,391.5 A302,302 0 0 1 629.6,395.2"/>
+<line class="lin" x1="625.6" y1="393.3" x2="514.8" y2="350.3" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M657.8,410.5 A302,302 0 0 1 723.7,465.1"/>
+<line class="lin" x1="692.7" y1="435.5" x2="500.0" y2="668.0" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M726.3,468.0 A302,302 0 0 1 740.1,484.8"/>
+<line class="lin" x1="733.3" y1="476.3" x2="611.2" y2="542.0" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M742.4,487.9 A302,302 0 0 1 747.7,495.2"/>
+<line class="lin" x1="745.1" y1="491.5" x2="514.8" y2="350.3" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M749.9,498.4 A302,302 0 0 1 754.8,505.9"/>
+<line class="lin" x1="752.3" y1="502.1" x2="607.2" y2="368.6" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M784.5,566.8 A302,302 0 0 1 791.1,587.6"/>
+<line class="lin" x1="788.0" y1="577.1" x2="796.6" y2="553.2" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M794.8,733.5 A302,302 0 0 1 785.4,766.8"/>
+<line class="lin" x1="790.6" y1="750.3" x2="667.8" y2="676.4" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M784.1,770.4 A302,302 0 0 1 776.0,790.6"/>
+<line class="lin" x1="780.2" y1="780.6" x2="611.2" y2="542.0" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M768.8,805.7 A302,302 0 0 1 764.6,813.6"/>
+<line class="lin" x1="766.7" y1="809.7" x2="802.0" y2="767.6" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M747.7,840.8 A302,302 0 0 1 726.3,868.0"/>
+<line class="lin" x1="737.4" y1="854.7" x2="500.0" y2="668.0" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M723.7,870.9 A302,302 0 0 1 717.6,877.4"/>
+<line class="lin" x1="720.7" y1="874.2" x2="454.5" y2="829.7" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M714.9,880.2 A302,302 0 0 1 708.5,886.5"/>
+<line class="lin" x1="711.7" y1="883.4" x2="611.2" y2="542.0" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M705.7,889.1 A302,302 0 0 1 689.2,903.4"/>
+<line class="lin" x1="697.6" y1="896.4" x2="514.8" y2="350.3" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M663.2,922.1 A302,302 0 0 1 199.4,639.2"/>
+<line class="lin" x1="342.8" y1="925.8" x2="500.0" y2="668.0" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M199.8,635.4 A302,302 0 0 1 452.1,369.8"/>
+<line class="lin" x1="281.1" y1="460.0" x2="598.1" y2="804.4" stroke-width="1"/>
+<path class="rule" stroke-width="1.6" d="M455.9,369.2 A302,302 0 0 1 464.8,368.1"/>
+<line class="lin" x1="460.4" y1="368.6" x2="607.2" y2="368.6" stroke-width="1"/>
+<line class="lin" x1="607.2" y1="368.6" x2="500.0" y2="668.0" stroke-width="1.4"/>
+<line class="lin" x1="611.2" y1="542.0" x2="470.8" y2="502.6" stroke-width="1.4"/>
+<line class="lin" x1="500.0" y1="668.0" x2="345.2" y2="733.3" stroke-width="1.4"/>
+<line class="lin" x1="500.0" y1="668.0" x2="667.8" y2="676.4" stroke-width="1.4"/>
+<line class="lin" x1="611.2" y1="542.0" x2="598.1" y2="804.4" stroke-width="1.4"/>
+<line class="lin" x1="500.0" y1="668.0" x2="454.5" y2="829.7" stroke-width="1.4"/>
+<line class="lin" x1="607.2" y1="368.6" x2="352.5" y2="587.7" stroke-width="1.4"/>
+<rect class="node" data-n="0" x="511.6" y="347.1" width="6.6" height="6.6" transform="rotate(-87.3 514.8 350.3)"><title>SpaceRace Captain · Planning · Thu 2:39 PM–11:55 AM · 21 mail</title></rect>
+<text class="txt" data-n="0" x="515.3" y="340.4" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-87.3 515.3 340.4)">SpaceRace Captain</text>
+<rect class="node" data-n="1" x="525.3" y="348.3" width="6.0" height="6.0" transform="rotate(-84.9 528.3 351.3)"><title>Swarm Plan · Planning · Thu 4:45 PM–11:55 AM · 13 mail</title></rect>
+<text class="txt" data-n="1" x="529.2" y="341.3" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-84.9 529.2 341.3)">Swarm Plan</text>
+<rect class="node" data-n="2" x="539.3" y="350.4" width="4.8" height="4.8" transform="rotate(-82.5 541.7 352.7)"><title>Parts &amp; Catalog · Planning · Fri 10:06 PM–11:55 AM · 2 mail</title></rect>
+<text class="txt2" data-n="2" x="543.0" y="342.8" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-82.5 543.0 342.8)">Parts &amp; Catalog</text>
+<rect class="node" data-n="3" x="552.6" y="352.3" width="5.0" height="5.0" transform="rotate(-80.0 555.1 354.8)"><title>Evening Questions · Planning · 12:08 AM–11:55 AM · 3 mail</title></rect>
+<text class="txt2" data-n="3" x="556.8" y="345.0" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-80.0 556.8 345.0)">Evening Questions</text>
+<rect class="node" data-n="4" x="566.0" y="355.1" width="4.6" height="4.6" transform="rotate(-77.6 568.3 357.4)"><title>Team Desk Builder · Planning · 1:33 AM–9:31 AM · 1 mail</title></rect>
+<text class="txt2" data-n="4" x="570.5" y="347.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-77.6 570.5 347.7)">Team Desk Builder</text>
+<rect class="node" data-n="5" x="579.0" y="358.1" width="5.0" height="5.0" transform="rotate(-75.2 581.4 360.6)"><title>Team Desk · Planning · 1:36 AM–9:20 AM · 3 mail</title></rect>
+<text class="txt2" data-n="5" x="584.0" y="350.9" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-75.2 584.0 350.9)">Team Desk</text>
+<rect class="node" data-n="6" x="591.9" y="361.9" width="5.0" height="5.0" transform="rotate(-72.7 594.4 364.3)"><title>Team Desk Relay · Planning · 2:02 AM–9:20 AM · 3 mail</title></rect>
+<text class="txt2" data-n="6" x="597.4" y="354.8" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-72.7 597.4 354.8)">Team Desk Relay</text>
+<rect class="node" data-n="7" x="604.2" y="365.6" width="6.0" height="6.0" transform="rotate(-70.3 607.2 368.6)"><title>Dyson Event Prep · Planning · 9:30 AM–11:55 AM · 13 mail</title></rect>
+<text class="txt2" data-n="7" x="610.6" y="359.2" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-70.3 610.6 359.2)">Dyson Event Prep</text>
+<rect class="node" data-n="11" x="617.4" y="371.0" width="4.8" height="4.8" transform="rotate(-67.9 619.8 373.4)"><title>Dry-run Prep · Planning · 9:35 AM–11:55 AM · 2 mail</title></rect>
+<text class="txt2" data-n="11" x="623.6" y="364.2" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-67.9 623.6 364.2)">Dry-run Prep</text>
+<rect class="node" data-n="12" x="629.9" y="376.5" width="4.6" height="4.6" transform="rotate(-65.4 632.2 378.8)"><title>After-Action Captain · Planning · 9:35 AM–11:55 AM · 1 mail</title></rect>
+<text class="txt" data-n="12" x="636.4" y="369.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-65.4 636.4 369.7)">After-Action Capta…</text>
+<rect class="node" data-n="20" x="667.7" y="396.9" width="5.0" height="5.0" transform="rotate(-57.6 670.2 399.4)"><title>GitHub Access · 1 · Bridge · 10:09 AM–11:55 AM · 3 mail</title></rect>
+<text class="txt2" data-n="20" x="675.5" y="390.9" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-57.6 675.5 390.9)">GitHub Access</text>
+<rect class="node" data-n="38" x="678.9" y="404.3" width="5.0" height="5.0" transform="rotate(-55.2 681.4 406.8)"><title>Azure Access · 1 · Bridge · 10:22 AM–10:44 AM · 3 mail</title></rect>
+<text class="txt2" data-n="38" x="687.1" y="398.6" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-55.2 687.1 398.6)">Azure Access</text>
+<rect class="liveo" data-n="52" x="688.5" y="410.9" width="7.7" height="7.7" transform="rotate(-52.8 692.3 414.8)"><title>Swarm Plan · 1 · Bridge · 10:50 AM–1:38 PM · 44 mail</title></rect>
+<text class="txt" data-n="52" x="698.4" y="406.8" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-52.8 698.4 406.8)">Swarm Plan</text>
+<rect class="liveo" data-n="131" x="699.9" y="420.2" width="5.9" height="5.9" transform="rotate(-50.4 702.9 423.1)"><title>Epoch 8 Explainer · 1 · Bridge · 12:30 PM–1:14 PM · 12 mail</title></rect>
+<text class="txt2" data-n="131" x="709.3" y="415.4" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-50.4 709.3 415.4)">Epoch 8 Explainer</text>
+<rect class="node" data-n="136" x="709.2" y="428.1" width="7.8" height="7.8" transform="rotate(-47.9 713.1 432.0)"><title>Flight 4 Director · 1 · Bridge · 12:57 PM–1:24 PM · 47 mail</title></rect>
+<text class="txt2" data-n="136" x="719.8" y="424.6" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-47.9 719.8 424.6)">Flight 4 Director</text>
+<rect class="liveo" data-n="139" x="719.1" y="437.4" width="7.8" height="7.8" transform="rotate(-45.5 722.9 441.2)"><title>Flight 5 Director · 1 · Bridge · 1:18 PM–1:38 PM · 45 mail</title></rect>
+<text class="txt2" data-n="139" x="730.0" y="434.1" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-45.5 730.0 434.1)">Flight 5 Director</text>
+<rect class="liveo" data-n="140" x="729.1" y="447.7" width="6.4" height="6.4" transform="rotate(-43.1 732.4 450.9)"><title>Flight 6 Director · 1 · Bridge · 1:27 PM–1:38 PM · 19 mail</title></rect>
+<text class="txt2" data-n="140" x="739.7" y="444.1" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-43.1 739.7 444.1)">Flight 6 Director</text>
+<rect class="node" data-n="120" x="739.0" y="458.6" width="4.8" height="4.8" transform="rotate(-40.6 741.4 461.0)"><title>Probe · 1 · Bridge · 12:06 PM–12:11 PM · 2 mail</title></rect>
+<text class="txt2" data-n="120" x="749.0" y="454.5" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-40.6 749.0 454.5)">Probe</text>
+<rect class="node" data-n="128" x="747.7" y="469.1" width="4.6" height="4.6" transform="rotate(-38.2 749.9 471.4)"><title>Site Program Page · 1 · Bridge · 12:25 PM–12:36 PM · 1 mail</title></rect>
+<text class="txt2" data-n="128" x="757.8" y="465.2" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-38.2 757.8 465.2)">Site Program Page</text>
+<rect class="node" data-n="10" x="755.8" y="479.9" width="4.6" height="4.6" transform="rotate(-35.8 758.1 482.2)"><title>Carbon Quota · 1 · Bridge · 9:35 AM–10:22 AM · 1 mail</title></rect>
+<text class="txt2" data-n="10" x="766.2" y="476.3" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-35.8 766.2 476.3)">Carbon Quota</text>
+<rect class="node" data-n="14" x="762.0" y="489.6" width="7.4" height="7.4" transform="rotate(-33.3 765.7 493.3)"><title>Swarm Plan · 1 · Bridge · 9:37 AM–10:44 AM · 36 mail</title></rect>
+<text class="txt" data-n="14" x="774.1" y="487.8" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-33.3 774.1 487.8)">Swarm Plan</text>
+<rect class="node" data-n="18" x="770.9" y="502.7" width="4.0" height="4.0" transform="rotate(-30.9 772.9 504.7)"><title>Untitled seat · 1 · Bridge · 9:48 AM–10:22 AM · 0 mail</title></rect>
+<text class="txt2" data-n="18" x="781.5" y="499.6" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-30.9 781.5 499.6)">Untitled seat</text>
+<rect class="node" data-n="27" x="776.7" y="513.6" width="5.7" height="5.7" transform="rotate(-28.5 779.6 516.5)"><title>Team Registration · 1 · Bridge · 10:13 AM–11:55 AM · 9 mail</title></rect>
+<text class="txt2" data-n="27" x="788.4" y="511.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-28.5 788.4 511.7)">Team Registration</text>
+<rect class="node" data-n="37" x="783.8" y="526.5" width="4.0" height="4.0" transform="rotate(-26.0 785.8 528.5)"><title>Space Race Survey · 1 · Bridge · 10:20 AM–10:44 AM · 0 mail</title></rect>
+<text class="txt2" data-n="37" x="794.7" y="524.1" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-26.0 794.7 524.1)">Space Race Survey</text>
+<rect class="node" data-n="51" x="789.4" y="538.7" width="4.0" height="4.0" transform="rotate(-23.6 791.4 540.7)"><title>Open Questions · 1 · Bridge · 10:50 AM–12:37 PM · 0 mail</title></rect>
+<text class="txt2" data-n="51" x="800.6" y="536.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-23.6 800.6 536.7)">Open Questions</text>
+<rect class="node" data-n="65" x="793.9" y="550.5" width="5.4" height="5.4" transform="rotate(-21.2 796.6 553.2)"><title>Probe · 1 · Bridge · 10:59 AM–11:55 AM · 6 mail</title></rect>
+<text class="txt2" data-n="65" x="805.9" y="549.6" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-21.2 805.9 549.6)">Probe</text>
+<rect class="node" data-n="82" x="798.9" y="563.6" width="4.6" height="4.6" transform="rotate(-18.7 801.2 565.9)"><title>Probe · 1 · Bridge · 11:14 AM–11:22 AM · 1 mail</title></rect>
+<text class="txt2" data-n="82" x="810.6" y="562.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-18.7 810.6 562.7)">Probe</text>
+<rect class="node" data-n="83" x="802.9" y="576.5" width="4.6" height="4.6" transform="rotate(-16.3 805.2 578.8)"><title>Memory consolidation · 1 · Bridge · 11:15 AM–11:22 AM · 1 mail</title></rect>
+<text class="txt2" data-n="83" x="814.8" y="576.0" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-16.3 814.8 576.0)">Memory consolidati…</text>
+<rect class="node" data-n="86" x="806.7" y="589.8" width="4.0" height="4.0" transform="rotate(-13.9 808.7 591.8)"><title>SpaceRace MCP Probe · 1 · Bridge · 11:16 AM–11:56 AM · 0 mail</title></rect>
+<text class="txt2" data-n="86" x="818.4" y="589.4" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-13.9 818.4 589.4)">SpaceRace MCP Probe</text>
+<rect class="node" data-n="104" x="809.2" y="602.5" width="5.0" height="5.0" transform="rotate(-11.4 811.7 605.0)"><title>Publish for Pairing · 1 · Bridge · 11:39 AM–11:55 AM · 3 mail</title></rect>
+<text class="txt2" data-n="104" x="821.5" y="603.0" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-11.4 821.5 603.0)">Publish for Pairing</text>
+<rect class="node" data-n="108" x="811.5" y="615.7" width="5.1" height="5.1" transform="rotate(-9.0 814.1 618.3)"><title>C41 card · 1 · Bridge · 11:40 AM–11:55 AM · 4 mail</title></rect>
+<text class="txt2" data-n="108" x="824.0" y="616.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-9.0 824.0 616.7)">C41 card</text>
+<rect class="node" data-n="109" x="813.4" y="629.1" width="5.0" height="5.0" transform="rotate(-6.6 815.9 631.6)"><title>SR Control Brief · 1 · Bridge · 11:44 AM–11:55 AM · 3 mail</title></rect>
+<text class="txt2" data-n="109" x="825.8" y="630.5" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-6.6 825.8 630.5)">SR Control Brief</text>
+<rect class="node" data-n="112" x="815.2" y="643.1" width="4.0" height="4.0" transform="rotate(-4.1 817.2 645.1)"><title>Launch Sharing · 1 · Bridge · 11:49 AM–12:37 PM · 0 mail</title></rect>
+<text class="txt2" data-n="112" x="827.1" y="644.3" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-4.1 827.1 644.3)">Launch Sharing</text>
+<rect class="node" data-n="116" x="815.6" y="656.3" width="4.6" height="4.6" transform="rotate(-1.7 817.9 658.6)"><title>Invite Link Triage · 1 · Bridge · 11:56 AM–12:37 PM · 1 mail</title></rect>
+<text class="txt2" data-n="116" x="827.9" y="658.3" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(-1.7 827.9 658.3)">Invite Link Triage</text>
+<rect class="node" data-n="125" x="815.6" y="669.7" width="4.8" height="4.8" transform="rotate(0.7 818.0 672.0)"><title>Unblock C41 · 1 · Bridge · 12:10 PM–12:37 PM · 2 mail</title></rect>
+<text class="txt2" data-n="125" x="828.0" y="672.2" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(0.7 828.0 672.2)">Unblock C41</text>
+<rect class="liveo" data-n="133" x="815.5" y="683.5" width="4.0" height="4.0" transform="rotate(3.2 817.5 685.5)"><title>PR 228 Review · 1 · Bridge · 12:42 PM–12:49 PM · 0 mail</title></rect>
+<text class="txt2" data-n="133" x="827.5" y="686.1" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(3.2 827.5 686.1)">PR 228 Review</text>
+<rect class="liveo" data-n="137" x="814.5" y="697.0" width="4.0" height="4.0" transform="rotate(5.6 816.5 699.0)"><title>Teammate List Check · 1 · Bridge · 1:07 PM–1:38 PM · 0 mail</title></rect>
+<text class="txt2" data-n="137" x="826.4" y="700.0" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(5.6 826.4 700.0)">Teammate List Check</text>
+<rect class="node" data-n="115" x="805.6" y="737.9" width="7.4" height="7.4" transform="rotate(13.4 809.4 741.6)"><title>Strategy study · 4 · Strategy · 11:54 AM–12:34 PM · 38 mail</title></rect>
+<text class="txt2" data-n="115" x="819.1" y="743.9" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(13.4 819.1 743.9)">Strategy study</text>
+<rect class="node" data-n="126" x="803.7" y="752.4" width="4.6" height="4.6" transform="rotate(15.8 806.0 754.6)"><title>Strategy study · 4 · Strategy · 12:18 PM–12:43 PM · 1 mail</title></rect>
+<text class="txt2" data-n="126" x="815.6" y="757.4" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(15.8 815.6 757.4)">Strategy study</text>
+<rect class="liveo" data-n="134" x="799.0" y="764.5" width="6.1" height="6.1" transform="rotate(18.2 802.0 767.6)"><title>Submission · 4 · Strategy · 12:42 PM–1:38 PM · 14 mail</title></rect>
+<text class="txt" data-n="134" x="811.5" y="770.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(18.2 811.5 770.7)">Submission</text>
+<rect class="node" data-n="127" x="795.5" y="778.3" width="4.0" height="4.0" transform="rotate(20.7 797.5 780.3)"><title>Strategy study · 4 · Strategy · 12:22 PM–12:36 PM · 0 mail</title></rect>
+<text class="txt2" data-n="127" x="806.9" y="783.8" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(20.7 806.9 783.8)">Strategy study</text>
+<rect class="liveo" data-n="141" x="790.1" y="790.4" width="4.8" height="4.8" transform="rotate(23.1 792.5 792.8)"><title>Autonomy Cutoff · 4 · Strategy · 1:29 PM–1:37 PM · 2 mail</title></rect>
+<text class="txt2" data-n="141" x="801.7" y="796.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(23.1 801.7 796.7)">Autonomy Cutoff</text>
+<rect class="node" data-n="39" x="784.2" y="802.4" width="5.4" height="5.4" transform="rotate(25.5 786.9 805.1)"><title>Docs Crawl Refresh · 4 · Strategy · 10:29 AM–11:55 AM · 6 mail</title></rect>
+<text class="txt2" data-n="39" x="795.9" y="809.4" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(25.5 795.9 809.4)">Docs Crawl Refresh</text>
+<rect class="liveo" data-n="135" x="778.1" y="814.4" width="5.6" height="5.6" transform="rotate(28.0 780.8 817.2)"><title>Swarm Map · 4 · Strategy · 12:50 PM–1:38 PM · 8 mail</title></rect>
+<text class="txt2" data-n="135" x="789.7" y="821.9" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(28.0 789.7 821.9)">Swarm Map</text>
+<rect class="node" data-n="50" x="754.2" y="850.0" width="7.6" height="7.6" transform="rotate(35.8 758.1 853.8)"><title>GH Watch &gt; PR Desk · 2 · Crew · 10:48 AM–12:16 PM · 42 mail</title></rect>
+<text class="txt" data-n="50" x="766.2" y="859.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(35.8 766.2 859.7)">GH Watch &gt; PR Desk</text>
+<rect class="liveo" data-n="138" x="747.3" y="862.0" width="5.2" height="5.2" transform="rotate(38.2 749.9 864.6)"><title>Probe · 2 · Crew · 1:10 PM–1:14 PM · 5 mail</title></rect>
+<text class="txt2" data-n="138" x="757.8" y="870.8" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(38.2 757.8 870.8)">Probe</text>
+<rect class="liveo" data-n="143" x="739.4" y="873.0" width="4.0" height="4.0" transform="rotate(40.6 741.4 875.0)"><title>Keeper · cs-4 · 2 · Crew · 1:38 PM–1:38 PM · 0 mail</title></rect>
+<text class="txt2" data-n="143" x="749.0" y="881.5" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(40.6 749.0 881.5)">Keeper · cs-4</text>
+<rect class="node" data-n="90" x="729.7" y="882.4" width="5.4" height="5.4" transform="rotate(43.1 732.4 885.1)"><title>Flake Fix · 2 · Crew · 11:19 AM–11:48 AM · 6 mail</title></rect>
+<text class="txt2" data-n="90" x="739.7" y="891.9" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(43.1 739.7 891.9)">Flake Fix</text>
+<rect class="node" data-n="114" x="719.9" y="891.7" width="6.1" height="6.1" transform="rotate(45.5 722.9 894.8)"><title>GitHub Choke · 2 · Crew · 11:53 AM–12:37 PM · 14 mail</title></rect>
+<text class="txt2" data-n="114" x="730.0" y="901.9" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(45.5 730.0 901.9)">GitHub Choke</text>
+<rect class="node" data-n="9" x="709.3" y="900.3" width="7.5" height="7.5" transform="rotate(47.9 713.1 904.0)"><title>Discord Watch · 2 · Crew · 9:34 AM–1:35 PM · 40 mail</title></rect>
+<text class="txt2" data-n="9" x="719.8" y="911.4" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(47.9 719.8 911.4)">Discord Watch</text>
+<rect class="node" data-n="8" x="699.5" y="909.5" width="6.8" height="6.8" transform="rotate(50.4 702.9 912.9)"><title>Team Builder · 2 · Crew · 9:34 AM–11:55 AM · 25 mail</title></rect>
+<text class="txt2" data-n="8" x="709.3" y="920.6" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(50.4 709.3 920.6)">Team Builder</text>
+<rect class="node" data-n="17" x="665.4" y="935.6" width="5.0" height="5.0" transform="rotate(58.1 667.9 938.1)"><title>Azure Setup · 3 · Flight · 9:39 AM–10:23 AM · 3 mail</title></rect>
+<text class="txt2" data-n="17" x="673.2" y="946.6" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(58.1 673.2 946.6)">Azure Setup</text>
+<rect class="node" data-n="21" x="653.8" y="942.5" width="5.0" height="5.0" transform="rotate(60.6 656.3 945.0)"><title>C01 repo · 3 · Flight · 10:11 AM–10:39 AM · 3 mail</title></rect>
+<text class="txt2" data-n="21" x="661.2" y="953.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(60.6 661.2 953.7)">C01 repo</text>
+<rect class="node" data-n="22" x="641.7" y="948.7" width="5.2" height="5.2" transform="rotate(63.0 644.4 951.3)"><title>C28a host · 3 · Flight · 10:11 AM–10:55 AM · 5 mail</title></rect>
+<text class="txt2" data-n="22" x="648.9" y="960.3" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(63.0 648.9 960.3)">C28a host</text>
+<rect class="node" data-n="23" x="629.5" y="954.5" width="5.5" height="5.5" transform="rotate(65.4 632.2 957.2)"><title>C02 client · 3 · Flight · 10:12 AM–10:38 AM · 7 mail</title></rect>
+<text class="txt2" data-n="23" x="636.4" y="966.3" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(65.4 636.4 966.3)">C02 client</text>
+<rect class="node" data-n="24" x="617.0" y="959.8" width="5.6" height="5.6" transform="rotate(67.9 619.8 962.6)"><title>C03 docs · 3 · Flight · 10:12 AM–10:44 AM · 8 mail</title></rect>
+<text class="txt2" data-n="24" x="623.6" y="971.8" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(67.9 623.6 971.8)">C03 docs</text>
+<rect class="node" data-n="25" x="604.8" y="965.0" width="4.8" height="4.8" transform="rotate(70.3 607.2 967.4)"><title>C31 smoke · 3 · Flight · 10:12 AM–10:50 AM · 2 mail</title></rect>
+<text class="txt2" data-n="25" x="610.6" y="976.8" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(70.3 610.6 976.8)">C31 smoke</text>
+<rect class="node" data-n="26" x="591.6" y="968.9" width="5.6" height="5.6" transform="rotate(72.7 594.4 971.7)"><title>C04 durable · 3 · Flight · 10:12 AM–12:09 PM · 8 mail</title></rect>
+<text class="txt2" data-n="26" x="597.4" y="981.2" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(72.7 597.4 981.2)">C04 durable</text>
+<rect class="node" data-n="28" x="578.6" y="972.6" width="5.7" height="5.7" transform="rotate(75.2 581.4 975.4)"><title>C22b orbit-live · 3 · Flight · 10:13 AM–11:37 AM · 9 mail</title></rect>
+<text class="txt2" data-n="28" x="584.0" y="985.1" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(75.2 584.0 985.1)">C22b orbit-live</text>
+<rect class="node" data-n="29" x="565.9" y="976.2" width="4.8" height="4.8" transform="rotate(77.6 568.3 978.6)"><title>C05 store · 3 · Flight · 10:13 AM–10:53 AM · 2 mail</title></rect>
+<text class="txt2" data-n="29" x="570.5" y="988.3" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(77.6 570.5 988.3)">C05 store</text>
+<rect class="node" data-n="30" x="552.7" y="978.8" width="4.8" height="4.8" transform="rotate(80.0 555.1 981.2)"><title>C05c record · 3 · Flight · 10:14 AM–10:58 AM · 2 mail</title></rect>
+<text class="txt2" data-n="30" x="556.8" y="991.0" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(80.0 556.8 991.0)">C05c record</text>
+<rect class="node" data-n="31" x="539.2" y="980.7" width="5.1" height="5.1" transform="rotate(82.5 541.7 983.3)"><title>C07 dispatcher · 3 · Flight · 10:14 AM–11:09 AM · 4 mail</title></rect>
+<text class="txt2" data-n="31" x="543.0" y="993.2" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(82.5 543.0 993.2)">C07 dispatcher</text>
+<rect class="node" data-n="32" x="525.8" y="982.3" width="5.0" height="5.0" transform="rotate(84.9 528.3 984.7)"><title>C08 matcher · 3 · Flight · 10:15 AM–11:15 AM · 3 mail</title></rect>
+<text class="txt2" data-n="32" x="529.2" y="994.7" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(84.9 529.2 994.7)">C08 matcher</text>
+<rect class="node" data-n="33" x="511.7" y="982.5" width="6.3" height="6.3" transform="rotate(87.3 514.8 985.7)"><title>C09a loop · 3 · Flight · 10:15 AM–11:51 AM · 17 mail</title></rect>
+<text class="txt2" data-n="33" x="515.3" y="995.6" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(87.3 515.3 995.6)">C09a loop</text>
+<rect class="node" data-n="34" x="498.7" y="983.3" width="5.4" height="5.4" transform="rotate(89.8 501.4 986.0)"><title>C09b guards · 3 · Flight · 10:16 AM–11:33 AM · 6 mail</title></rect>
+<text class="txt2" data-n="34" x="501.4" y="996.0" font-size="10.5" text-anchor="start" dominant-baseline="central" transform="rotate(89.8 501.4 996.0)">C09b guards</text>
+<rect class="node" data-n="35" x="485.5" y="983.4" width="4.8" height="4.8" transform="rotate(92.2 487.9 985.8)"><title>C11 lint · 3 · Flight · 10:16 AM–10:42 AM · 2 mail</title></rect>
+<text class="txt2" data-n="35" x="487.5" y="995.8" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(272.2 487.5 995.8)">C11 lint</text>
+<rect class="node" data-n="36" x="471.9" y="982.5" width="5.0" height="5.0" transform="rotate(94.6 474.4 985.0)"><title>C12a twin-core · 3 · Flight · 10:17 AM–10:45 AM · 3 mail</title></rect>
+<text class="txt2" data-n="36" x="473.6" y="994.9" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(274.6 473.6 994.9)">C12a twin-core</text>
+<rect class="node" data-n="40" x="458.7" y="981.3" width="4.6" height="4.6" transform="rotate(97.1 460.9 983.6)"><title>GH Watch (script) · 3 · Flight · 10:30 AM–10:48 AM · 1 mail</title></rect>
+<text class="txt2" data-n="40" x="459.7" y="993.5" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(277.1 459.7 993.5)">GH Watch (script)</text>
+<rect class="node" data-n="41" x="444.7" y="978.8" width="5.8" height="5.8" transform="rotate(99.5 447.6 981.7)"><title>C72 readings · 3 · Flight · 10:33 AM–12:46 PM · 10 mail</title></rect>
+<text class="txt2" data-n="41" x="445.9" y="991.5" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(279.5 445.9 991.5)">C72 readings</text>
+<rect class="node" data-n="42" x="431.9" y="976.7" width="4.8" height="4.8" transform="rotate(101.9 434.3 979.1)"><title>C12b twin-aero · 3 · Flight · 10:38 AM–10:50 AM · 2 mail</title></rect>
+<text class="txt2" data-n="42" x="432.3" y="988.9" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(281.9 432.3 988.9)">C12b twin-aero</text>
+<rect class="node" data-n="43" x="418.8" y="973.7" width="4.8" height="4.8" transform="rotate(104.4 421.2 976.1)"><title>C15 azimuth · 3 · Flight · 10:39 AM–10:46 AM · 2 mail</title></rect>
+<text class="txt2" data-n="43" x="418.7" y="985.8" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(284.4 418.7 985.8)">C15 azimuth</text>
+<rect class="node" data-n="44" x="405.5" y="969.8" width="5.2" height="5.2" transform="rotate(106.8 408.2 972.5)"><title>C12c twin-vm · 3 · Flight · 10:42 AM–11:09 AM · 5 mail</title></rect>
+<text class="txt2" data-n="44" x="405.3" y="982.0" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(286.8 405.3 982.0)">C12c twin-vm</text>
+<rect class="node" data-n="45" x="392.9" y="965.8" width="5.0" height="5.0" transform="rotate(109.2 395.3 968.3)"><title>C14a sweep · 3 · Flight · 10:44 AM–11:13 AM · 3 mail</title></rect>
+<text class="txt2" data-n="45" x="392.0" y="977.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(289.2 392.0 977.7)">C14a sweep</text>
+<rect class="node" data-n="46" x="380.3" y="961.2" width="4.8" height="4.8" transform="rotate(111.6 382.7 963.6)"><title>C26 gate · 3 · Flight · 10:45 AM–11:05 AM · 2 mail</title></rect>
+<text class="txt2" data-n="46" x="379.0" y="972.9" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(291.6 379.0 972.9)">C26 gate</text>
+<rect class="node" data-n="47" x="367.8" y="955.8" width="5.0" height="5.0" transform="rotate(114.1 370.2 958.3)"><title>C20 missionstore · 3 · Flight · 10:45 AM–10:57 AM · 3 mail</title></rect>
+<text class="txt2" data-n="47" x="366.2" y="967.5" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(294.1 366.2 967.5)">C20 missionstore</text>
+<rect class="node" data-n="48" x="355.6" y="950.1" width="5.0" height="5.0" transform="rotate(116.5 358.0 952.6)"><title>C05b Views · 3 · Flight · 10:46 AM–11:09 AM · 3 mail</title></rect>
+<text class="txt2" data-n="48" x="353.6" y="961.5" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(296.5 353.6 961.5)">C05b Views</text>
+<rect class="node" data-n="53" x="343.5" y="943.6" width="5.2" height="5.2" transform="rotate(118.9 346.1 946.3)"><title>C13 ascent · 3 · Flight · 10:51 AM–11:17 AM · 5 mail</title></rect>
+<text class="txt2" data-n="53" x="341.3" y="955.0" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(298.9 341.3 955.0)">C13 ascent</text>
+<rect class="node" data-n="54" x="331.8" y="936.9" width="5.2" height="5.2" transform="rotate(121.4 334.4 939.5)"><title>C06 ingestor · 3 · Flight · 10:51 AM–11:13 AM · 5 mail</title></rect>
+<text class="txt2" data-n="54" x="329.2" y="948.0" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(301.4 329.2 948.0)">C06 ingestor</text>
+<rect class="node" data-n="55" x="320.6" y="929.7" width="5.0" height="5.0" transform="rotate(123.8 323.0 932.2)"><title>C22a orbit-kind · 3 · Flight · 10:51 AM–11:07 AM · 3 mail</title></rect>
+<text class="txt2" data-n="55" x="317.5" y="940.5" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(303.8 317.5 940.5)">C22a orbit-kind</text>
+<rect class="node" data-n="56" x="309.4" y="921.9" width="5.1" height="5.1" transform="rotate(126.2 312.0 924.5)"><title>C10 pollers · 3 · Flight · 10:52 AM–11:13 AM · 4 mail</title></rect>
+<text class="txt2" data-n="56" x="306.1" y="932.5" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(306.2 306.1 932.5)">C10 pollers</text>
+<rect class="node" data-n="57" x="298.7" y="913.6" width="5.2" height="5.2" transform="rotate(128.7 301.3 916.3)"><title>C28b units · 3 · Flight · 10:52 AM–11:09 AM · 5 mail</title></rect>
+<text class="txt2" data-n="57" x="295.0" y="924.1" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(308.7 295.0 924.1)">C28b units</text>
+<rect class="node" data-n="58" x="288.4" y="905.1" width="5.0" height="5.0" transform="rotate(131.1 290.9 907.6)"><title>C23 agentcall · 3 · Flight · 10:53 AM–11:09 AM · 3 mail</title></rect>
+<text class="txt2" data-n="58" x="284.3" y="915.1" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(311.1 284.3 915.1)">C23 agentcall</text>
+<rect class="node" data-n="59" x="278.5" y="896.0" width="5.0" height="5.0" transform="rotate(133.5 280.9 898.5)"><title>C74 tracker · 3 · Flight · 10:54 AM–11:13 AM · 3 mail</title></rect>
+<text class="txt2" data-n="59" x="274.1" y="905.8" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(313.5 274.1 905.8)">C74 tracker</text>
+<rect class="node" data-n="60" x="268.9" y="886.5" width="5.0" height="5.0" transform="rotate(136.0 271.4 889.0)"><title>C34 policy · 3 · Flight · 10:56 AM–11:09 AM · 3 mail</title></rect>
+<text class="txt2" data-n="60" x="264.2" y="896.0" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(316.0 264.2 896.0)">C34 policy</text>
+<rect class="node" data-n="61" x="259.4" y="876.4" width="5.5" height="5.5" transform="rotate(138.4 262.2 879.1)"><title>C40 runner · 3 · Flight · 10:57 AM–11:23 AM · 7 mail</title></rect>
+<text class="txt2" data-n="61" x="254.7" y="885.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(318.4 254.7 885.7)">C40 runner</text>
+<rect class="node" data-n="62" x="251.0" y="866.3" width="5.0" height="5.0" transform="rotate(140.8 253.4 868.8)"><title>C38 Snapshot · 3 · Flight · 10:57 AM–11:13 AM · 3 mail</title></rect>
+<text class="txt2" data-n="62" x="245.7" y="875.1" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(320.8 245.7 875.1)">C38 Snapshot</text>
+<rect class="node" data-n="63" x="242.7" y="855.8" width="4.8" height="4.8" transform="rotate(143.3 245.1 858.2)"><title>C36 premises · 3 · Flight · 10:58 AM–11:21 AM · 2 mail</title></rect>
+<text class="txt2" data-n="63" x="237.1" y="864.2" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(323.3 237.1 864.2)">C36 premises</text>
+<rect class="liveo" data-n="66" x="232.8" y="842.7" width="9.0" height="9.0" transform="rotate(145.7 237.3 847.2)"><title>C14b stand · 3 · Flight · 11:03 AM–1:37 PM · 85 mail</title></rect>
+<text class="txt2" data-n="66" x="229.0" y="852.8" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(325.7 229.0 852.8)">C14b stand</text>
+<rect class="node" data-n="67" x="226.8" y="832.8" width="6.2" height="6.2" transform="rotate(148.1 229.9 835.9)"><title>C33a kit · 3 · Flight · 11:03 AM–11:45 AM · 15 mail</title></rect>
+<text class="txt2" data-n="67" x="221.4" y="841.2" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(328.1 221.4 841.2)">C33a kit</text>
+<rect class="node" data-n="68" x="220.3" y="821.5" width="5.5" height="5.5" transform="rotate(150.6 223.0 824.3)"><title>C42 slots · 3 · Flight · 11:05 AM–11:49 AM · 7 mail</title></rect>
+<text class="txt2" data-n="68" x="214.3" y="829.2" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(330.6 214.3 829.2)">C42 slots</text>
+<rect class="node" data-n="69" x="213.9" y="809.6" width="5.6" height="5.6" transform="rotate(153.0 216.7 812.4)"><title>C18 site-compute · 3 · Flight · 11:06 AM–11:37 AM · 8 mail</title></rect>
+<text class="txt2" data-n="69" x="207.7" y="816.9" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(333.0 207.7 816.9)">C18 site-compute</text>
+<rect class="node" data-n="70" x="208.3" y="797.7" width="5.0" height="5.0" transform="rotate(155.4 210.8 800.2)"><title>C27 sr-cli · 3 · Flight · 11:07 AM–11:30 AM · 3 mail</title></rect>
+<text class="txt2" data-n="70" x="201.7" y="804.4" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(335.4 201.7 804.4)">C27 sr-cli</text>
+<rect class="node" data-n="71" x="203.0" y="785.3" width="5.0" height="5.0" transform="rotate(157.9 205.4 787.8)"><title>C28c ingest-live · 3 · Flight · 11:07 AM–11:17 AM · 3 mail</title></rect>
+<text class="txt2" data-n="71" x="196.2" y="791.6" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(337.9 196.2 791.6)">C28c ingest-live</text>
+<rect class="node" data-n="73" x="198.2" y="772.8" width="4.8" height="4.8" transform="rotate(160.3 200.6 775.2)"><title>C06b http-poll · 3 · Flight · 11:10 AM–11:39 AM · 2 mail</title></rect>
+<text class="txt2" data-n="73" x="191.2" y="778.6" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(340.3 191.2 778.6)">C06b http-poll</text>
+<rect class="node" data-n="74" x="193.9" y="760.0" width="4.8" height="4.8" transform="rotate(162.7 196.3 762.4)"><title>C21 durable-backend · 3 · Flight · 11:11 AM–11:35 AM · 2 mail</title></rect>
+<text class="txt2" data-n="74" x="186.8" y="765.4" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(342.7 186.8 765.4)">C21 durable-backend</text>
+<rect class="node" data-n="75" x="190.2" y="747.0" width="4.8" height="4.8" transform="rotate(165.2 192.6 749.4)"><title>C45 team-facts · 3 · Flight · 11:11 AM–11:35 AM · 2 mail</title></rect>
+<text class="txt2" data-n="75" x="182.9" y="752.0" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(345.2 182.9 752.0)">C45 team-facts</text>
+<rect class="node" data-n="76" x="187.0" y="733.9" width="4.8" height="4.8" transform="rotate(167.6 189.4 736.3)"><title>C39 calibration · 3 · Flight · 11:12 AM–11:33 AM · 2 mail</title></rect>
+<text class="txt2" data-n="76" x="179.7" y="738.5" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(347.6 179.7 738.5)">C39 calibration</text>
+<rect class="node" data-n="77" x="184.4" y="720.7" width="4.8" height="4.8" transform="rotate(170.0 186.8 723.1)"><title>C30a judge-page · 3 · Flight · 11:12 AM–11:35 AM · 2 mail</title></rect>
+<text class="txt2" data-n="77" x="177.0" y="724.8" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(350.0 177.0 724.8)">C30a judge-page</text>
+<rect class="node" data-n="78" x="182.0" y="707.0" width="5.5" height="5.5" transform="rotate(172.5 184.7 709.7)"><title>C30c team-view · 3 · Flight · 11:14 AM–12:07 PM · 7 mail</title></rect>
+<text class="txt2" data-n="78" x="174.8" y="711.0" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(352.5 174.8 711.0)">C30c team-view</text>
+<rect class="node" data-n="79" x="180.9" y="693.9" width="4.8" height="4.8" transform="rotate(174.9 183.3 696.3)"><title>C27b agent-door · 3 · Flight · 11:14 AM–11:37 AM · 2 mail</title></rect>
+<text class="txt2" data-n="79" x="173.3" y="697.2" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(354.9 173.3 697.2)">C27b agent-door</text>
+<rect class="node" data-n="80" x="180.1" y="680.6" width="4.6" height="4.6" transform="rotate(177.3 182.3 682.8)"><title>C31b smoke-ingest · 3 · Flight · 11:14 AM–11:26 AM · 1 mail</title></rect>
+<text class="txt2" data-n="80" x="172.4" y="683.3" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(357.3 172.4 683.3)">C31b smoke-ingest</text>
+<rect class="node" data-n="81" x="179.6" y="667.0" width="4.8" height="4.8" transform="rotate(179.8 182.0 669.4)"><title>C43 sandbox · 3 · Flight · 11:14 AM–11:37 AM · 2 mail</title></rect>
+<text class="txt2" data-n="81" x="172.0" y="669.4" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(359.8 172.0 669.4)">C43 sandbox</text>
+<rect class="node" data-n="85" x="179.8" y="653.5" width="4.8" height="4.8" transform="rotate(182.2 182.2 655.9)"><title>C25 trader · 3 · Flight · 11:16 AM–11:39 AM · 2 mail</title></rect>
+<text class="txt2" data-n="85" x="172.2" y="655.5" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(362.2 172.2 655.5)">C25 trader</text>
+<rect class="liveo" data-n="144" x="181.0" y="640.4" width="4.0" height="4.0" transform="rotate(184.6 183.0 642.4)"><title>Server Keepers · 3 · Flight · 1:38 PM–1:38 PM · 0 mail</title></rect>
+<text class="txt2" data-n="144" x="173.1" y="641.6" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(364.6 173.1 641.6)">Server Keepers</text>
+<rect class="node" data-n="88" x="181.7" y="626.2" width="5.5" height="5.5" transform="rotate(187.1 184.4 628.9)"><title>C49 archive · 3 · Flight · 11:18 AM–12:34 PM · 7 mail</title></rect>
+<text class="txt2" data-n="88" x="174.5" y="627.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(367.1 174.5 627.7)">C49 archive</text>
+<rect class="node" data-n="89" x="183.6" y="612.8" width="5.5" height="5.5" transform="rotate(189.5 186.3 615.6)"><title>C29 autodeploy · 3 · Flight · 11:18 AM–12:34 PM · 7 mail</title></rect>
+<text class="txt2" data-n="89" x="176.5" y="613.9" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(369.5 176.5 613.9)">C29 autodeploy</text>
+<rect class="node" data-n="91" x="186.2" y="599.6" width="5.4" height="5.4" transform="rotate(191.9 188.9 602.3)"><title>C06fix epoch · 3 · Flight · 11:20 AM–11:36 AM · 6 mail</title></rect>
+<text class="txt2" data-n="91" x="179.1" y="600.3" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(371.9 179.1 600.3)">C06fix epoch</text>
+<rect class="node" data-n="92" x="189.5" y="586.8" width="4.8" height="4.8" transform="rotate(194.4 191.9 589.2)"><title>C24 flight-engineer · 3 · Flight · 11:22 AM–11:38 AM · 2 mail</title></rect>
+<text class="txt2" data-n="92" x="182.2" y="586.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(374.4 182.2 586.7)">C24 flight-engineer</text>
+<rect class="node" data-n="93" x="193.2" y="573.8" width="4.8" height="4.8" transform="rotate(196.8 195.5 576.2)"><title>C37 revision · 3 · Flight · 11:23 AM–11:35 AM · 2 mail</title></rect>
+<text class="txt2" data-n="93" x="186.0" y="573.3" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(376.8 186.0 573.3)">C37 revision</text>
+<rect class="node" data-n="94" x="197.2" y="560.8" width="5.1" height="5.1" transform="rotate(199.2 199.7 563.3)"><title>C23 agentcall · 3 · Flight · 11:24 AM–11:35 AM · 4 mail</title></rect>
+<text class="txt2" data-n="94" x="190.3" y="560.0" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(379.2 190.3 560.0)">C23 agentcall</text>
+<rect class="node" data-n="95" x="201.7" y="548.0" width="5.4" height="5.4" transform="rotate(201.6 204.4 550.7)"><title>C30g team-market · 3 · Flight · 11:26 AM–12:07 PM · 6 mail</title></rect>
+<text class="txt2" data-n="95" x="195.1" y="547.0" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(381.6 195.1 547.0)">C30g team-market</text>
+<rect class="node" data-n="96" x="207.1" y="535.7" width="5.1" height="5.1" transform="rotate(204.1 209.7 538.2)"><title>C30j board-game · 3 · Flight · 11:26 AM–11:47 AM · 4 mail</title></rect>
+<text class="txt2" data-n="96" x="200.5" y="534.2" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(384.1 200.5 534.2)">C30j board-game</text>
+<rect class="node" data-n="97" x="213.0" y="523.6" width="5.0" height="5.0" transform="rotate(206.5 215.4 526.0)"><title>C46 facts-b · 3 · Flight · 11:26 AM–11:51 AM · 3 mail</title></rect>
+<text class="txt2" data-n="97" x="206.5" y="521.6" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(386.5 206.5 521.6)">C46 facts-b</text>
+<rect class="node" data-n="98" x="219.2" y="511.5" width="5.1" height="5.1" transform="rotate(208.9 221.7 514.1)"><title>C16 kepler · 3 · Flight · 11:29 AM–11:49 AM · 4 mail</title></rect>
+<text class="txt2" data-n="98" x="213.0" y="509.3" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(388.9 213.0 509.3)">C16 kepler</text>
+<rect class="node" data-n="99" x="225.5" y="499.4" width="6.0" height="6.0" transform="rotate(211.4 228.5 502.4)"><title>C17 booster · 3 · Flight · 11:29 AM–12:18 PM · 13 mail</title></rect>
+<text class="txt2" data-n="99" x="220.0" y="497.2" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(391.4 220.0 497.2)">C17 booster</text>
+<rect class="node" data-n="100" x="233.3" y="488.6" width="5.0" height="5.0" transform="rotate(213.8 235.8 491.0)"><title>C30b panes-bc · 3 · Flight · 11:32 AM–11:48 AM · 3 mail</title></rect>
+<text class="txt2" data-n="100" x="227.5" y="485.5" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(393.8 227.5 485.5)">C30b panes-bc</text>
+<rect class="node" data-n="101" x="241.1" y="477.6" width="4.8" height="4.8" transform="rotate(216.2 243.5 480.0)"><title>C45b readers · 3 · Flight · 11:34 AM–11:47 AM · 2 mail</title></rect>
+<text class="txt2" data-n="101" x="235.5" y="474.1" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(396.2 235.5 474.1)">C45b readers</text>
+<rect class="node" data-n="102" x="249.1" y="466.6" width="5.4" height="5.4" transform="rotate(218.7 251.7 469.3)"><title>C35 demo-restart · 3 · Flight · 11:34 AM–12:34 PM · 6 mail</title></rect>
+<text class="txt2" data-n="102" x="243.9" y="463.0" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(398.7 243.9 463.0)">C35 demo-restart</text>
+<rect class="node" data-n="103" x="258.0" y="456.5" width="4.8" height="4.8" transform="rotate(221.1 260.4 458.9)"><title>Units fix · 3 · Flight · 11:38 AM–11:49 AM · 2 mail</title></rect>
+<text class="txt2" data-n="103" x="252.9" y="452.3" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(401.1 252.9 452.3)">Units fix</text>
+<rect class="node" data-n="105" x="266.9" y="446.3" width="5.2" height="5.2" transform="rotate(223.5 269.5 448.9)"><title>C47 tools-e3 · 3 · Flight · 11:40 AM–12:23 PM · 5 mail</title></rect>
+<text class="txt2" data-n="105" x="262.2" y="442.1" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(403.5 262.2 442.1)">C47 tools-e3</text>
+<rect class="node" data-n="106" x="276.5" y="436.9" width="5.0" height="5.0" transform="rotate(226.0 279.0 439.4)"><title>C30i stretch · 3 · Flight · 11:40 AM–12:07 PM · 3 mail</title></rect>
+<text class="txt2" data-n="106" x="272.0" y="432.2" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(406.0 272.0 432.2)">C30i stretch</text>
+<rect class="node" data-n="107" x="286.3" y="427.6" width="5.1" height="5.1" transform="rotate(228.4 288.9 430.2)"><title>C48 accounts · 3 · Flight · 11:40 AM–12:16 PM · 4 mail</title></rect>
+<text class="txt2" data-n="107" x="282.3" y="422.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(408.4 282.3 422.7)">C48 accounts</text>
+<rect class="liveo" data-n="111" x="294.7" y="416.9" width="9.0" height="9.0" transform="rotate(230.8 299.2 421.4)"><title>Beaming site · 3 · Flight · 11:46 AM–1:38 PM · 87 mail</title></rect>
+<text class="txt2" data-n="111" x="292.9" y="413.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(410.8 292.9 413.7)">Beaming site</text>
+<rect class="node" data-n="113" x="307.3" y="410.6" width="5.0" height="5.0" transform="rotate(233.3 309.8 413.1)"><title>C48b Vault Scribe · 3 · Flight · 11:52 AM–12:32 PM · 3 mail</title></rect>
+<text class="txt2" data-n="113" x="303.8" y="405.1" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(413.3 303.8 405.1)">C48b Vault Scribe</text>
+<rect class="node" data-n="117" x="318.4" y="402.9" width="4.8" height="4.8" transform="rotate(235.7 320.8 405.3)"><title>C30f in-flight · 3 · Flight · 12:04 PM–12:27 PM · 2 mail</title></rect>
+<text class="txt2" data-n="117" x="315.2" y="397.0" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(415.7 315.2 397.0)">C30f in-flight</text>
+<rect class="node" data-n="118" x="329.0" y="394.8" width="6.3" height="6.3" transform="rotate(238.1 332.1 397.9)"><title>Site FDIR · 3 · Flight · 12:05 PM–12:28 PM · 17 mail</title></rect>
+<text class="txt2" data-n="118" x="326.8" y="389.4" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(418.1 326.8 389.4)">Site FDIR</text>
+<rect class="node" data-n="119" x="341.5" y="388.8" width="4.6" height="4.6" transform="rotate(240.6 343.7 391.0)"><title>Ascent v3 · 3 · Flight · 12:06 PM–12:08 PM · 1 mail</title></rect>
+<text class="txt2" data-n="119" x="338.8" y="382.3" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(420.6 338.8 382.3)">Ascent v3</text>
+<rect class="node" data-n="121" x="353.4" y="382.4" width="4.6" height="4.6" transform="rotate(243.0 355.6 384.7)"><title>C30d parquet · 3 · Flight · 12:07 PM–12:23 PM · 1 mail</title></rect>
+<text class="txt2" data-n="121" x="351.1" y="375.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(423.0 351.1 375.7)">C30d parquet</text>
+<rect class="node" data-n="122" x="365.3" y="376.3" width="5.0" height="5.0" transform="rotate(245.4 367.8 378.8)"><title>C30e launch-log · 3 · Flight · 12:07 PM–12:32 PM · 3 mail</title></rect>
+<text class="txt2" data-n="122" x="363.6" y="369.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(425.4 363.6 369.7)">C30e launch-log</text>
+<rect class="node" data-n="124" x="378.2" y="371.4" width="4.0" height="4.0" transform="rotate(247.9 380.2 373.4)"><title>Probe · 3 · Flight · 12:09 PM–12:10 PM · 0 mail</title></rect>
+<text class="txt2" data-n="124" x="376.4" y="364.2" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(427.9 376.4 364.2)">Probe</text>
+<rect class="node" data-n="123" x="390.8" y="366.6" width="4.0" height="4.0" transform="rotate(250.3 392.8 368.6)"><title>Probe · 3 · Flight · 12:09 PM–12:10 PM · 0 mail</title></rect>
+<text class="txt2" data-n="123" x="389.4" y="359.2" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(430.3 389.4 359.2)">Probe</text>
+<rect class="node" data-n="129" x="403.2" y="361.9" width="4.8" height="4.8" transform="rotate(252.7 405.6 364.3)"><title>C71 reality-diff · 3 · Flight · 12:27 PM–12:43 PM · 2 mail</title></rect>
+<text class="txt2" data-n="129" x="402.6" y="354.8" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(432.7 402.6 354.8)">C71 reality-diff</text>
+<rect class="node" data-n="130" x="415.8" y="357.9" width="5.5" height="5.5" transform="rotate(255.2 418.6 360.6)"><title>Docs Diff epoch8 · 3 · Flight · 12:30 PM–12:56 PM · 7 mail</title></rect>
+<text class="txt2" data-n="130" x="416.0" y="350.9" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(435.2 416.0 350.9)">Docs Diff epoch8</text>
+<rect class="node" data-n="132" x="428.9" y="354.6" width="5.6" height="5.6" transform="rotate(257.6 431.7 357.4)"><title>Telem Lint · 3 · Flight · 12:31 PM–12:55 PM · 8 mail</title></rect>
+<text class="txt2" data-n="132" x="429.5" y="347.7" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(437.6 429.5 347.7)">Telem Lint</text>
+<rect class="liveo" data-n="142" x="442.9" y="352.8" width="4.0" height="4.0" transform="rotate(260.0 444.9 354.8)"><title>Scribe Heartbeat Fix · 3 · Flight · 1:36 PM–1:36 PM · 0 mail</title></rect>
+<text class="txt2" data-n="142" x="443.2" y="345.0" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(440.0 443.2 345.0)">Scribe Heartbeat F…</text>
+<rect class="liveo" data-n="15" x="454.9" y="349.4" width="6.7" height="6.7" transform="rotate(262.5 458.3 352.7)"><title>Situation Board · 3 · Flight · 9:37 AM–1:06 PM · 23 mail</title></rect>
+<text class="txt" data-n="15" x="457.0" y="342.8" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(442.5 457.0 342.8)">Situation Board</text>
+<rect class="node" data-n="110" x="469.7" y="349.3" width="4.0" height="4.0" transform="rotate(264.9 471.7 351.3)"><title>Panel Sweep · 3 · Flight · 11:46 AM–12:37 PM · 0 mail</title></rect>
+<text class="txt2" data-n="110" x="470.8" y="341.3" font-size="10.5" text-anchor="end" dominant-baseline="central" transform="rotate(444.9 470.8 341.3)">Panel Sweep</text>
+<rect class="live" data-n="13" x="492.5" y="660.5" width="15" height="15"/>
+<text class="txt halo" data-n="13" x="500.0" y="690.5" font-size="12" font-weight="600" text-anchor="middle">Captain</text>
+<text class="txt2 halo" x="500.0" y="704.5" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">895 MAIL</text>
+<rect class="live" data-n="72" x="464.8" y="496.6" width="12" height="12"/>
+<text class="txt halo" data-n="72" x="470.8" y="523.6" font-size="12" font-weight="600" text-anchor="middle">Orbital Ops</text>
+<text class="txt2 halo" x="470.8" y="537.6" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">619 MAIL</text>
+<rect class="live" data-n="84" x="339.2" y="727.3" width="12" height="12"/>
+<text class="txt halo" data-n="84" x="345.2" y="754.3" font-size="12" font-weight="600" text-anchor="middle">Flight Ops</text>
+<text class="txt2 halo" x="345.2" y="768.3" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">445 MAIL</text>
+<rect class="live" data-n="19" x="661.8" y="670.4" width="12" height="12"/>
+<text class="txt halo" data-n="19" x="667.8" y="697.4" font-size="12" font-weight="600" text-anchor="middle">Strategist</text>
+<text class="txt2 halo" x="667.8" y="711.4" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">258 MAIL</text>
+<rect class="live" data-n="87" x="592.1" y="798.4" width="12" height="12"/>
+<text class="txt halo" data-n="87" x="598.1" y="825.4" font-size="12" font-weight="600" text-anchor="middle">Dispatch Desk</text>
+<text class="txt2 halo" x="598.1" y="839.4" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">212 MAIL</text>
+<rect class="live" data-n="49" x="448.5" y="823.7" width="12" height="12"/>
+<text class="txt halo" data-n="49" x="454.5" y="850.7" font-size="12" font-weight="600" text-anchor="middle">PR Desk</text>
+<text class="txt2 halo" x="454.5" y="864.7" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">197 MAIL</text>
+<rect class="live" data-n="64" x="605.2" y="536.0" width="12" height="12"/>
+<text class="txt halo" data-n="64" x="611.2" y="563.0" font-size="12" font-weight="600" text-anchor="middle">Crow&#x27;s Nest</text>
+<text class="txt2 halo" x="611.2" y="577.0" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">162 MAIL</text>
+<rect class="live" data-n="16" x="346.5" y="581.7" width="12" height="12"/>
+<text class="txt halo" data-n="16" x="352.5" y="608.7" font-size="12" font-weight="600" text-anchor="middle">Parts &amp; Launch Cards</text>
+<text class="txt2 halo" x="352.5" y="622.7" font-size="10.5" text-anchor="middle" style="font-variant-numeric: tabular-nums">127 MAIL</text>
+<line class="rule" x1="40" y1="1148" x2="960" y2="1148"/>
+<rect class="hub" x="40" y="1164" width="10" height="10"/>
+<text class="txt2" x="57" y="1173" font-size="10.5" letter-spacing=".5">HUB SEAT (100+ MAIL)</text>
+<rect class="node" x="217.0" y="1164" width="10" height="10"/>
+<text class="txt2" x="234.0" y="1173" font-size="10.5" letter-spacing=".5">WORKER SEAT</text>
+<rect class="live" x="333.7" y="1164" width="10" height="10"/>
+<text class="txt2" x="350.7" y="1173" font-size="10.5" letter-spacing=".5">STILL LIVE AT SNAPSHOT</text>
+<line class="mail" x1="40" y1="1194" x2="74" y2="1194" stroke-width="1" stroke-opacity=".35"/>
+<line class="mail" x1="80" y1="1194" x2="114" y2="1194" stroke-width="6" stroke-opacity=".7"/>
+<text class="txt2" x="124" y="1198" font-size="10.5" letter-spacing=".5">MAIL BETWEEN TWO SEATS, WIDTH = COUNT (MAX 175)</text>
+<line class="lin" x1="560" y1="1194" x2="594" y2="1194" stroke-width="1.2"/>
+<text class="txt2" x="604" y="1198" font-size="10.5" letter-spacing=".5">LAUNCHED BY (ARC = SEATS IT LAUNCHED)</text>
+<text class="dim" x="40" y="1222" font-size="10" letter-spacing=".4">SOURCE: c11 EVENT LOG (PANEL, METADATA, MAILBOX EVENTS) · SNAPSHOT 1:38 PM PACIFIC · RING ORDER: WORKSPACE, LAUNCHER, LAUNCH TIME</text>
+</svg>
