@@ -4,7 +4,7 @@ Dyson Swarm was built on the day by a swarm of AI agent seats run from [c11](htt
 
 ![Who talked to whom: every agent seat as a circle sized by its mail, the Captain at the centre, and the mail between seats](who-talked.svg)
 
-Snapshot: Saturday December 12, 2026, 2:40 PM Pacific. **[Open the clickable version](https://dyson-swarm-hq.github.io/swarm-map/)**: press Play to watch the day minute by minute, every message a dot flying from sender to recipient; click any seat, line or five minutes. It is [`index.html`](index.html) in this folder, one self-contained file.
+Snapshot: Saturday December 12, 2026, 2:47 PM Pacific. **[Open the clickable version](https://dyson-swarm-hq.github.io/swarm-map/)**: press Play to watch the day minute by minute, every message a dot flying from sender to recipient. Click any seat to open its dossier: what it did, who launched it, its model, when it was on duty, the seats it launched, its card and merged PRs, and the flags it raised. Click a line or five minutes of the bar chart to filter. It is [`index.html`](index.html) in this folder, one self-contained file.
 
 Two more views of the same data: the seats grouped by c11 workspace with who launched whom, and the day as a timeline.
 
@@ -15,11 +15,11 @@ Two more views of the same data: the seats grouped by c11 workspace with who lau
 ## What the views show
 
 - **Who talked to whom:** each circle is one agent seat, sized by the messages it sent and received; each line is mail between two seats, heavier for more. Gold circles are the Captain, command seats and desks; filled circles are card builders (one card, one pull request each); hollow circles are checks and reviews; grey circles are specialists and planning seats. Below it: messages every five minutes, the whole swarm's numbers, the busiest seats, roles and pairs.
-- **156 agent seats** (one agent in one c11 terminal panel each) in four working workspaces (Bridge 34, Crew 11, Flight 92, Strategy 9), plus 10 planning seats opened in the days before, labelled Planning.
-- **Hubs** in the centre are the seats that sent or received 100 or more messages: Captain (1,144), Orbital Ops (854), Flight Ops (662), Crow's Nest (554), Strategist (283), Dispatch Desk (265), PR Desk (213), Beaming site (117).
-- **Lineage:** each dashed spoke runs from a launcher to an arc over the seats it launched. 133 seats were launched by another seat; the rest by the operator.
-- **Mail:** 2,917 c11 mailbox messages between seats; line width is the message count between two seats.
-- **Over the day:** seats open, mail per five minutes, each seat launch, and the 149 pull requests merged in the team repository.
+- **157 agent seats** (one agent in one c11 terminal panel each) in four working workspaces (Bridge 34, Crew 11, Flight 92, Strategy 10), plus 10 planning seats opened in the days before, labelled Planning.
+- **Hubs** in the centre are the seats that sent or received 100 or more messages: Captain (1,153), Orbital Ops (855), Flight Ops (674), Crow's Nest (555), Strategist (283), Dispatch Desk (265), PR Desk (216), Beaming site (117).
+- **Lineage:** each dashed spoke runs from a launcher to an arc over the seats it launched. 134 seats were launched by another seat; the rest by the operator.
+- **Mail:** 2,935 c11 mailbox messages between seats; line width is the message count between two seats.
+- **Over the day:** seats open, mail per five minutes, each seat launch, and the 150 pull requests merged in the team repository.
 - **Orange** marks a seat still open at the snapshot.
 
 ## Command structure
@@ -64,7 +64,7 @@ flowchart TD
   n6 -.-> g4
   g5(["34 seats: 22 card, 9 specialist, 3 check"])
   n9 -.-> g5
-  g6(["1 seat: 1 specialist"])
+  g6(["2 seats: 2 specialist"])
   n11 -.-> g6
   op --> n13
 ```
@@ -74,7 +74,7 @@ flowchart TD
 | Seat role | Seats |
 |---|--:|
 | Card builder (one card, one PR) | 71 |
-| Specialist (one errand or study) | 46 |
+| Specialist (one errand or study) | 47 |
 | Check (review, lint, diff, sweep) | 12 |
 | Command | 10 |
 | Planning | 7 |
@@ -83,7 +83,7 @@ flowchart TD
 
 | Model | Seats |
 |---|--:|
-| Opus 5.5 | 132 |
+| Opus 5.5 | 133 |
 | Claude Code | 16 |
 | Fable 5.2 | 3 |
 | Unrecorded (shell scripts and short-lived seats) | 3 |
@@ -94,11 +94,11 @@ flowchart TD
 
 | Mail category | Messages | Meaning |
 |---|--:|---|
-| update | 868 | other progress |
-| report | 839 | result or status sent up |
-| ruling | 558 | a decision sent down |
+| update | 872 | other progress |
+| report | 844 | result or status sent up |
+| ruling | 562 | a decision sent down |
 | brief | 321 | work handed to a seat |
-| alert | 173 | watcher or incident alert |
+| alert | 178 | watcher or incident alert |
 | blocked | 92 | a seat says it is stuck |
 | question | 42 | a question |
 | handoff | 24 | work handed between seats |
